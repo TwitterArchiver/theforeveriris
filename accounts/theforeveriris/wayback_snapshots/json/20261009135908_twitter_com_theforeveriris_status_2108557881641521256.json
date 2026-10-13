@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2108495039420916179",
+    "created_at": "2026-10-09T13:59:08.000Z",
+    "display_text_range": [
+      28,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T14:59:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108557881641521256"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2030971521498578944",
+          "start": 0,
+          "username": "bajrang023"
+        },
+        {
+          "end": 27,
+          "id": "974517717200875529",
+          "start": 12,
+          "username": "localhost_4173"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108557881641521256",
+    "in_reply_to_user_id": "2030971521498578944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108506275734794373",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bajrang023 @localhost_4173 把名字换掉 热度至少跌一半"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2108495039420916179",
+        "created_at": "2026-10-09T13:59:08.000Z",
+        "display_text_range": [
+          28,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T14:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108557881641521256"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2030971521498578944",
+              "start": 0,
+              "username": "bajrang023"
+            },
+            {
+              "end": 27,
+              "id": "974517717200875529",
+              "start": 12,
+              "username": "localhost_4173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108557881641521256",
+        "in_reply_to_user_id": "2030971521498578944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108506275734794373",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bajrang023 @localhost_4173 把名字换掉 热度至少跌一半"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2030971521498578944",
+        "conversation_id": "2108495039420916179",
+        "created_at": "2026-10-09T10:34:04.000Z",
+        "display_text_range": [
+          16,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T11:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108506275734794373"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "974517717200875529",
+              "start": 0,
+              "username": "localhost_4173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108506275734794373",
+        "in_reply_to_user_id": "974517717200875529",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 223,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108495039420916179",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@localhost_4173 Mac 不妨也换成 mygo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2108557881641521256",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1078,
+          "following_count": 479,
+          "like_count": 22482,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 323
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-09T11:38:52.000Z",
+        "description": "",
+        "id": "2030971521498578944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108556039834751142",
+        "name": "좌재존",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030971581187706881/Qge1Zc3g_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 42,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "bajrang023",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-16T05:28:24.000Z",
+        "description": "building https://t.co/CjrW0kKKPC / https://t.co/YFXvi1Kq6H / https://t.co/KNYk8uIhM2 /  https://t.co/z8hIRnXPAv / https://t.co/7OnVdvPi96\n\nalt: @localhost_5173",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 159,
+                "start": 144,
+                "username": "localhost_5173"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chatwise.app",
+                "end": 32,
+                "expanded_url": "http://chatwise.app",
+                "start": 9,
+                "url": "https://t.co/CjrW0kKKPC"
+              },
+              {
+                "display_url": "kero.sh",
+                "end": 58,
+                "expanded_url": "http://kero.sh",
+                "start": 35,
+                "url": "https://t.co/YFXvi1Kq6H"
+              },
+              {
+                "display_url": "waku.sh",
+                "end": 84,
+                "expanded_url": "http://waku.sh",
+                "start": 61,
+                "url": "https://t.co/KNYk8uIhM2"
+              },
+              {
+                "display_url": "screenflare.app",
+                "end": 111,
+                "expanded_url": "http://screenflare.app",
+                "start": 88,
+                "url": "https://t.co/z8hIRnXPAv"
+              },
+              {
+                "display_url": "lorca.app",
+                "end": 137,
+                "expanded_url": "http://lorca.app",
+                "start": 114,
+                "url": "https://t.co/7OnVdvPi96"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "egoist.dev",
+                "end": 23,
+                "expanded_url": "http://egoist.dev",
+                "start": 0,
+                "url": "https://t.co/X9ykX2SWWm"
+              }
+            ]
+          }
+        },
+        "id": "974517717200875529",
+        "is_identity_verified": false,
+        "location": "套壳之父",
+        "most_recent_tweet_id": "2108527779981738142",
+        "name": "低空飞行",
+        "pinned_tweet_id": "2092952299589292213",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/974517717200875529/1765366266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046898583031664640/tyEq8TiB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14507,
+          "following_count": 543,
+          "like_count": 27290,
+          "listed_count": 178,
+          "media_count": 2928,
+          "tweet_count": 8970
+        },
+        "url": "https://t.co/X9ykX2SWWm",
+        "username": "localhost_4173",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

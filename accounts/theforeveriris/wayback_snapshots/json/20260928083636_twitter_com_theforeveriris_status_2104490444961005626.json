@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2104490444961005626",
+    "created_at": "2026-09-28T08:36:36.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T09:36:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104490444961005626"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/galaxy1025850/…",
+          "end": 80,
+          "expanded_url": "https://twitter.com/galaxy1025850/status/2104413024698392919",
+          "start": 57,
+          "url": "https://t.co/gxIazogRtF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2104490444961005626",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2104413024698392919",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "冷知识移动网页端只能看到下面的信任补丁，我使用深度思考也没有理解他想表达什么意思（某种程度上也算是后现代艺术了） https://t.co/gxIazogRtF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1136,
+        "media_key": "3_2104412989738950656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTRgduoboAAfWYf.jpg",
+        "width": 1008
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2104490444961005626",
+        "created_at": "2026-09-28T08:36:36.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T09:36:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104490444961005626"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/galaxy1025850/…",
+              "end": 80,
+              "expanded_url": "https://twitter.com/galaxy1025850/status/2104413024698392919",
+              "start": 57,
+              "url": "https://t.co/gxIazogRtF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104490444961005626",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104413024698392919",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "冷知识移动网页端只能看到下面的信任补丁，我使用深度思考也没有理解他想表达什么意思（某种程度上也算是后现代艺术了） https://t.co/gxIazogRtF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2104412989738950656"
+          ]
+        },
+        "author_id": "2008233761763409920",
+        "conversation_id": "2104413024698392919",
+        "created_at": "2026-09-28T03:28:57.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T04:28:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104413024698392919"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XaHNQ8zFOK",
+              "end": 37,
+              "expanded_url": "https://x.com/galaxy1025850/status/2104413024698392919/photo/1",
+              "media_key": "3_2104412989738950656",
+              "start": 14,
+              "url": "https://t.co/XaHNQ8zFOK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2104413024698392919",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2104412989738950656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 30185,
+          "like_count": 105,
+          "quote_count": 4,
+          "reply_count": 16,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "ZCode觉得自己又王朝了 https://t.co/XaHNQ8zFOK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2104490444961005626",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1061,
+          "following_count": 475,
+          "like_count": 21469,
+          "listed_count": 5,
+          "media_count": 55,
+          "tweet_count": 263
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-05T17:47:02.000Z",
+        "description": "20 y.o 计科大三摆烂人\n折腾爱好者、资深互联网冲浪手\n\nPan & 友跨 \n脾气超好，评论私信看到就会回，欢迎小可爱找我聊天～✨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.17co.de",
+                "end": 23,
+                "expanded_url": "https://blog.17co.de",
+                "start": 0,
+                "url": "https://t.co/3iZAC7R5oH"
+              }
+            ]
+          }
+        },
+        "id": "2008233761763409920",
+        "is_identity_verified": false,
+        "location": "us-east-1",
+        "most_recent_tweet_id": "2104477495567487145",
+        "name": "galaxy",
+        "pinned_tweet_id": "2093746756551160261",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008233761763409920/1789997997",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102032262686707712/9HjOQrkG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1827,
+          "following_count": 1151,
+          "like_count": 3672,
+          "listed_count": 4,
+          "media_count": 209,
+          "tweet_count": 2179
+        },
+        "url": "https://t.co/3iZAC7R5oH",
+        "username": "galaxy1025850",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

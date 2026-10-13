@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2108059304137998564",
+    "created_at": "2026-10-08T08:00:49.000Z",
+    "display_text_range": [
+      16,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:00:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108105317964030435"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1303335410609790976",
+          "start": 0,
+          "username": "Rococo90933671"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108105317964030435",
+    "in_reply_to_user_id": "1303335410609790976",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108059304137998564",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Rococo90933671 不会，真人其实没有杯子舒服（或者说体感是不一样的），而且用杯子没那么累。家里的床没有酒店那么高，常见的传教士位和后入位都需要跪姿。在使用神秘药片（？都做了没理由不吃吧）大约需要做半个小时到四五十分钟（其中高强度部分约十几分钟）//反正我每次做开空调都会出汗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2108059282453450752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFUv5gaUAAxYaj.jpg",
+        "width": 1057
+      },
+      {
+        "height": 337,
+        "media_key": "3_2108059293971103744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFUwkabwAAR9Hy.jpg",
+        "width": 1052
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2108059304137998564",
+        "created_at": "2026-10-08T08:00:49.000Z",
+        "display_text_range": [
+          16,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:00:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108105317964030435"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1303335410609790976",
+              "start": 0,
+              "username": "Rococo90933671"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108105317964030435",
+        "in_reply_to_user_id": "1303335410609790976",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108059304137998564",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rococo90933671 不会，真人其实没有杯子舒服（或者说体感是不一样的），而且用杯子没那么累。家里的床没有酒店那么高，常见的传教士位和后入位都需要跪姿。在使用神秘药片（？都做了没理由不吃吧）大约需要做半个小时到四五十分钟（其中高强度部分约十几分钟）//反正我每次做开空调都会出汗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108059282453450752",
+            "3_2108059293971103744"
+          ]
+        },
+        "author_id": "1303335410609790976",
+        "conversation_id": "2108059304137998564",
+        "created_at": "2026-10-08T04:57:58.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T05:57:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108059304137998564"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jAu1MbLgaZ",
+              "end": 94,
+              "expanded_url": "https://x.com/Rococo90933671/status/2108059304137998564/photo/1",
+              "media_key": "3_2108059282453450752",
+              "start": 71,
+              "url": "https://t.co/jAu1MbLgaZ"
+            },
+            {
+              "display_url": "pic.x.com/jAu1MbLgaZ",
+              "end": 94,
+              "expanded_url": "https://x.com/Rococo90933671/status/2108059304137998564/photo/1",
+              "media_key": "3_2108059293971103744",
+              "start": 71,
+              "url": "https://t.co/jAu1MbLgaZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108059304137998564",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108059282453450752"
+          },
+          {
+            "media_key": "3_2108059293971103744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2354,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "汪曾祺在吃了高邮咸鸭蛋之后，再吃其他的咸鸭蛋，就感觉“曾经沧海难为水”。\n\n男孩子真正尝过味之后，再去用🇫🇯，也会觉得“曾经沧海难为水”吧？ https://t.co/jAu1MbLgaZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2108105317964030435",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 478,
+          "like_count": 22423,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 311
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-08T14:12:46.000Z",
+        "description": "24岁，但不是学生，因为本科已退学。十七年war3玩家、语言爱好者，梦想是成为polyglot。椎名林檎を愛する。互fo可以私信来要，别藏着掖着，想和大家交朋友哦。不会屏蔽任何人，因为没有这种习惯。Langues: 🇬🇧🇯🇵🇫🇷。大狐帝国为十多年前的初中时代作为历史爱好者的自创设定",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/rococo90933671",
+                "end": 23,
+                "expanded_url": "https://ngl.link/rococo90933671",
+                "start": 0,
+                "url": "https://t.co/FNHXVrsXJh"
+              }
+            ]
+          }
+        },
+        "id": "1303335410609790976",
+        "is_identity_verified": false,
+        "location": "IP属地：大狐京师文华殿",
+        "most_recent_tweet_id": "2108083926199943224",
+        "name": "大狐帝国史官邹智萱（笔名段歌文）",
+        "pinned_tweet_id": "2084662210375344389",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1303335410609790976/1756193334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1960243028746280960/c3BZrJmy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15261,
+          "following_count": 3298,
+          "like_count": 53750,
+          "listed_count": 50,
+          "media_count": 5771,
+          "tweet_count": 28301
+        },
+        "url": "https://t.co/FNHXVrsXJh",
+        "username": "Rococo90933671",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

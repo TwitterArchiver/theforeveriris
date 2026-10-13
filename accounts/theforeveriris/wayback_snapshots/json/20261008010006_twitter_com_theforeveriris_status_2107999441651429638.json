@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2107946505021931528",
+    "created_at": "2026-10-08T01:00:06.000Z",
+    "display_text_range": [
+      15,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T02:00:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107999441651429638"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2682220358",
+          "start": 0,
+          "username": "polaristella1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107999441651429638",
+    "in_reply_to_user_id": "2682220358",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107946505021931528",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@polaristella1 mirror/ssh：meow？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 659,
+        "media_key": "3_2107946404534706176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUDuFifaYAAxGJ5.jpg",
+        "width": 1049
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2107946505021931528",
+        "created_at": "2026-10-08T01:00:06.000Z",
+        "display_text_range": [
+          15,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T02:00:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107999441651429638"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2682220358",
+              "start": 0,
+              "username": "polaristella1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107999441651429638",
+        "in_reply_to_user_id": "2682220358",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107946505021931528",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@polaristella1 mirror/ssh：meow？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107946404534706176"
+          ]
+        },
+        "author_id": "2682220358",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2107946505021931528",
+        "created_at": "2026-10-07T21:29:45.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T22:29:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107946505021931528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/osktZp65TH",
+              "end": 168,
+              "expanded_url": "https://x.com/polaristella1/status/2107946505021931528/photo/1",
+              "media_key": "3_2107946404534706176",
+              "start": 145,
+              "url": "https://t.co/osktZp65TH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107946505021931528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107946404534706176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 469,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "为了部署MCSManager，我和挂面（人名）需要从GitHub拉取源码，于是安装了Xray。\n然后，服务器惨遭秒封。\n服务商很体贴，给了我们1小时收拾东西，时间到了立即让给我退钱，让我滚蛋。\n目前我们是可以自由使用互联网。而规则肯定是有的。不过通常要等你被封之后，才知道自己违反了什么。 https://t.co/osktZp65TH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2107999441651429638",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 477,
+          "like_count": 22395,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 307
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-26T12:17:43.000Z",
+        "description": "INFP / MtF🏳️‍⚧️ / 药娘🍥 / 不搞黄色🚫/ 灰色性向 / 计算机科学🖥️、嵌入式开发🎛️、化学🧪爱好者 (曾经化学考了70多分还全班第一) / 本人没有足够的胆量同意我的社交媒体发表的任何观点",
+        "id": "2682220358",
+        "is_identity_verified": false,
+        "location": "IP属地: 永远亭",
+        "most_recent_tweet_id": "2107946883176104036",
+        "name": "Polaris_Stella🏳️‍⚧️🍥",
+        "pinned_tweet_id": "1775807815506166137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2682220358/1678383153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1632666858284539904/5Tx8WVB-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 827,
+          "following_count": 506,
+          "like_count": 714,
+          "listed_count": 4,
+          "media_count": 46,
+          "tweet_count": 353
+        },
+        "url": "",
+        "username": "polaristella1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2107891095590125655",
+    "created_at": "2026-10-07T17:49:34.000Z",
+    "display_text_range": [
+      0,
+      153
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T18:49:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107891095590125655"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/princess_01011…",
+          "end": 177,
+          "expanded_url": "https://twitter.com/princess_01011/status/2107828820057505794",
+          "start": 154,
+          "url": "https://t.co/dzD38Qqt0V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107891095590125655",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107828820057505794",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "“吃白饭”来源是 ds 作为 agent 运行时由于模型特性在思考链里出现与任务无关之物\n\n评论区关于“模型笨”其实由于网页端缘故（ds 网页端用的什么脑瘫低参远古模型），ds 还是相当能打的\n\n追捧大肥鱼的最早的都是程序员吧，8 月初相当低成本使用 ds，爽了，谁不喜欢 pdd 呢（？）后来才广为人知的 https://t.co/dzD38Qqt0V"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2107891095590125655",
+        "created_at": "2026-10-07T17:49:34.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T18:49:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107891095590125655"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/princess_01011…",
+              "end": 177,
+              "expanded_url": "https://twitter.com/princess_01011/status/2107828820057505794",
+              "start": 154,
+              "url": "https://t.co/dzD38Qqt0V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107891095590125655",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107828820057505794",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "“吃白饭”来源是 ds 作为 agent 运行时由于模型特性在思考链里出现与任务无关之物\n\n评论区关于“模型笨”其实由于网页端缘故（ds 网页端用的什么脑瘫低参远古模型），ds 还是相当能打的\n\n追捧大肥鱼的最早的都是程序员吧，8 月初相当低成本使用 ds，爽了，谁不喜欢 pdd 呢（？）后来才广为人知的 https://t.co/dzD38Qqt0V"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079399533856079872",
+        "conversation_id": "2107828820057505794",
+        "created_at": "2026-10-07T13:42:06.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T14:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107828820057505794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sunnyeoayo/sta…",
+              "end": 74,
+              "expanded_url": "https://twitter.com/sunnyeoayo/status/2107729856272425416",
+              "start": 51,
+              "url": "https://t.co/IBYdxA4evx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107828820057505794",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2860,
+          "like_count": 128,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107729856272425416",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "讽刺的是，大肥鱼作为女性形象反而受追捧的原因，就是因为她表现的笨笨的，“吃白饭”，让男性觉得没有威胁 https://t.co/IBYdxA4evx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2107891095590125655",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 474,
+          "like_count": 22337,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 305
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T03:03:57.000Z",
+        "description": "她/她们/囡囡   🏳️‍🌈女同 友跨  希望可以捂热你…",
+        "id": "2079399533856079872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107835920691179655",
+        "name": "公主病",
+        "pinned_tweet_id": "2104232701045932377",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079876512510304256/HnQnVay-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 734,
+          "following_count": 506,
+          "like_count": 6132,
+          "listed_count": 0,
+          "media_count": 45,
+          "tweet_count": 752
+        },
+        "url": "",
+        "username": "princess_01011",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

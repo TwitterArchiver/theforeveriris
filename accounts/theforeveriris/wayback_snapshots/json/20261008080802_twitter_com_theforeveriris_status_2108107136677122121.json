@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2108095550092705940",
+    "created_at": "2026-10-08T08:08:02.000Z",
+    "display_text_range": [
+      10,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:08:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108107136677122121"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1280001743162609664",
+          "start": 0,
+          "username": "Poca2381"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108107136677122121",
+    "in_reply_to_user_id": "1280001743162609664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108095550092705940",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Poca2381 实际上冷鲜肉没这么昂贵，蔬菜根据时令价格差的很多，电费需要看地方以及峰谷价使用时间，水费嘛没见过超十块的。不过对于没有租房经历的人还挺有参考价值"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 267,
+        "media_key": "3_2108095304902098944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUF1grlbwAAexJI.png",
+        "width": 200
+      },
+      {
+        "height": 1129,
+        "media_key": "3_2108095326347575296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUF1h7ebwAA66fy.jpg",
+        "width": 690
+      },
+      {
+        "height": 1167,
+        "media_key": "3_2108095341900009472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUF1i1abEAAflOG.jpg",
+        "width": 690
+      },
+      {
+        "height": 1151,
+        "media_key": "3_2108095354864623617",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUF1jltbYAEQ_DO.jpg",
+        "width": 690
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2108095550092705940",
+        "created_at": "2026-10-08T08:08:02.000Z",
+        "display_text_range": [
+          10,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:08:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108107136677122121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1280001743162609664",
+              "start": 0,
+              "username": "Poca2381"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108107136677122121",
+        "in_reply_to_user_id": "1280001743162609664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108095550092705940",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Poca2381 实际上冷鲜肉没这么昂贵，蔬菜根据时令价格差的很多，电费需要看地方以及峰谷价使用时间，水费嘛没见过超十块的。不过对于没有租房经历的人还挺有参考价值"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108095304902098944",
+            "3_2108095326347575296",
+            "3_2108095341900009472",
+            "3_2108095354864623617"
+          ]
+        },
+        "author_id": "1280001743162609664",
+        "conversation_id": "2108095550092705940",
+        "created_at": "2026-10-08T07:22:00.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T08:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108095550092705940"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DXwMeDLnil",
+              "end": 41,
+              "expanded_url": "https://x.com/Poca2381/status/2108095550092705940/photo/1",
+              "media_key": "3_2108095304902098944",
+              "start": 18,
+              "url": "https://t.co/DXwMeDLnil"
+            },
+            {
+              "display_url": "pic.x.com/DXwMeDLnil",
+              "end": 41,
+              "expanded_url": "https://x.com/Poca2381/status/2108095550092705940/photo/1",
+              "media_key": "3_2108095326347575296",
+              "start": 18,
+              "url": "https://t.co/DXwMeDLnil"
+            },
+            {
+              "display_url": "pic.x.com/DXwMeDLnil",
+              "end": 41,
+              "expanded_url": "https://x.com/Poca2381/status/2108095550092705940/photo/1",
+              "media_key": "3_2108095341900009472",
+              "start": 18,
+              "url": "https://t.co/DXwMeDLnil"
+            },
+            {
+              "display_url": "pic.x.com/DXwMeDLnil",
+              "end": 41,
+              "expanded_url": "https://x.com/Poca2381/status/2108095550092705940/photo/1",
+              "media_key": "3_2108095354864623617",
+              "start": 18,
+              "url": "https://t.co/DXwMeDLnil"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108095550092705940",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108095304902098944"
+          },
+          {
+            "media_key": "3_2108095326347575296"
+          },
+          {
+            "media_key": "3_2108095341900009472"
+          },
+          {
+            "media_key": "3_2108095354864623617"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 611,
+          "like_count": 13,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "独居一定要知道的正常物价常识！！！ https://t.co/DXwMeDLnil"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2108107136677122121",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 478,
+          "like_count": 22427,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 314
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2020-07-06T04:53:06.000Z",
+        "description": "英文名叫Poca\nCN早露泡泡兔\nkiger角色：凑阿库娅，早露\n可爱对象YOYO：@vu_yoyo\n娃图专用号：@Poca5150\n欢迎大家互关贴贴",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 42,
+                "username": "vu_yoyo"
+              },
+              {
+                "end": 66,
+                "start": 57,
+                "username": "Poca5150"
+              }
+            ]
+          }
+        },
+        "id": "1280001743162609664",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2108104038806131017",
+        "name": "是早露泡泡兔呀",
+        "pinned_tweet_id": "2092280202084921853",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1280001743162609664/1777991808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051672456298205184/OiCCKyub_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26282,
+          "following_count": 11631,
+          "like_count": 158012,
+          "listed_count": 53,
+          "media_count": 7423,
+          "tweet_count": 62834
+        },
+        "url": "",
+        "username": "Poca2381",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

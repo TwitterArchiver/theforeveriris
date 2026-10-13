@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2108157960895512702",
+    "created_at": "2026-10-08T18:05:05.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T19:05:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108257387127927037"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2089299834046230528",
+          "start": 0,
+          "username": "AvelyraX7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108257387127927037",
+    "in_reply_to_user_id": "2089299834046230528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108157960895512702",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AvelyraX7 纯扎啤来的除了短信轰炸啥也不是"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2108157355569594368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGt8gVaQAAdI9X.jpg",
+        "width": 956
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2108157355561213952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGt8gTaYAA-Rpv.jpg",
+        "width": 971
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2108157960895512702",
+        "created_at": "2026-10-08T18:05:05.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T19:05:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108257387127927037"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2089299834046230528",
+              "start": 0,
+              "username": "AvelyraX7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108257387127927037",
+        "in_reply_to_user_id": "2089299834046230528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108157960895512702",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AvelyraX7 纯扎啤来的除了短信轰炸啥也不是"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108157355569594368",
+            "3_2108157355561213952"
+          ]
+        },
+        "author_id": "2089299834046230528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108157960895512702",
+        "created_at": "2026-10-08T11:30:00.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T12:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108157960895512702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NHylsAMEIO",
+              "end": 53,
+              "expanded_url": "https://x.com/AvelyraX7/status/2108157960895512702/photo/1",
+              "media_key": "3_2108157355569594368",
+              "start": 30,
+              "url": "https://t.co/NHylsAMEIO"
+            },
+            {
+              "display_url": "pic.x.com/NHylsAMEIO",
+              "end": 53,
+              "expanded_url": "https://x.com/AvelyraX7/status/2108157960895512702/photo/1",
+              "media_key": "3_2108157355561213952",
+              "start": 30,
+              "url": "https://t.co/NHylsAMEIO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108157960895512702",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108157355569594368"
+          },
+          {
+            "media_key": "3_2108157355561213952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 225,
+          "impression_count": 847463,
+          "like_count": 424,
+          "quote_count": 2,
+          "reply_count": 613,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽兄弟们，遇到这种情况怎么办\n\n我一个朋友被威胁了😭😭😭 https://t.co/NHylsAMEIO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2108257387127927037",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1078,
+          "following_count": 478,
+          "like_count": 22461,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 321
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T10:40:08.000Z",
+        "description": "🌍 分享日常｜有趣内容｜真实生活\n📈 持续创作，记录成长\n🤝 认识更多有趣的人",
+        "id": "2089299834046230528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108225656903348559",
+        "name": "快来寒季吧",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104312128773718016/j5K4F46R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12932,
+          "following_count": 9263,
+          "like_count": 8355,
+          "listed_count": 6,
+          "media_count": 14,
+          "tweet_count": 1641
+        },
+        "url": "",
+        "username": "AvelyraX7",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

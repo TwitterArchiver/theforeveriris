@@ -1,0 +1,372 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2103018098857267390",
+    "created_at": "2026-09-24T08:46:27.000Z",
+    "display_text_range": [
+      13,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-24T09:46:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2103043372751716660"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "913314383526223872",
+          "start": 0,
+          "username": "chunxiangai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2103043372751716660",
+    "in_reply_to_user_id": "913314383526223872",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2103018098857267390",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chunxiangai 为什么要用中文路径😡"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 664,
+        "media_key": "3_2102949248627298304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS8tMyEa0AAGpyz.png",
+        "width": 758
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2103018098857267390",
+        "created_at": "2026-09-24T08:46:27.000Z",
+        "display_text_range": [
+          13,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T09:46:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103043372751716660"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "913314383526223872",
+              "start": 0,
+              "username": "chunxiangai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103043372751716660",
+        "in_reply_to_user_id": "913314383526223872",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103018098857267390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chunxiangai 为什么要用中文路径😡"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102949248627298304"
+          ]
+        },
+        "author_id": "913314383526223872",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10044903039",
+              "name": "Apple - iOS"
+            }
+          }
+        ],
+        "conversation_id": "2103018098857267390",
+        "created_at": "2026-09-24T07:06:01.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T08:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103018098857267390"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KJCa80wAAa",
+              "end": 54,
+              "expanded_url": "https://x.com/chunxiangai/status/2103018098857267390/photo/1",
+              "media_key": "3_2102949248627298304",
+              "start": 31,
+              "url": "https://t.co/KJCa80wAAa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2103018098857267390",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102949248627298304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3667,
+          "like_count": 20,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "安卓，iOS，鸿蒙，Desktop，web\n梭哈是一种智慧。 https://t.co/KJCa80wAAa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2103043372751716660",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1058,
+          "following_count": 477,
+          "like_count": 21419,
+          "listed_count": 6,
+          "media_count": 54,
+          "tweet_count": 253
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-28T08:08:12.000Z",
+        "description": "Founder of ✒️ https://t.co/Xd1e237tVD ✈️ https://t.co/WMbovmcJif \n🍷 https://t.co/OrGSO3VmUL 🌊 https://t.co/gOEgnKuNGi\nThe only Vibe Coding 👇 tutorial you need.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "laper.ai",
+                "end": 37,
+                "expanded_url": "https://laper.ai",
+                "start": 14,
+                "url": "https://t.co/Xd1e237tVD"
+              },
+              {
+                "display_url": "vibeloft.ai",
+                "end": 64,
+                "expanded_url": "https://vibeloft.ai",
+                "start": 41,
+                "url": "https://t.co/WMbovmcJif"
+              },
+              {
+                "display_url": "zinnerapp.com",
+                "end": 91,
+                "expanded_url": "https://zinnerapp.com",
+                "start": 68,
+                "url": "https://t.co/OrGSO3VmUL"
+              },
+              {
+                "display_url": "cromma.ai",
+                "end": 117,
+                "expanded_url": "https://cromma.ai",
+                "start": 94,
+                "url": "https://t.co/gOEgnKuNGi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "chunxiang.space",
+                "end": 23,
+                "expanded_url": "https://chunxiang.space",
+                "start": 0,
+                "url": "https://t.co/fUfMyHYSAw"
+              }
+            ]
+          }
+        },
+        "id": "913314383526223872",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103029071844348342",
+        "name": "赵纯想",
+        "pinned_tweet_id": "2069306515165721003",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/913314383526223872/1784697654",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100601213226291200/rWK8IknA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44153,
+          "following_count": 543,
+          "like_count": 2617,
+          "listed_count": 406,
+          "media_count": 571,
+          "tweet_count": 4251
+        },
+        "url": "https://t.co/fUfMyHYSAw",
+        "username": "chunxiangai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2102742202778824704"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2102457406374752295",
+    "created_at": "2026-09-23T12:49:47.000Z",
+    "display_text_range": [
+      12,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-23T13:49:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2102742224266248588"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2083077147774898176",
+          "start": 0,
+          "username": "skyyi_550W"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2njOodBO9S",
+          "end": 78,
+          "expanded_url": "https://x.com/theforeveriris/status/2102742224266248588/photo/1",
+          "media_key": "3_2102742202778824704",
+          "start": 55,
+          "url": "https://t.co/2njOodBO9S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2102742224266248588",
+    "in_reply_to_user_id": "2083077147774898176",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2102742202778824704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2102726301761376728",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@skyyi_550W 是 FlClash，但是我更推荐 Bettbox（UI 继承于前者并拥有更多的功能） https://t.co/2njOodBO9S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2947,
+        "media_key": "3_2102742202778824704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HS5w5ILasAAB5D-.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2102742202778824704"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2102457406374752295",
+        "created_at": "2026-09-23T12:49:47.000Z",
+        "display_text_range": [
+          12,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T13:49:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102742224266248588"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2083077147774898176",
+              "start": 0,
+              "username": "skyyi_550W"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2njOodBO9S",
+              "end": 78,
+              "expanded_url": "https://x.com/theforeveriris/status/2102742224266248588/photo/1",
+              "media_key": "3_2102742202778824704",
+              "start": 55,
+              "url": "https://t.co/2njOodBO9S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102742224266248588",
+        "in_reply_to_user_id": "2083077147774898176",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2102742202778824704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102726301761376728",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@skyyi_550W 是 FlClash，但是我更推荐 Bettbox（UI 继承于前者并拥有更多的功能） https://t.co/2njOodBO9S"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2083077147774898176",
+        "conversation_id": "2102457406374752295",
+        "created_at": "2026-09-23T11:46:31.000Z",
+        "display_text_range": [
+          16,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-23T12:46:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102726301761376728"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721714145480114176",
+              "start": 0,
+              "username": "theforeveriris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2102726301761376728",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2102457406374752295",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theforeveriris 什么客户端软件啊，还有，哪里都有良心云对🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2102742224266248588",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1055,
+          "following_count": 479,
+          "like_count": 21344,
+          "listed_count": 6,
+          "media_count": 52,
+          "tweet_count": 241
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-31T06:29:41.000Z",
+        "description": "2009.07.28｜INFP｜168cm｜48.5kg｜重焦重抑\n友跨半跨🍥mtf/mtx？｜99%回fo    别名： 小忆\n喜欢的游戏：光遇｜明日方舟终末地｜phigros｜三角洲行动\n我是乖宝宝🍥同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/mBnzc94Z",
+                "end": 23,
+                "expanded_url": "https://discord.gg/mBnzc94Z",
+                "start": 0,
+                "url": "https://t.co/8gXpq9TnXE"
+              }
+            ]
+          }
+        },
+        "id": "2083077147774898176",
+        "is_identity_verified": false,
+        "location": "天空王国：伊甸",
+        "most_recent_tweet_id": "2102726301761376728",
+        "name": "550W",
+        "pinned_tweet_id": "2086093772308598881",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083077147774898176/1785480711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083078784706899968/PCmV0Z_G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 99,
+          "following_count": 185,
+          "like_count": 1486,
+          "listed_count": 2,
+          "media_count": 105,
+          "tweet_count": 619
+        },
+        "url": "https://t.co/8gXpq9TnXE",
+        "username": "skyyi_550W",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

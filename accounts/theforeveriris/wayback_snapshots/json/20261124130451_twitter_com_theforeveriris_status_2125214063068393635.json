@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2125199575631999369",
+    "created_at": "2026-11-24T13:04:51.000Z",
+    "display_text_range": [
+      25,
+      126
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:04:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125214063068393635"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "155252642",
+          "start": 0,
+          "username": "huangyun_122"
+        },
+        {
+          "end": 24,
+          "id": "34337365",
+          "start": 14,
+          "username": "lihuaizhi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125214063068393635",
+    "in_reply_to_user_id": "155252642",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125211860895216113",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huangyun_122 @lihuaizhi 除了离奇示例（未定义行为i+=(++i)+(i++)有固定答案是吧）、不符合c99标准（因此产生的大量错误）之外其实还行....我初学那会用的也是c语言小红书\n\n然后我推荐C Primer Plus（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2125199575631999369",
+        "created_at": "2026-11-24T13:04:51.000Z",
+        "display_text_range": [
+          25,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:04:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125214063068393635"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "155252642",
+              "start": 0,
+              "username": "huangyun_122"
+            },
+            {
+              "end": 24,
+              "id": "34337365",
+              "start": 14,
+              "username": "lihuaizhi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125214063068393635",
+        "in_reply_to_user_id": "155252642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125211860895216113",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huangyun_122 @lihuaizhi 除了离奇示例（未定义行为i+=(++i)+(i++)有固定答案是吧）、不符合c99标准（因此产生的大量错误）之外其实还行....我初学那会用的也是c语言小红书\n\n然后我推荐C Primer Plus（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "155252642",
+        "conversation_id": "2125199575631999369",
+        "created_at": "2026-11-24T12:56:06.000Z",
+        "display_text_range": [
+          11,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:56:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125211860895216113"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "34337365",
+              "start": 0,
+              "username": "lihuaizhi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125211860895216113",
+        "in_reply_to_user_id": "34337365",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125210099434324101",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lihuaizhi 当年放弃学 C，多少和谭老师那本书有关 😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2125214063068393635",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1124,
+          "following_count": 464,
+          "like_count": 25149,
+          "listed_count": 2,
+          "media_count": 118,
+          "tweet_count": 529
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-13T16:04:08.000Z",
+        "description": "Every great AI journey starts with a single Prompt\nvx: huangyun_122",
+        "id": "155252642",
+        "is_identity_verified": false,
+        "location": "Shanghai Pudong",
+        "most_recent_tweet_id": "2125211860895216113",
+        "name": "黄赟",
+        "pinned_tweet_id": "2031289301250748669",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/155252642/1555159810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1183766724534882305/SIxSKinT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 87477,
+          "following_count": 1475,
+          "like_count": 3376,
+          "listed_count": 969,
+          "media_count": 2269,
+          "tweet_count": 11409
+        },
+        "url": "",
+        "username": "huangyun_122",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-04-22T17:35:28.000Z",
+        "description": "可能是全网最便宜的 VPS 闪购导航\nhttps://t.co/G2GWrEthL5",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "vps.qqwmt.com",
+                "end": 42,
+                "expanded_url": "https://vps.qqwmt.com/",
+                "start": 19,
+                "url": "https://t.co/G2GWrEthL5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "qqwmt.com",
+                "end": 23,
+                "expanded_url": "https://qqwmt.com/",
+                "start": 0,
+                "url": "https://t.co/zKvnLwzQZK"
+              }
+            ]
+          }
+        },
+        "id": "34337365",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2125210099434324101",
+        "name": "李坏之",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/34337365/1775861397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100229172472000512/LyYE8u3r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5618,
+          "following_count": 2805,
+          "like_count": 2406,
+          "listed_count": 20,
+          "media_count": 110,
+          "tweet_count": 1582
+        },
+        "url": "https://t.co/zKvnLwzQZK",
+        "username": "lihuaizhi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

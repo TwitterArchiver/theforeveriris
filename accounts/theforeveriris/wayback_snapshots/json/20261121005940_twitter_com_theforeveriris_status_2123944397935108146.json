@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2123347065023676548",
+    "created_at": "2026-11-21T00:59:40.000Z",
+    "display_text_range": [
+      23,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T01:59:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123944397935108146"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1597556755927826434",
+          "start": 0,
+          "username": "Lynncc6"
+        },
+        {
+          "end": 22,
+          "id": "164224930",
+          "start": 9,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123944397935108146",
+    "in_reply_to_user_id": "1597556755927826434",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123347065023676548",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lynncc6 @MinakoOikawa 唉我就知道"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4000,
+        "media_key": "3_2123345478842765313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXejdona0AEDn10.jpg",
+        "width": 2666
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2123345598783033344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXejknbaEAAumcg.jpg",
+        "width": 811
+      },
+      {
+        "height": 400,
+        "media_key": "3_2123346450067357696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXekWKtaAAA68IR.png",
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2123347065023676548",
+        "created_at": "2026-11-21T00:59:40.000Z",
+        "display_text_range": [
+          23,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T01:59:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123944397935108146"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1597556755927826434",
+              "start": 0,
+              "username": "Lynncc6"
+            },
+            {
+              "end": 22,
+              "id": "164224930",
+              "start": 9,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123944397935108146",
+        "in_reply_to_user_id": "1597556755927826434",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123347065023676548",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lynncc6 @MinakoOikawa 唉我就知道"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123345478842765313",
+            "3_2123345598783033344",
+            "3_2123346450067357696"
+          ]
+        },
+        "author_id": "1597556755927826434",
+        "conversation_id": "2123347065023676548",
+        "created_at": "2026-11-19T09:26:04.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:26:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123347065023676548"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 52,
+              "id": "164224930",
+              "start": 39,
+              "username": "MinakoOikawa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FYjSZFYslT",
+              "end": 165,
+              "expanded_url": "https://x.com/Lynncc6/status/2123347065023676548/photo/1",
+              "media_key": "3_2123345478842765313",
+              "start": 142,
+              "url": "https://t.co/FYjSZFYslT"
+            },
+            {
+              "display_url": "pic.x.com/FYjSZFYslT",
+              "end": 165,
+              "expanded_url": "https://x.com/Lynncc6/status/2123347065023676548/photo/2",
+              "media_key": "3_2123345598783033344",
+              "start": 142,
+              "url": "https://t.co/FYjSZFYslT"
+            },
+            {
+              "display_url": "pic.x.com/FYjSZFYslT",
+              "end": 165,
+              "expanded_url": "https://x.com/Lynncc6/status/2123347065023676548/photo/3",
+              "media_key": "3_2123346450067357696",
+              "start": 142,
+              "url": "https://t.co/FYjSZFYslT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123347065023676548",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123345478842765313"
+          },
+          {
+            "media_key": "3_2123345598783033344"
+          },
+          {
+            "media_key": "3_2123346450067357696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 52,
+                "id": "164224930",
+                "start": 39,
+                "username": "MinakoOikawa"
+              },
+              {
+                "end": 191,
+                "id": "1055477446911225857",
+                "start": 183,
+                "username": "Yeuoly1"
+              },
+              {
+                "end": 352,
+                "id": "635682749",
+                "start": 343,
+                "username": "suji_yan"
+              }
+            ]
+          },
+          "text": "顶级码农穿女装，介绍一下AI圈的三位女装大佬\n\n岛娘（唐飞虎 / 小岛美奈子）@MinakoOikawa\n- Kimi 开发者关系负责人 + 高级研发相关角色\n- ACM亚洲区域赛多枚金牌、2015微软“编程之美”总冠军，前谷歌工程师，做过区块链创业（仙女座科技、《以太水浒》）\n- 最近在云桥大会上cos了DeepSeek的鲸鱼娘，再次出圈\n\n周宇（Yeuoly）@Yeuoly1\n- Dify核心后端工程师/工程侧负责人级别，主导过插件机制、Marketplace等关键模块，也是早期Agent核心开发者之一\n- 2026年初云栖大会AI分论坛登台分享，因为齐腰黑长发 + 清秀外形，现场和线上很多人第一眼认成女生，开口才破防，视频在抖音等平台播放量很高\n\nSuji Yan（严集）@suji_yan\n- Mask Network 创始人，早期区块链和 Web3 社区的活跃人物。\n- 曾参与早期程序员女装文化，在技术论坛和极客社区颇有辨识度。\n- 2016 年曾与唐飞虎一起参与 S1 论坛的 APP 现场开发直播"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 497,
+          "impression_count": 216032,
+          "like_count": 1188,
+          "quote_count": 33,
+          "reply_count": 22,
+          "retweet_count": 125
+        },
+        "reply_settings": "everyone",
+        "text": "顶级码农穿女装，介绍一下AI圈的三位女装大佬\n\n岛娘（唐飞虎 / 小岛美奈子）@MinakoOikawa\n- Kimi 开发者关系负责人 + 高级研发相关角色\n- ACM亚洲区域赛多枚金牌、2015微软“编程之美”总冠军，前谷歌工程师，做过区块链创业（仙女座科技、《以太水浒》）\n- https://t.co/FYjSZFYslT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2123944397935108146",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1114,
+          "following_count": 473,
+          "like_count": 24911,
+          "listed_count": 2,
+          "media_count": 108,
+          "tweet_count": 505
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-29T11:43:19.000Z",
+        "description": "Prev DevRel @ByteDance｜@intern_lm｜@OpenBMB\nRSI｜00后｜ISTJ｜薄肌｜金牛座\nBase Haidian｜Beijing",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 12,
+                "username": "ByteDance"
+              },
+              {
+                "end": 33,
+                "start": 23,
+                "username": "intern_lm"
+              },
+              {
+                "end": 42,
+                "start": 34,
+                "username": "OpenBMB"
+              }
+            ]
+          }
+        },
+        "id": "1597556755927826434",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123932061350396359",
+        "name": "Lynncc（薄肌版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1597556755927826434/1779673093",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058724277050818560/r34K_C86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 2006,
+          "like_count": 2851,
+          "listed_count": 11,
+          "media_count": 191,
+          "tweet_count": 1554
+        },
+        "url": "",
+        "username": "Lynncc6",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2123914875953176809",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26121,
+          "following_count": 6336,
+          "like_count": 100570,
+          "listed_count": 152,
+          "media_count": 2860,
+          "tweet_count": 70559
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2114573628058874297",
+    "created_at": "2026-10-26T07:59:19.000Z",
+    "display_text_range": [
+      13,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T08:59:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114627922896310766"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1945778316818161664",
+          "start": 0,
+          "username": "jiumeng8852"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114627922896310766",
+    "in_reply_to_user_id": "1945778316818161664",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114573628058874297",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiumeng8852 就我一个人注意到她毯子上是熊大吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60534,
+        "height": 624,
+        "media_key": "13_2114573573742297088",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114573573742297088/img/LUCAqfE38Y0tw02-.jpg",
+        "public_metrics": {
+          "view_count": 71703
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114573573742297088/vid/avc1/320x566/M8XIOgr5RdRlHzP-.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114573573742297088/vid/avc1/352x624/Vjv3J6_aNBtPd30M.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114573573742297088/pl/d2vwEMFqvUotSEXX.m3u8"
+          }
+        ],
+        "width": 352
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2114573573696221184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVh5djeXcAAMzZQ.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2114573628058874297",
+        "created_at": "2026-10-26T07:59:19.000Z",
+        "display_text_range": [
+          13,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:59:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114627922896310766"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1945778316818161664",
+              "start": 0,
+              "username": "jiumeng8852"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114627922896310766",
+        "in_reply_to_user_id": "1945778316818161664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114573628058874297",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiumeng8852 就我一个人注意到她毯子上是熊大吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114573573742297088",
+            "3_2114573573696221184"
+          ]
+        },
+        "author_id": "1945778316818161664",
+        "conversation_id": "2114573628058874297",
+        "created_at": "2026-10-26T04:23:34.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T05:23:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114573628058874297"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AHQ5gCoYHq",
+              "end": 43,
+              "expanded_url": "https://x.com/jiumeng8852/status/2114573628058874297/video/1",
+              "media_key": "13_2114573573742297088",
+              "start": 20,
+              "url": "https://t.co/AHQ5gCoYHq"
+            },
+            {
+              "display_url": "pic.x.com/AHQ5gCoYHq",
+              "end": 43,
+              "expanded_url": "https://x.com/jiumeng8852/status/2114573628058874297/video/1",
+              "media_key": "3_2114573573696221184",
+              "start": 20,
+              "url": "https://t.co/AHQ5gCoYHq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114573628058874297",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2114573573742297088"
+          },
+          {
+            "media_key": "3_2114573573696221184"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 117,
+          "impression_count": 102585,
+          "like_count": 269,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "大型挖矿抓包现场\n看的我都感到尴尬了😅 https://t.co/AHQ5gCoYHq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2114627922896310766",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 476,
+          "like_count": 23699,
+          "listed_count": 4,
+          "media_count": 80,
+          "tweet_count": 400
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-17T09:31:23.000Z",
+        "description": "少说话，多观察\n实测跨境收款、虚拟卡和出海工具\nAI web3 🇬🇧卡 🇺🇸卡 eSIM 爱好者 \nU 卡分享",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ucard-compare.ucardhub.workers.dev",
+                "end": 23,
+                "expanded_url": "https://ucard-compare.ucardhub.workers.dev/",
+                "start": 0,
+                "url": "https://t.co/chO61oMQML"
+              }
+            ]
+          }
+        },
+        "id": "1945778316818161664",
+        "is_identity_verified": false,
+        "location": "跨越爱琴海的波澜",
+        "most_recent_tweet_id": "2114624205857636621",
+        "name": "汐神",
+        "pinned_tweet_id": "2112840410347253789",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1945778316818161664/1786979077",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103103811187265536/dCYBS10O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5208,
+          "following_count": 4102,
+          "like_count": 348,
+          "listed_count": 0,
+          "media_count": 214,
+          "tweet_count": 1276
+        },
+        "url": "https://t.co/chO61oMQML",
+        "username": "jiumeng8852",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

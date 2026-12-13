@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2125832348487045177",
+    "created_at": "2026-11-26T07:58:03.000Z",
+    "display_text_range": [
+      10,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T08:58:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125861627270754507"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1663066129923981312",
+          "start": 0,
+          "username": "k1uchanQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125861627270754507",
+    "in_reply_to_user_id": "1663066129923981312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125832348487045177",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@k1uchanQ 在大学教学机房算比较好的了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2125832345295142912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYB5QUFaQAA4wgD.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2125832348487045177",
+        "created_at": "2026-11-26T07:58:03.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:58:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125861627270754507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1663066129923981312",
+              "start": 0,
+              "username": "k1uchanQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125861627270754507",
+        "in_reply_to_user_id": "1663066129923981312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125832348487045177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@k1uchanQ 在大学教学机房算比较好的了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125832345295142912"
+          ]
+        },
+        "author_id": "1663066129923981312",
+        "conversation_id": "2125832348487045177",
+        "created_at": "2026-11-26T06:01:42.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:01:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125832348487045177"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jASNL9FRjK",
+              "end": 32,
+              "expanded_url": "https://x.com/k1uchanQ/status/2125832348487045177/photo/1",
+              "media_key": "3_2125832345295142912",
+              "start": 9,
+              "url": "https://t.co/jASNL9FRjK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125832348487045177",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125832345295142912"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 415,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "学校电脑的配置🤔 https://t.co/jASNL9FRjK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2125861627270754507",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1127,
+          "following_count": 464,
+          "like_count": 25268,
+          "listed_count": 2,
+          "media_count": 118,
+          "tweet_count": 538
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-29T06:14:23.000Z",
+        "description": "阿弃Kiu-chan💫/🩵🩷🤍🩷🩵/hrt 26.10.17/生活日常/废话内容/技术分享/可能有负面情绪对不起！/杂鱼 @qiuylove/草飞 @zhweaa 喵ww/请与我互动！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 62,
+                "username": "qiuylove"
+              },
+              {
+                "end": 82,
+                "start": 75,
+                "username": "zhweaa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hwfqaa",
+                "end": 23,
+                "expanded_url": "https://t.me/hwfqaa",
+                "start": 0,
+                "url": "https://t.co/1KFAclDMee"
+              }
+            ]
+          }
+        },
+        "id": "1663066129923981312",
+        "is_identity_verified": true,
+        "location": "现在天津（上学） / 厦门（家） / 苏州",
+        "most_recent_tweet_id": "2125843679118295245",
+        "name": "🍥きうちゃん🍰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663066129923981312/1791855100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125563073473978368/MV3IxcIZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9237,
+          "following_count": 1363,
+          "like_count": 240141,
+          "listed_count": 8,
+          "media_count": 1642,
+          "tweet_count": 11429
+        },
+        "url": "https://t.co/1KFAclDMee",
+        "username": "k1uchanQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

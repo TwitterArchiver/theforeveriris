@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2127696520304848896"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      }
+    ],
+    "conversation_id": "2127696547857289617",
+    "created_at": "2026-12-01T09:29:22.000Z",
+    "display_text_range": [
+      0,
+      159
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T10:29:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127696547857289617"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xKIZzzhO1Z",
+          "end": 183,
+          "expanded_url": "https://x.com/theforeveriris/status/2127696547857289617/photo/1",
+          "media_key": "16_2127696520304848896",
+          "start": 160,
+          "url": "https://t.co/xKIZzzhO1Z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127696547857289617",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2127696520304848896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "百度的 unlimited-svg 真神了（2026 年的第几个震惊瘫坐？）\n\n过去我们使用普通模型要达成同样效果的 image2svg需要消耗大量的 token，这种困境往后不复存在了\n\n* 示例图明显的瑕疵也只有右侧的耳朵颜色错误，由于语义化的图层修改起来也极为容易。愿意微调参数和重复抽卡的或许可以得到更好的效果 https://t.co/xKIZzzhO1Z"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 442,
+        "media_key": "16_2127696520304848896",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYcYtlKa8AA47a6.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYcYtlKa8AA47a6.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2127696520304848896"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2127696547857289617",
+        "created_at": "2026-12-01T09:29:22.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:29:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127696547857289617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xKIZzzhO1Z",
+              "end": 183,
+              "expanded_url": "https://x.com/theforeveriris/status/2127696547857289617/photo/1",
+              "media_key": "16_2127696520304848896",
+              "start": 160,
+              "url": "https://t.co/xKIZzzhO1Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127696547857289617",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2127696520304848896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "百度的 unlimited-svg 真神了（2026 年的第几个震惊瘫坐？）\n\n过去我们使用普通模型要达成同样效果的 image2svg需要消耗大量的 token，这种困境往后不复存在了\n\n* 示例图明显的瑕疵也只有右侧的耳朵颜色错误，由于语义化的图层修改起来也极为容易。愿意微调参数和重复抽卡的或许可以得到更好的效果 https://t.co/xKIZzzhO1Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2127696547857289617",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 463,
+          "like_count": 25424,
+          "listed_count": 2,
+          "media_count": 121,
+          "tweet_count": 553
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

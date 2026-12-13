@@ -1,0 +1,392 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2122925209867186565",
+    "created_at": "2026-11-18T06:55:10.000Z",
+    "display_text_range": [
+      10,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T07:55:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122946698578419771"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1559445629004300290",
+          "start": 0,
+          "username": "nomi9724"
+        }
+      ],
+      "urls": [
+        {
+          "description": "如果决定对爬取的“药娘吧”数据进行脱敏后公开，优先处理以下几类信息，以降低识别个人身份的风险： - 用户标识信息：用户名、昵称、吧内等级/头衔、注册时间、发帖ID等。建议统一替换为随机生成的匿名ID（如 User_001、User_A3F9），并保持同一用户在不同帖子中的映射一致，以便研究时仍能追踪讨论链条。 - 直接联系方式与外部账号：QQ号、微信号、邮箱、手机号、其他社交平台链接、个人主",
+          "display_url": "x.com/i/grok/share/3…",
+          "end": 33,
+          "expanded_url": "https://x.com/i/grok/share/3e85c3d0c6b44566a6379d09f10bc572",
+          "images": [
+            {
+              "height": 1024,
+              "url": "https://pbs.twimg.com/news_img/2122946699912196096/Yi8vaejQ?format=png&name=orig",
+              "width": 1024
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2122946699912196096/Yi8vaejQ?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 10,
+          "status": 200,
+          "title": "药娘吧历史帖子爬取与数据处理建议",
+          "unwound_url": "https://x.com/i/grok/share/3e85c3d0c6b44566a6379d09f10bc572",
+          "url": "https://t.co/vPRLmcqOEr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122946698578419771",
+    "in_reply_to_user_id": "1559445629004300290",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122945202403094696",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nomi9724 https://t.co/vPRLmcqOEr，可以参考 Grok 的回答"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2122925209867186565",
+        "created_at": "2026-11-18T06:55:10.000Z",
+        "display_text_range": [
+          10,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:55:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122946698578419771"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1559445629004300290",
+              "start": 0,
+              "username": "nomi9724"
+            }
+          ],
+          "urls": [
+            {
+              "description": "如果决定对爬取的“药娘吧”数据进行脱敏后公开，优先处理以下几类信息，以降低识别个人身份的风险： - 用户标识信息：用户名、昵称、吧内等级/头衔、注册时间、发帖ID等。建议统一替换为随机生成的匿名ID（如 User_001、User_A3F9），并保持同一用户在不同帖子中的映射一致，以便研究时仍能追踪讨论链条。 - 直接联系方式与外部账号：QQ号、微信号、邮箱、手机号、其他社交平台链接、个人主",
+              "display_url": "x.com/i/grok/share/3…",
+              "end": 33,
+              "expanded_url": "https://x.com/i/grok/share/3e85c3d0c6b44566a6379d09f10bc572",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2122946699912196096/Yi8vaejQ?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2122946699912196096/Yi8vaejQ?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 10,
+              "status": 200,
+              "title": "药娘吧历史帖子爬取与数据处理建议",
+              "unwound_url": "https://x.com/i/grok/share/3e85c3d0c6b44566a6379d09f10bc572",
+              "url": "https://t.co/vPRLmcqOEr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122946698578419771",
+        "in_reply_to_user_id": "1559445629004300290",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122945202403094696",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nomi9724 https://t.co/vPRLmcqOEr，可以参考 Grok 的回答"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1559445629004300290",
+        "conversation_id": "2122925209867186565",
+        "created_at": "2026-11-18T06:49:13.000Z",
+        "display_text_range": [
+          16,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:49:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122945202403094696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721714145480114176",
+              "start": 0,
+              "username": "theforeveriris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122945202403094696",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122944347826176269",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theforeveriris 感觉如果不封吧的话，这些数据本来也是公开的\n\n不知道该做哪些脱敏，没有相关经验（）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2122946698578419771",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1104,
+          "following_count": 472,
+          "like_count": 24779,
+          "listed_count": 2,
+          "media_count": 102,
+          "tweet_count": 489
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-16T07:43:26.000Z",
+        "description": "05年初丨amab丨性别成迷丨求女性称呼丨hrt仅一次26.11.14丨hrt纠结TV丨人格连续性极差丨灰浪漫丨AuDHD丨INFJ丨不墙内不线下丨阴湿男大长相丨快餐化文史哲享受者丨V曲丨自动发送安慰和祝福的bot丨挣扎着前进丨\n\n天堂必须是倒置的\n\n匿名信箱：https://t.co/CaN9KZ9L4q\n频道↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nomi97241",
+                "end": 154,
+                "expanded_url": "https://ngl.link/nomi97241",
+                "start": 131,
+                "url": "https://t.co/CaN9KZ9L4q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+hS5ZisWvZZRjM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+hS5ZisWvZZRjMmM5",
+                "start": 0,
+                "url": "https://t.co/RPhbrGWLQF"
+              }
+            ]
+          }
+        },
+        "id": "1559445629004300290",
+        "is_identity_verified": false,
+        "location": "墙内",
+        "most_recent_tweet_id": "2122945202403094696",
+        "name": "Nomi9724🏳️‍⚧️",
+        "pinned_tweet_id": "2113119222209687671",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119859624086327296/-Q6PskLd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1294,
+          "following_count": 2487,
+          "like_count": 17061,
+          "listed_count": 1,
+          "media_count": 46,
+          "tweet_count": 3117
+        },
+        "url": "https://t.co/RPhbrGWLQF",
+        "username": "nomi9724",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

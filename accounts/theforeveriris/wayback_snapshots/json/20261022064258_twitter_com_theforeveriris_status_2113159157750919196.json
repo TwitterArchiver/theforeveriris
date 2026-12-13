@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2113110101607534793",
+    "created_at": "2026-10-22T06:42:58.000Z",
+    "display_text_range": [
+      25,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T07:42:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113159157750919196"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "745251682917900290",
+          "start": 0,
+          "username": "R_Afolie"
+        },
+        {
+          "end": 24,
+          "id": "1144143792",
+          "start": 10,
+          "username": "__Crazy_Kid__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113159157750919196",
+    "in_reply_to_user_id": "745251682917900290",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113140933298643053",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@R_Afolie @__Crazy_Kid__ 小程序是前端啊....用了微信自定义的标记语言和样式表以及微信特有的 API 和组件，并运行在微信这个宿主上的特殊前端。和后端用什么语言有什么关系呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2113110101607534793",
+        "created_at": "2026-10-22T06:42:58.000Z",
+        "display_text_range": [
+          25,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T07:42:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113159157750919196"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "745251682917900290",
+              "start": 0,
+              "username": "R_Afolie"
+            },
+            {
+              "end": 24,
+              "id": "1144143792",
+              "start": 10,
+              "username": "__Crazy_Kid__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113159157750919196",
+        "in_reply_to_user_id": "745251682917900290",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113140933298643053",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@R_Afolie @__Crazy_Kid__ 小程序是前端啊....用了微信自定义的标记语言和样式表以及微信特有的 API 和组件，并运行在微信这个宿主上的特殊前端。和后端用什么语言有什么关系呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "745251682917900290",
+        "conversation_id": "2113110101607534793",
+        "created_at": "2026-10-22T05:30:33.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T06:30:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113140933298643053"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1144143792",
+              "start": 0,
+              "username": "__Crazy_Kid__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113140933298643053",
+        "in_reply_to_user_id": "1144143792",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 729,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113110101607534793",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@__Crazy_Kid__ 小程序也是走PHP吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2113159157750919196",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1088,
+          "following_count": 475,
+          "like_count": 23477,
+          "listed_count": 4,
+          "media_count": 75,
+          "tweet_count": 375
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-21T13:47:02.000Z",
+        "description": "Try again if you fail, try again if you fail again.\ndon't wait action now.\njust do it",
+        "id": "745251682917900290",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113140933298643053",
+        "name": "R_Afolie",
+        "pinned_tweet_id": "1730011197578363127",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/745251682917900290/1729179020",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1673367164114604039/UTw_dJsR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 238,
+          "following_count": 1127,
+          "like_count": 14702,
+          "listed_count": 9,
+          "media_count": 163,
+          "tweet_count": 1312
+        },
+        "url": "",
+        "username": "R_Afolie",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-03T04:12:28.000Z",
+        "description": "Backend Developer / Vibe Coding / Rhythm Game Fever /バンドリ! / 全网首台maimai痛车车主(四个轮) / 🇨🇳 中文 🇭🇰🇲🇴粵語 🇯🇵日本語(N5レベル初心)\nBuilding https://t.co/7U2e6cCH9L",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "maimai-net.cn",
+                "end": 143,
+                "expanded_url": "https://maimai-net.cn/",
+                "start": 120,
+                "url": "https://t.co/7U2e6cCH9L"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "crazykid.moe",
+                "end": 23,
+                "expanded_url": "https://crazykid.moe/",
+                "start": 0,
+                "url": "https://t.co/bAk8eap0XQ"
+              }
+            ]
+          }
+        },
+        "id": "1144143792",
+        "is_identity_verified": true,
+        "location": "中国",
+        "most_recent_tweet_id": "2113129100806398373",
+        "name": "CrazyKid",
+        "pinned_tweet_id": "1709067298974371886",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144143792/1791219129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1871838337549606912/3vqW7t43_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6467,
+          "following_count": 1451,
+          "like_count": 19835,
+          "listed_count": 34,
+          "media_count": 11324,
+          "tweet_count": 52066
+        },
+        "url": "https://t.co/bAk8eap0XQ",
+        "username": "__Crazy_Kid__",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

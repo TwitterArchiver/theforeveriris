@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2119604490827715050",
+    "created_at": "2026-11-09T05:12:54.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T06:12:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119659474655035836"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1235495262870790149",
+          "start": 0,
+          "username": "subframe7536"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119659474655035836",
+    "in_reply_to_user_id": "1235495262870790149",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119604490827715050",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@subframe7536 对吧对吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2119604490827715050",
+        "created_at": "2026-11-09T05:12:54.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:12:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119659474655035836"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1235495262870790149",
+              "start": 0,
+              "username": "subframe7536"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119659474655035836",
+        "in_reply_to_user_id": "1235495262870790149",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119604490827715050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@subframe7536 对吧对吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1235495262870790149",
+        "conversation_id": "2119604490827715050",
+        "created_at": "2026-11-09T01:34:25.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T02:34:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119604490827715050"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119604490827715050",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4697,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不是rust编译也太慢了吧😅😅😅我想跑路mygo了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2119659474655035836",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1103,
+          "following_count": 476,
+          "like_count": 24519,
+          "listed_count": 2,
+          "media_count": 92,
+          "tweet_count": 453
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-05T09:20:10.000Z",
+        "description": "Creative programmer and anime/game/music/font lover\n\nWhat I built: Maple Mono\n\n#PGR #WutheringWaves",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 83,
+                "start": 79,
+                "tag": "PGR"
+              },
+              {
+                "end": 99,
+                "start": 84,
+                "tag": "WutheringWaves"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/subframe7536",
+                "end": 23,
+                "expanded_url": "https://github.com/subframe7536",
+                "start": 0,
+                "url": "https://t.co/KjOHkApx2S"
+              }
+            ]
+          }
+        },
+        "id": "1235495262870790149",
+        "is_identity_verified": false,
+        "location": "China, Hangzhou",
+        "most_recent_tweet_id": "2119656210777674001",
+        "name": "Song",
+        "pinned_tweet_id": "1901283336305447360",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1235495262870790149/1759967216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1563074770123771906/_KpgKQP4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 255,
+          "like_count": 1869,
+          "listed_count": 3,
+          "media_count": 78,
+          "tweet_count": 865
+        },
+        "url": "https://t.co/KjOHkApx2S",
+        "username": "subframe7536",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

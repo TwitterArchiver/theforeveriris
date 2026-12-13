@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2122938169863868660",
+    "created_at": "2026-11-18T08:36:29.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T09:36:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122972196239024144"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1616035120464691201",
+          "start": 0,
+          "username": "vibemutsumi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122972196239024144",
+    "in_reply_to_user_id": "1616035120464691201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122938169863868660",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@vibemutsumi 简直就是我😭"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 748286,
+        "height": 1080,
+        "media_key": "13_2122937241169522688",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122937241169522688/img/5aqmnmnzqsET61_O.jpg",
+        "public_metrics": {
+          "view_count": 6427
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122937241169522688/vid/avc1/640x360/ORV_rMr08_riiVjo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122937241169522688/pl/HADD0LZEYe_YyUDF.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122937241169522688/vid/avc1/1280x720/TqOxKqEGbqJk0lZ1.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122937241169522688/vid/avc1/1920x1080/YXHuz11wlbCaBqZJ.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122937241169522688/vid/avc1/480x270/DpGw8VkqkXXSkvIK.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2122938169863868660",
+        "created_at": "2026-11-18T08:36:29.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T09:36:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122972196239024144"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1616035120464691201",
+              "start": 0,
+              "username": "vibemutsumi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122972196239024144",
+        "in_reply_to_user_id": "1616035120464691201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122938169863868660",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@vibemutsumi 简直就是我😭"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122937241169522688"
+          ]
+        },
+        "author_id": "1616035120464691201",
+        "conversation_id": "2122938169863868660",
+        "created_at": "2026-11-18T06:21:16.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T07:21:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122938169863868660"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xmq9WmXE79",
+              "end": 100,
+              "expanded_url": "https://x.com/vibemutsumi/status/2122938169863868660/video/1",
+              "media_key": "13_2122937241169522688",
+              "start": 77,
+              "url": "https://t.co/Xmq9WmXE79"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122938169863868660",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122937241169522688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 10441,
+          "like_count": 146,
+          "quote_count": 1,
+          "reply_count": 21,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "今天体验的人生副本是：沉迷vibe coding走火入魔的ai嘉豪\n\n（ai文案，ai配音，ai生图，ai剪辑，不针对任何人，随便模仿做着玩的别骂我🤤） https://t.co/Xmq9WmXE79"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2122972196239024144",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1104,
+          "following_count": 472,
+          "like_count": 24781,
+          "listed_count": 2,
+          "media_count": 102,
+          "tweet_count": 490
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-19T11:29:43.000Z",
+        "description": "大一 人工智能专业\n菜鸡，发一些人类slop\ntg：\nhttps://t.co/A5K3gnv6AJ\n欢迎扩列喵",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/todzheng25",
+                "end": 50,
+                "expanded_url": "https://t.me/todzheng25",
+                "start": 27,
+                "url": "https://t.co/A5K3gnv6AJ"
+              }
+            ]
+          }
+        },
+        "id": "1616035120464691201",
+        "is_identity_verified": false,
+        "location": "2.05 km",
+        "most_recent_tweet_id": "2122966761121395043",
+        "name": "vibe睦头人",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1616035120464691201/1788323013",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088093035582390272/d1WXK8ju_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2296,
+          "following_count": 1349,
+          "like_count": 13977,
+          "listed_count": 4,
+          "media_count": 278,
+          "tweet_count": 3929
+        },
+        "url": "",
+        "username": "vibemutsumi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

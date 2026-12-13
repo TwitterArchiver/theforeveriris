@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2129866597045354911",
+    "created_at": "2026-12-08T09:07:55.000Z",
+    "display_text_range": [
+      15,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T10:07:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130227863513149860"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3393895961",
+          "start": 0,
+          "username": "star_ocean_XX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130227863513149860",
+    "in_reply_to_user_id": "3393895961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130227454468116555",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@star_ocean_XX 实际上是不含 AI 工具的传统开发（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2129866597045354911",
+        "created_at": "2026-12-08T09:07:55.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T10:07:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130227863513149860"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3393895961",
+              "start": 0,
+              "username": "star_ocean_XX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130227863513149860",
+        "in_reply_to_user_id": "3393895961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130227454468116555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@star_ocean_XX 实际上是不含 AI 工具的传统开发（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3393895961",
+        "conversation_id": "2129866597045354911",
+        "created_at": "2026-12-08T09:06:17.000Z",
+        "display_text_range": [
+          16,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T10:06:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130227454468116555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721714145480114176",
+              "start": 0,
+              "username": "theforeveriris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130227454468116555",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129866597045354911",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theforeveriris 很正常啊，用AI工具做传统开发嘛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2130227863513149860",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1158,
+          "following_count": 462,
+          "like_count": 25569,
+          "listed_count": 2,
+          "media_count": 126,
+          "tweet_count": 586
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-07-29T14:15:08.000Z",
+        "description": "👨🏻‍💻独立开发者 & AI重度依赖症患者🤖\n\n📈美股投资者 & 缅A投机者 & 币圈狂徒(赌狗🤡)\n\n全方面亏钱🏂🥾🏀🎱🏸🎾🤿🏋️‍♂️🏌️‍♂️🏇🏄🏻‍♂️🏊‍♂️🧗‍♂️🚴‍♂️⛺️🏔️🏍️🏆\n\n#Bitget 邀请码：7277\n#OKX 邀请码：BTC8881",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 108,
+                "start": 101,
+                "tag": "Bitget"
+              },
+              {
+                "end": 122,
+                "start": 118,
+                "tag": "OKX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xiaoxiavip.qzz.io",
+                "end": 23,
+                "expanded_url": "https://xiaoxiavip.qzz.io/",
+                "start": 0,
+                "url": "https://t.co/NLEgxX993F"
+              }
+            ]
+          }
+        },
+        "id": "3393895961",
+        "is_identity_verified": false,
+        "location": "VPS清单👉",
+        "most_recent_tweet_id": "2130227454468116555",
+        "name": "星海",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3393895961/1787279371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090625728593428480/3ST9HzKb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 46,
+          "like_count": 9,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 35
+        },
+        "url": "https://t.co/NLEgxX993F",
+        "username": "star_ocean_XX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

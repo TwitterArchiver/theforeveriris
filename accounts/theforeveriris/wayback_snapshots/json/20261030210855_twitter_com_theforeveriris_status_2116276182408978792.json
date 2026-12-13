@@ -1,0 +1,409 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2116236648359006514",
+    "created_at": "2026-10-30T21:08:55.000Z",
+    "display_text_range": [
+      12,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T22:08:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116276182408978792"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1813556838815911937",
+          "start": 0,
+          "username": "wangzan101"
+        }
+      ],
+      "urls": [
+        {
+          "description": "无线配对太不优雅了，谁会想要打开设置进入开发者再点击无线调试并选择配对码呢？倘若我在户外一个没有 wifi 的环境那简直糟糕透顶了先生！ 建议添加基于 shizuku 授予应用 ADB 权限、给予启动权限的 ADB 命令和基于 root 授权。",
+          "display_url": "github.com/wangzan101/Mik…",
+          "end": 54,
+          "expanded_url": "https://github.com/wangzan101/Mika/issues/17",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2116276188763316224/38Wbu5ik?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2116276188763316224/38Wbu5ik?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 31,
+          "status": 200,
+          "title": "feat(adb)：建议除无线调试配对外添加 shizuku 授权与 root 启动 · Issue #17 · wangzan101/Mika",
+          "unwound_url": "https://github.com/wangzan101/Mika/issues/17",
+          "url": "https://t.co/UrjsSdcC0w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116276182408978792",
+    "in_reply_to_user_id": "1813556838815911937",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116236648359006514",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wangzan101 我觉得需要改掉拖沓麻烦的授权流程先生 https://t.co/UrjsSdcC0w"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1996,
+        "media_key": "3_2116235549573099520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV5hBSFbsAAyety.jpg",
+        "width": 3714
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2116236648359006514",
+        "created_at": "2026-10-30T21:08:55.000Z",
+        "display_text_range": [
+          12,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T22:08:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116276182408978792"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1813556838815911937",
+              "start": 0,
+              "username": "wangzan101"
+            }
+          ],
+          "urls": [
+            {
+              "description": "无线配对太不优雅了，谁会想要打开设置进入开发者再点击无线调试并选择配对码呢？倘若我在户外一个没有 wifi 的环境那简直糟糕透顶了先生！ 建议添加基于 shizuku 授予应用 ADB 权限、给予启动权限的 ADB 命令和基于 root 授权。",
+              "display_url": "github.com/wangzan101/Mik…",
+              "end": 54,
+              "expanded_url": "https://github.com/wangzan101/Mika/issues/17",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2116276188763316224/38Wbu5ik?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2116276188763316224/38Wbu5ik?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 31,
+              "status": 200,
+              "title": "feat(adb)：建议除无线调试配对外添加 shizuku 授权与 root 启动 · Issue #17 · wangzan101/Mika",
+              "unwound_url": "https://github.com/wangzan101/Mika/issues/17",
+              "url": "https://t.co/UrjsSdcC0w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116276182408978792",
+        "in_reply_to_user_id": "1813556838815911937",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116236648359006514",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wangzan101 我觉得需要改掉拖沓麻烦的授权流程先生 https://t.co/UrjsSdcC0w"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116235549573099520"
+          ]
+        },
+        "author_id": "1813556838815911937",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Open source",
+              "id": "849075430715936768",
+              "name": "Open source"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026820777",
+              "name": "Android"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Open source",
+              "id": "849075430715936768",
+              "name": "Open source"
+            }
+          }
+        ],
+        "conversation_id": "2116236648359006514",
+        "created_at": "2026-10-30T18:31:49.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T19:31:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116236648359006514"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0DdUhJpDfX",
+              "end": 171,
+              "expanded_url": "https://x.com/wangzan101/status/2116236648359006514/photo/1",
+              "media_key": "3_2116235549573099520",
+              "start": 148,
+              "url": "https://t.co/0DdUhJpDfX"
+            },
+            {
+              "display_url": "x.com/wangzan101/sta…",
+              "end": 195,
+              "expanded_url": "https://twitter.com/wangzan101/status/2116225557566550434",
+              "start": 172,
+              "url": "https://t.co/QpwgnZ6yr3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116236648359006514",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116235549573099520"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "激动的心，颤抖的手，Mika 发布 48 小时不到，已经 1000 star的，刚发布的时候绝对没想到项目这么受欢迎，感谢大家的支持。\n\n大家提的问题都在加班加点修复，MCP、语音唤起、root、决策模型…… 更多的功能特性正在赶来的路上，争取把 Mika做成最好用的 phone Agent。\n\n再次感谢大家，如果你也喜欢这个项目，欢迎转发分享，有任何想要的新功能，也欢迎提出。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 980,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116225557566550434",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "激动的心，颤抖的手，Mika 发布 48 小时不到，已经 1000 star的，刚发布的时候绝对没想到项目这么受欢迎，感谢大家的支持。\n\n大家提的问题都在加班加点修复，MCP、语音唤起、root、决策模型…… 更多的功能特性正在赶来的路上，争取把 Mika做成最好用的 phone Agent。 https://t.co/0DdUhJpDfX https://t.co/QpwgnZ6yr3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2116276182408978792",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 477,
+          "like_count": 23921,
+          "listed_count": 4,
+          "media_count": 84,
+          "tweet_count": 407
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-17T12:50:37.000Z",
+        "description": "AI Builder ：Explore, then record.\nBuilding ：https://t.co/4VzBHsaQml",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/wangzan101/mika",
+                "end": 67,
+                "expanded_url": "http://github.com/wangzan101/mika",
+                "start": 44,
+                "url": "https://t.co/4VzBHsaQml"
+              }
+            ]
+          }
+        },
+        "id": "1813556838815911937",
+        "is_identity_verified": true,
+        "location": "社交媒体影响者",
+        "most_recent_tweet_id": "2116274644512891357",
+        "name": "王赞",
+        "pinned_tweet_id": "2116225557566550434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1813556838815911937/1766637913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2018970089199112193/Ds0vM7cd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13395,
+          "following_count": 1189,
+          "like_count": 5879,
+          "listed_count": 103,
+          "media_count": 540,
+          "tweet_count": 1725
+        },
+        "url": "",
+        "username": "wangzan101",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

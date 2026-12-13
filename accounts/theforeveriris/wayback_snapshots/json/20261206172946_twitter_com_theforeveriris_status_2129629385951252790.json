@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2129503847957823720",
+    "created_at": "2026-12-06T17:29:46.000Z",
+    "display_text_range": [
+      10,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T18:29:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129629385951252790"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1680105152",
+          "start": 0,
+          "username": "skaas777"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129629385951252790",
+    "in_reply_to_user_id": "1680105152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129503847957823720",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@skaas777 这个不是我们的小喜鹊软件吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 186,
+        "media_key": "3_2129503837371396096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2EdR5acAAn1HD.png",
+        "width": 538
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2129503847957823720",
+        "created_at": "2026-12-06T17:29:46.000Z",
+        "display_text_range": [
+          10,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:29:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129629385951252790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1680105152",
+              "start": 0,
+              "username": "skaas777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129629385951252790",
+        "in_reply_to_user_id": "1680105152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129503847957823720",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@skaas777 这个不是我们的小喜鹊软件吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129503837371396096"
+          ]
+        },
+        "author_id": "1680105152",
+        "conversation_id": "2129503847957823720",
+        "created_at": "2026-12-06T09:10:56.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T10:10:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129503847957823720"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TlJd8W8VVb",
+              "end": 59,
+              "expanded_url": "https://x.com/skaas777/status/2129503847957823720/photo/1",
+              "media_key": "3_2129503837371396096",
+              "start": 36,
+              "url": "https://t.co/TlJd8W8VVb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129503847957823720",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129503837371396096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6050,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "现在的软件都疯了吧\n\n我就48小时没更新\n\n发了 669 个版本？？？ https://t.co/TlJd8W8VVb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2129629385951252790",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1148,
+          "following_count": 462,
+          "like_count": 25491,
+          "listed_count": 2,
+          "media_count": 125,
+          "tweet_count": 575
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-08-18T07:24:14.000Z",
+        "description": "把工具做出来，把过程公开。\n一人 + AI。持续公开从 0 到 1 的全过程。\n主页：https://t.co/ty3jze3h2r",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "jasonlee.grok.me",
+                "end": 66,
+                "expanded_url": "https://jasonlee.grok.me",
+                "start": 43,
+                "url": "https://t.co/ty3jze3h2r"
+              }
+            ]
+          }
+        },
+        "id": "1680105152",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2129611778548183463",
+        "name": "Jason Lee",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680105152/1759324506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973376105307578369/TWS2NpAE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7282,
+          "following_count": 1327,
+          "like_count": 48720,
+          "listed_count": 47,
+          "media_count": 3968,
+          "tweet_count": 16449
+        },
+        "url": "",
+        "username": "skaas777",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

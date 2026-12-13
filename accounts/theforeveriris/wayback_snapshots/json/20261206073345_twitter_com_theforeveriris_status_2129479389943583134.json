@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2129478799175860302",
+    "created_at": "2026-12-06T07:33:45.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T08:33:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129479389943583134"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2117095333520175104",
+          "start": 0,
+          "username": "maobohe002"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129479389943583134",
+    "in_reply_to_user_id": "2117095333520175104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129478799175860302",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@maobohe002 这正是我想看的"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 57353,
+        "height": 1280,
+        "media_key": "13_2129478254621061120",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129478254621061120/img/-NoK_Dx7c4HZgJ_j.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129478254621061120/vid/avc1/320x568/Esv84lbYm02-SZ4-.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129478254621061120/vid/avc1/480x852/qxgZ8FSr3ahrFQQJ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129478254621061120/vid/avc1/720x1280/xGPpklZjyqYtkOLM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129478254621061120/pl/2LlDPDHx1_GdkC6_.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2129478799175860302",
+        "created_at": "2026-12-06T07:33:45.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:33:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129479389943583134"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2117095333520175104",
+              "start": 0,
+              "username": "maobohe002"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129479389943583134",
+        "in_reply_to_user_id": "2117095333520175104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129478799175860302",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@maobohe002 这正是我想看的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129478254621061120"
+          ]
+        },
+        "author_id": "2117095333520175104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2129478799175860302",
+        "created_at": "2026-12-06T07:31:24.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T08:31:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129478799175860302"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kqKsQxjTJ6",
+              "end": 56,
+              "expanded_url": "https://x.com/maobohe002/status/2129478799175860302/video/1",
+              "media_key": "13_2129478254621061120",
+              "start": 33,
+              "url": "https://t.co/kqKsQxjTJ6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129478799175860302",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2129478254621061120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 33,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "《阿雅超猫系列》\n继续更新织窃cp哦～\n这个系列还有很多视频哦～ https://t.co/kqKsQxjTJ6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2129479389943583134",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1148,
+          "following_count": 462,
+          "like_count": 25480,
+          "listed_count": 2,
+          "media_count": 125,
+          "tweet_count": 571
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-02T03:24:35.000Z",
+        "description": "老号密码忘了 @maolaoshi006\n坐标江浙沪。不卖视频图包纯做爱可 173/65kg攒钱版。含糖:TS极度性瘾。喜欢瑟瑟哦想找我玩可以私信哦",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 7,
+                "username": "maolaoshi006"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/yizhimaobohe002",
+                "end": 23,
+                "expanded_url": "http://t.me/yizhimaobohe002",
+                "start": 0,
+                "url": "https://t.co/bhDGtCFTKW"
+              }
+            ]
+          }
+        },
+        "id": "2117095333520175104",
+        "is_identity_verified": false,
+        "location": "🚪66\n聊天群↓",
+        "most_recent_tweet_id": "2129478799175860302",
+        "name": "猫薄荷TS互推（江浙沪珠三角接）",
+        "pinned_tweet_id": "2121466017876742629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117095333520175104/1794631279",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121464067902824449/kSIuzvkk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18265,
+          "following_count": 107,
+          "like_count": 432,
+          "listed_count": 31,
+          "media_count": 31,
+          "tweet_count": 774
+        },
+        "url": "https://t.co/bhDGtCFTKW",
+        "username": "maobohe002",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

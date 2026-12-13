@@ -1,0 +1,464 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124126761948766208",
+        "3_2124126775680860160",
+        "3_2124126786359578624"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1462809874195042313",
+          "name": "Computer software"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "id": "1462809919204122628",
+          "name": "Multimedia & design software"
+        }
+      }
+    ],
+    "conversation_id": "2124126793838043507",
+    "created_at": "2026-11-21T13:04:26.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:04:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124126793838043507"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cobqoQMT96",
+          "end": 132,
+          "expanded_url": "https://x.com/theforeveriris/status/2124126793838043507/photo/1",
+          "media_key": "3_2124126761948766208",
+          "start": 109,
+          "url": "https://t.co/cobqoQMT96"
+        },
+        {
+          "display_url": "pic.x.com/cobqoQMT96",
+          "end": 132,
+          "expanded_url": "https://x.com/theforeveriris/status/2124126793838043507/photo/2",
+          "media_key": "3_2124126775680860160",
+          "start": 109,
+          "url": "https://t.co/cobqoQMT96"
+        },
+        {
+          "display_url": "pic.x.com/cobqoQMT96",
+          "end": 132,
+          "expanded_url": "https://x.com/theforeveriris/status/2124126793838043507/photo/3",
+          "media_key": "3_2124126786359578624",
+          "start": 109,
+          "url": "https://t.co/cobqoQMT96"
+        },
+        {
+          "display_url": "x.com/theforeveriris…",
+          "end": 156,
+          "expanded_url": "https://twitter.com/theforeveriris/status/2117994406456467538",
+          "start": 133,
+          "url": "https://t.co/NwcBHwfeD1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124126793838043507",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124126761948766208"
+      },
+      {
+        "media_key": "3_2124126775680860160"
+      },
+      {
+        "media_key": "3_2124126786359578624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117994406456467538",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "分享 2 件开心的事：\n\n- 自从 4 天前提交 MR，我的 simple voice tools for trans 终于成功上架了 F-Droid\n- 花费半个小时学会了怎么吹泡泡糖（也算圆了我小时候的一个心愿） https://t.co/cobqoQMT96 https://t.co/NwcBHwfeD1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3387,
+        "media_key": "3_2124126761948766208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpqCS_bYAApYWZ.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3242,
+        "media_key": "3_2124126775680860160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpqDGJagAAmn9x.jpg",
+        "width": 1843
+      },
+      {
+        "height": 347,
+        "media_key": "3_2124126786359578624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpqDt7a0AAmZ1J.jpg",
+        "width": 790
+      },
+      {
+        "height": 3921,
+        "media_key": "3_2117994360948310017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSgplCawAEnnmV.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3906,
+        "media_key": "3_2117994375821287424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSgqccaYAACpEQ.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3901,
+        "media_key": "3_2117994392430706688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSgraUaAAAwEVM.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124126761948766208",
+            "3_2124126775680860160",
+            "3_2124126786359578624"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1462809874195042313",
+              "name": "Computer software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1462809919204122628",
+              "name": "Multimedia & design software"
+            }
+          }
+        ],
+        "conversation_id": "2124126793838043507",
+        "created_at": "2026-11-21T13:04:26.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:04:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124126793838043507"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cobqoQMT96",
+              "end": 132,
+              "expanded_url": "https://x.com/theforeveriris/status/2124126793838043507/photo/1",
+              "media_key": "3_2124126761948766208",
+              "start": 109,
+              "url": "https://t.co/cobqoQMT96"
+            },
+            {
+              "display_url": "pic.x.com/cobqoQMT96",
+              "end": 132,
+              "expanded_url": "https://x.com/theforeveriris/status/2124126793838043507/photo/2",
+              "media_key": "3_2124126775680860160",
+              "start": 109,
+              "url": "https://t.co/cobqoQMT96"
+            },
+            {
+              "display_url": "pic.x.com/cobqoQMT96",
+              "end": 132,
+              "expanded_url": "https://x.com/theforeveriris/status/2124126793838043507/photo/3",
+              "media_key": "3_2124126786359578624",
+              "start": 109,
+              "url": "https://t.co/cobqoQMT96"
+            },
+            {
+              "display_url": "x.com/theforeveriris…",
+              "end": 156,
+              "expanded_url": "https://twitter.com/theforeveriris/status/2117994406456467538",
+              "start": 133,
+              "url": "https://t.co/NwcBHwfeD1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124126793838043507",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124126761948766208"
+          },
+          {
+            "media_key": "3_2124126775680860160"
+          },
+          {
+            "media_key": "3_2124126786359578624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117994406456467538",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "分享 2 件开心的事：\n\n- 自从 4 天前提交 MR，我的 simple voice tools for trans 终于成功上架了 F-Droid\n- 花费半个小时学会了怎么吹泡泡糖（也算圆了我小时候的一个心愿） https://t.co/cobqoQMT96 https://t.co/NwcBHwfeD1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117994360948310017",
+            "3_2117994375821287424",
+            "3_2117994392430706688"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1462809874195042313",
+              "name": "Computer software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1462809919204122628",
+              "name": "Multimedia & design software"
+            }
+          }
+        ],
+        "conversation_id": "2117994406456467538",
+        "created_at": "2026-11-04T14:56:31.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:56:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117994406456467538"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "跨性别嗓音检测和训练工具：Web Audio API 驱动的基频/共振峰/能量分析与训练追踪. Contribute to theforeveriris/simple-voice-tools-for-trans development by creating an account on GitHub.",
+              "display_url": "github.com/theforeveriris…",
+              "end": 87,
+              "expanded_url": "https://github.com/theforeveriris/simple-voice-tools-for-trans",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2117994413838487553/BHwBwrrt?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117994413838487553/BHwBwrrt?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 64,
+              "status": 200,
+              "title": "GitHub - theforeveriris/simple-voice-tools-for-trans: 跨性别嗓音检测和训练工具：Web Audio API 驱动的基频/共振峰/能量分析与训练追踪",
+              "unwound_url": "https://github.com/theforeveriris/simple-voice-tools-for-trans",
+              "url": "https://t.co/0LF9RWruKX"
+            },
+            {
+              "display_url": "pic.x.com/VUY3VIAkdr",
+              "end": 131,
+              "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+              "media_key": "3_2117994360948310017",
+              "start": 108,
+              "url": "https://t.co/VUY3VIAkdr"
+            },
+            {
+              "display_url": "pic.x.com/VUY3VIAkdr",
+              "end": 131,
+              "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/2",
+              "media_key": "3_2117994375821287424",
+              "start": 108,
+              "url": "https://t.co/VUY3VIAkdr"
+            },
+            {
+              "display_url": "pic.x.com/VUY3VIAkdr",
+              "end": 131,
+              "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/3",
+              "media_key": "3_2117994392430706688",
+              "start": 108,
+              "url": "https://t.co/VUY3VIAkdr"
+            },
+            {
+              "display_url": "x.com/theforeveriris…",
+              "end": 155,
+              "expanded_url": "https://twitter.com/theforeveriris/status/2109544366805316005",
+              "start": 132,
+              "url": "https://t.co/ygVVKeLvFR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117994406456467538",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117994360948310017"
+          },
+          {
+            "media_key": "3_2117994375821287424"
+          },
+          {
+            "media_key": "3_2117994392430706688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 5638,
+          "like_count": 68,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109544366805316005",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果你想体验通过人工智能咨询自己的声音问题和训练计划，可以试试我们的 simple voice tools for trans（https://t.co/0LF9RWruKX）\n\n已支持图表引用和生成式 UI 组件 https://t.co/VUY3VIAkdr https://t.co/ygVVKeLvFR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2124126793838043507",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1121,
+          "following_count": 474,
+          "like_count": 24973,
+          "listed_count": 2,
+          "media_count": 111,
+          "tweet_count": 512
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

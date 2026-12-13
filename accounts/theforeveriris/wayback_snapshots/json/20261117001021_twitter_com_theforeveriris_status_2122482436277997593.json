@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2122265083032248337",
+    "created_at": "2026-11-17T00:10:21.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T01:10:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122482436277997593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1550267641914597376",
+          "start": 0,
+          "username": "object_nullll"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122482436277997593",
+    "in_reply_to_user_id": "1550267641914597376",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122265083032248337",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@object_nullll 这个有意思"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 670,
+        "media_key": "3_2122264714776551424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPMg4uaIAACfqp.jpg",
+        "width": 2315
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2122265083032248337",
+        "created_at": "2026-11-17T00:10:21.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:10:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122482436277997593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1550267641914597376",
+              "start": 0,
+              "username": "object_nullll"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122482436277997593",
+        "in_reply_to_user_id": "1550267641914597376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122265083032248337",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@object_nullll 这个有意思"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122264714776551424"
+          ]
+        },
+        "author_id": "1550267641914597376",
+        "conversation_id": "2122265083032248337",
+        "created_at": "2026-11-16T09:46:40.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T10:46:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122265083032248337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OIZBi0yzUk",
+              "end": 119,
+              "expanded_url": "https://x.com/object_nullll/status/2122265083032248337/photo/1",
+              "media_key": "3_2122264714776551424",
+              "start": 96,
+              "url": "https://t.co/OIZBi0yzUk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122265083032248337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122264714776551424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 26,
+          "impression_count": 3567,
+          "like_count": 24,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Eta 的新 feature，带依赖关系的 task。\n\n超越简单的「新建任务+手动启动」，你的助手不仅能自动创建任务，还能声明任务的依赖，交到你手上的是重新可视，依赖清晰，环节完整的计划。 https://t.co/OIZBi0yzUk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2122482436277997593",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1111,
+          "following_count": 477,
+          "like_count": 24724,
+          "listed_count": 2,
+          "media_count": 100,
+          "tweet_count": 483
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-21T23:53:16.000Z",
+        "description": "左翼改良主义。如果冻土永不融化，我希望我身边至少是暖和的。\n\n如果你想支持我，请使用我的产品 Eta https://t.co/fB0WVrxZ5U",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/0xfe-project/e…",
+                "end": 74,
+                "expanded_url": "https://github.com/0xfe-project/eta",
+                "start": 51,
+                "url": "https://t.co/fB0WVrxZ5U"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akr.moe",
+                "end": 23,
+                "expanded_url": "https://akr.moe",
+                "start": 0,
+                "url": "https://t.co/q2OokfvflP"
+              }
+            ]
+          }
+        },
+        "id": "1550267641914597376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122391065823162862",
+        "name": "AKR",
+        "pinned_tweet_id": "2121260856055152690",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102032737943379968/94azEmY2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4930,
+          "following_count": 1047,
+          "like_count": 6927,
+          "listed_count": 29,
+          "media_count": 332,
+          "tweet_count": 5665
+        },
+        "url": "https://t.co/q2OokfvflP",
+        "username": "object_nullll",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

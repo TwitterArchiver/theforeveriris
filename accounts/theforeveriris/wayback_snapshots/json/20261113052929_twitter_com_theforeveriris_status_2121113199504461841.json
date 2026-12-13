@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121113181116604416"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2120906313962287570",
+    "created_at": "2026-11-13T05:29:29.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T06:29:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121113199504461841"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1902420673",
+          "start": 0,
+          "username": "ZacharyZhang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KobAswN1hz",
+          "end": 41,
+          "expanded_url": "https://x.com/theforeveriris/status/2121113199504461841/photo/1",
+          "media_key": "3_2121113181116604416",
+          "start": 18,
+          "url": "https://t.co/KobAswN1hz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121113199504461841",
+    "in_reply_to_user_id": "1902420673",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2121113181116604416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120906313962287570",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ZacharyZhang wow https://t.co/KobAswN1hz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 769,
+        "media_key": "3_2121113181116604416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-1MzjaoAA03DP.png",
+        "width": 445
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121113181116604416"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2120906313962287570",
+        "created_at": "2026-11-13T05:29:29.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:29:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121113199504461841"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1902420673",
+              "start": 0,
+              "username": "ZacharyZhang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KobAswN1hz",
+              "end": 41,
+              "expanded_url": "https://x.com/theforeveriris/status/2121113199504461841/photo/1",
+              "media_key": "3_2121113181116604416",
+              "start": 18,
+              "url": "https://t.co/KobAswN1hz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121113199504461841",
+        "in_reply_to_user_id": "1902420673",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2121113181116604416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120906313962287570",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZacharyZhang wow https://t.co/KobAswN1hz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1902420673",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898252936970260",
+              "name": "Free-to-play games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1560348702857867264",
+              "name": "Zenless Zone Zero"
+            }
+          }
+        ],
+        "conversation_id": "2120906313962287570",
+        "created_at": "2026-11-12T15:47:24.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:47:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120906313962287570"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/moemoe_764/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/moemoe_764/status/2120860527404667053",
+              "start": 7,
+              "url": "https://t.co/5VuUnOpxoz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120906313962287570",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 391,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120860527404667053",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "千夏宝宝🥰🥰 https://t.co/5VuUnOpxoz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2121113199504461841",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1107,
+          "following_count": 478,
+          "like_count": 24715,
+          "listed_count": 2,
+          "media_count": 96,
+          "tweet_count": 473
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-09-25T01:16:52.000Z",
+        "description": "🌔Kimi Ambassador🌒\n创业者，AI产品经理，摄影师📷，乐队主唱🎤/节奏吉他🎸，美食博主\nAlways Open For Opportunities🥳\nhttps://t.co/XUJAiw326d\nhttps://t.co/3yerWn95Nk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "zacharyzhang.com",
+                "end": 105,
+                "expanded_url": "http://zacharyzhang.com",
+                "start": 82,
+                "url": "https://t.co/XUJAiw326d"
+              },
+              {
+                "display_url": "github.com/ELY-Open-Source",
+                "end": 129,
+                "expanded_url": "https://github.com/ELY-Open-Source",
+                "start": 106,
+                "url": "https://t.co/3yerWn95Nk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zacharyzhang.com",
+                "end": 23,
+                "expanded_url": "https://zacharyzhang.com",
+                "start": 0,
+                "url": "https://t.co/NDEf2PTbpi"
+              }
+            ]
+          }
+        },
+        "id": "1902420673",
+        "is_identity_verified": true,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2121112331157700700",
+        "name": "雷电芽衣",
+        "pinned_tweet_id": "2096810959461368119",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902420673/1757185845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056395323581329408/ht0svjIM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5995,
+          "following_count": 2386,
+          "like_count": 7630,
+          "listed_count": 28,
+          "media_count": 764,
+          "tweet_count": 11062
+        },
+        "url": "https://t.co/NDEf2PTbpi",
+        "username": "ZacharyZhang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2110082907645882718",
+    "created_at": "2026-10-14T09:13:40.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T10:13:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110297979425095895"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1993890209730383873",
+          "start": 0,
+          "username": "10086110x"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110297979425095895",
+    "in_reply_to_user_id": "1993890209730383873",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110249171257299014",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@10086110x ？神了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2110082907645882718",
+        "created_at": "2026-10-14T09:13:40.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:13:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110297979425095895"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1993890209730383873",
+              "start": 0,
+              "username": "10086110x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110297979425095895",
+        "in_reply_to_user_id": "1993890209730383873",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110249171257299014",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@10086110x ？神了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1993890209730383873",
+        "conversation_id": "2110082907645882718",
+        "created_at": "2026-10-14T05:59:43.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T06:59:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110249171257299014"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/10086110x/stat…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/10086110x/status/2101432451428134956",
+              "start": 22,
+              "url": "https://t.co/0W5oZK9bhW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110249171257299014",
+        "in_reply_to_user_id": "1993890209730383873",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 31055,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2101432451428134956",
+            "type": "quoted"
+          },
+          {
+            "id": "2110082907645882718",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "女朋友说只要我用了这几个VPN就不怪我了😆 https://t.co/0W5oZK9bhW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2110297979425095895",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1089,
+          "following_count": 478,
+          "like_count": 22795,
+          "listed_count": 5,
+          "media_count": 67,
+          "tweet_count": 344
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-27T03:50:52.000Z",
+        "description": "嗨朋友 认识一下？   朵朵云VPN：https://t.co/quDSgefSza  ｜  良心云VPN：https://t.co/nk4aY2ouCc  ｜悦通VPN：https://t.co/hLBNIYgvHM",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "cc.dd8008.com",
+                "end": 42,
+                "expanded_url": "http://cc.dd8008.com",
+                "start": 19,
+                "url": "https://t.co/quDSgefSza"
+              },
+              {
+                "display_url": "良心云.com/#/register?cod…",
+                "end": 77,
+                "expanded_url": "https://xn--9kqz23b19z.com/#/register?code=s9g8W8NP",
+                "start": 54,
+                "url": "https://t.co/nk4aY2ouCc"
+              },
+              {
+                "display_url": "my.yue.to/#/register?cod…",
+                "end": 109,
+                "expanded_url": "https://my.yue.to/#/register?code=e0jOPPye",
+                "start": 86,
+                "url": "https://t.co/hLBNIYgvHM"
+              }
+            ]
+          }
+        },
+        "id": "1993890209730383873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110294481170018685",
+        "name": "sero（浇朋友版",
+        "pinned_tweet_id": "2101432451428134956",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993890209730383873/1786176737",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078320559524634624/dMAAWAys_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28916,
+          "following_count": 8703,
+          "like_count": 640,
+          "listed_count": 39,
+          "media_count": 1799,
+          "tweet_count": 10590
+        },
+        "url": "",
+        "username": "10086110x",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

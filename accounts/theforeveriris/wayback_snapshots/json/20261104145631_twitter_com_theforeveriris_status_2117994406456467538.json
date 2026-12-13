@@ -1,0 +1,430 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117994360948310017",
+        "3_2117994375821287424",
+        "3_2117994392430706688"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1462809874195042313",
+          "name": "Computer software"
+        }
+      },
+      {
+        "domain": {
+          "description": "A product taxonomy for labeling categories of products. ",
+          "id": "173",
+          "name": "Product Taxonomy"
+        },
+        "entity": {
+          "id": "1462809919204122628",
+          "name": "Multimedia & design software"
+        }
+      }
+    ],
+    "conversation_id": "2117994406456467538",
+    "created_at": "2026-11-04T14:56:31.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:56:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117994406456467538"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "跨性别嗓音检测和训练工具：Web Audio API 驱动的基频/共振峰/能量分析与训练追踪. Contribute to theforeveriris/simple-voice-tools-for-trans development by creating an account on GitHub.",
+          "display_url": "github.com/theforeveriris…",
+          "end": 87,
+          "expanded_url": "https://github.com/theforeveriris/simple-voice-tools-for-trans",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2117994413838487553/BHwBwrrt?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2117994413838487553/BHwBwrrt?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 64,
+          "status": 200,
+          "title": "GitHub - theforeveriris/simple-voice-tools-for-trans: 跨性别嗓音检测和训练工具：Web Audio API 驱动的基频/共振峰/能量分析与训练追踪",
+          "unwound_url": "https://github.com/theforeveriris/simple-voice-tools-for-trans",
+          "url": "https://t.co/0LF9RWruKX"
+        },
+        {
+          "display_url": "pic.x.com/VUY3VIAkdr",
+          "end": 131,
+          "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+          "media_key": "3_2117994360948310017",
+          "start": 108,
+          "url": "https://t.co/VUY3VIAkdr"
+        },
+        {
+          "display_url": "pic.x.com/VUY3VIAkdr",
+          "end": 131,
+          "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+          "media_key": "3_2117994375821287424",
+          "start": 108,
+          "url": "https://t.co/VUY3VIAkdr"
+        },
+        {
+          "display_url": "pic.x.com/VUY3VIAkdr",
+          "end": 131,
+          "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+          "media_key": "3_2117994392430706688",
+          "start": 108,
+          "url": "https://t.co/VUY3VIAkdr"
+        },
+        {
+          "display_url": "x.com/theforeveriris…",
+          "end": 155,
+          "expanded_url": "https://twitter.com/theforeveriris/status/2109544366805316005",
+          "start": 132,
+          "url": "https://t.co/ygVVKeLvFR"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117994406456467538",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117994360948310017"
+      },
+      {
+        "media_key": "3_2117994375821287424"
+      },
+      {
+        "media_key": "3_2117994392430706688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109544366805316005",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "如果你想体验通过人工智能咨询自己的声音问题和训练计划，可以试试我们的 simple voice tools for trans（https://t.co/0LF9RWruKX）\n\n已支持图表引用和生成式 UI 组件 https://t.co/VUY3VIAkdr https://t.co/ygVVKeLvFR"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3921,
+        "media_key": "3_2117994360948310017",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSgplCawAEnnmV.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3906,
+        "media_key": "3_2117994375821287424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSgqccaYAACpEQ.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3901,
+        "media_key": "3_2117994392430706688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWSgraUaAAAwEVM.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3909,
+        "media_key": "3_2109544337977819136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUabZgcawAAhsZo.jpg",
+        "width": 1843
+      },
+      {
+        "height": 3929,
+        "media_key": "3_2109544351210823680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUabaRvaYAAJqZ7.jpg",
+        "width": 1843
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117994360948310017",
+            "3_2117994375821287424",
+            "3_2117994392430706688"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1462809874195042313",
+              "name": "Computer software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1462809919204122628",
+              "name": "Multimedia & design software"
+            }
+          }
+        ],
+        "conversation_id": "2117994406456467538",
+        "created_at": "2026-11-04T14:56:31.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:56:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117994406456467538"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "跨性别嗓音检测和训练工具：Web Audio API 驱动的基频/共振峰/能量分析与训练追踪. Contribute to theforeveriris/simple-voice-tools-for-trans development by creating an account on GitHub.",
+              "display_url": "github.com/theforeveriris…",
+              "end": 87,
+              "expanded_url": "https://github.com/theforeveriris/simple-voice-tools-for-trans",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2117994413838487553/BHwBwrrt?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117994413838487553/BHwBwrrt?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 64,
+              "status": 200,
+              "title": "GitHub - theforeveriris/simple-voice-tools-for-trans: 跨性别嗓音检测和训练工具：Web Audio API 驱动的基频/共振峰/能量分析与训练追踪",
+              "unwound_url": "https://github.com/theforeveriris/simple-voice-tools-for-trans",
+              "url": "https://t.co/0LF9RWruKX"
+            },
+            {
+              "display_url": "pic.x.com/VUY3VIAkdr",
+              "end": 131,
+              "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+              "media_key": "3_2117994360948310017",
+              "start": 108,
+              "url": "https://t.co/VUY3VIAkdr"
+            },
+            {
+              "display_url": "pic.x.com/VUY3VIAkdr",
+              "end": 131,
+              "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+              "media_key": "3_2117994375821287424",
+              "start": 108,
+              "url": "https://t.co/VUY3VIAkdr"
+            },
+            {
+              "display_url": "pic.x.com/VUY3VIAkdr",
+              "end": 131,
+              "expanded_url": "https://x.com/theforeveriris/status/2117994406456467538/photo/1",
+              "media_key": "3_2117994392430706688",
+              "start": 108,
+              "url": "https://t.co/VUY3VIAkdr"
+            },
+            {
+              "display_url": "x.com/theforeveriris…",
+              "end": 155,
+              "expanded_url": "https://twitter.com/theforeveriris/status/2109544366805316005",
+              "start": 132,
+              "url": "https://t.co/ygVVKeLvFR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117994406456467538",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117994360948310017"
+          },
+          {
+            "media_key": "3_2117994375821287424"
+          },
+          {
+            "media_key": "3_2117994392430706688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109544366805316005",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果你想体验通过人工智能咨询自己的声音问题和训练计划，可以试试我们的 simple voice tools for trans（https://t.co/0LF9RWruKX）\n\n已支持图表引用和生成式 UI 组件 https://t.co/VUY3VIAkdr https://t.co/ygVVKeLvFR"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109544337977819136",
+            "3_2109544351210823680"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2109544366805316005",
+        "created_at": "2026-10-12T07:19:05.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T08:19:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109544366805316005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KbA6gHNN9Y",
+              "end": 82,
+              "expanded_url": "https://x.com/theforeveriris/status/2109544366805316005/photo/1",
+              "media_key": "3_2109544337977819136",
+              "start": 59,
+              "url": "https://t.co/KbA6gHNN9Y"
+            },
+            {
+              "display_url": "pic.x.com/KbA6gHNN9Y",
+              "end": 82,
+              "expanded_url": "https://x.com/theforeveriris/status/2109544366805316005/photo/1",
+              "media_key": "3_2109544351210823680",
+              "start": 59,
+              "url": "https://t.co/KbA6gHNN9Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109544366805316005",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109544337977819136"
+          },
+          {
+            "media_key": "3_2109544351210823680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 216,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我可能需要一些关于“跨性别声音训练的合理指标”的资料来完善 simple voice tool 的 agent 部分 https://t.co/KbA6gHNN9Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2117994406456467538",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 476,
+          "like_count": 24077,
+          "listed_count": 2,
+          "media_count": 87,
+          "tweet_count": 424
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

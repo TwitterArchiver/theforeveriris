@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2128143147301761029",
+    "created_at": "2026-12-03T04:01:04.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T05:01:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128338705429725422"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1549875407922401281",
+          "start": 0,
+          "username": "Xiao_357"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128338705429725422",
+    "in_reply_to_user_id": "1549875407922401281",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128143147301761029",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xiao_357 好香"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128142971203915777",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiuwcXakAEGoYt.jpg",
+        "width": 1152
+      },
+      {
+        "duration_ms": 900,
+        "height": 1280,
+        "media_key": "13_2128142971233243137",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128142971233243137/img/TBovlbewPiPlgweV.jpg",
+        "public_metrics": {
+          "view_count": 57
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128142971233243137/vid/avc1/320x568/WrGTMz2lKc_Kcibe.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128142971233243137/vid/avc1/480x852/9c7jRu60LBBUssiO.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128142971233243137/vid/avc1/720x1280/746l3fMsY8zOH00h.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128142971233243137/pl/2WICEMWwfd11Djxr.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2128142971765936128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYiuwedaUAAW4J3.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2128143147301761029",
+        "created_at": "2026-12-03T04:01:04.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:01:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128338705429725422"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1549875407922401281",
+              "start": 0,
+              "username": "Xiao_357"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128338705429725422",
+        "in_reply_to_user_id": "1549875407922401281",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128143147301761029",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xiao_357 好香"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128142971203915777",
+            "13_2128142971233243137",
+            "3_2128142971765936128"
+          ]
+        },
+        "author_id": "1549875407922401281",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128143147301761029",
+        "created_at": "2026-12-02T15:03:59.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:03:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128143147301761029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/TWydD692gf",
+              "end": 29,
+              "expanded_url": "https://x.com/Xiao_357/status/2128143147301761029/video/1",
+              "media_key": "3_2128142971203915777",
+              "start": 6,
+              "url": "https://t.co/TWydD692gf"
+            },
+            {
+              "display_url": "pic.x.com/TWydD692gf",
+              "end": 29,
+              "expanded_url": "https://x.com/Xiao_357/status/2128143147301761029/video/2",
+              "media_key": "13_2128142971233243137",
+              "start": 6,
+              "url": "https://t.co/TWydD692gf"
+            },
+            {
+              "display_url": "pic.x.com/TWydD692gf",
+              "end": 29,
+              "expanded_url": "https://x.com/Xiao_357/status/2128143147301761029/photo/3",
+              "media_key": "3_2128142971765936128",
+              "start": 6,
+              "url": "https://t.co/TWydD692gf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128143147301761029",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128142971203915777"
+          },
+          {
+            "media_key": "13_2128142971233243137"
+          },
+          {
+            "media_key": "3_2128142971765936128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 855,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天做的菜 https://t.co/TWydD692gf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2128338705429725422",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1151,
+          "following_count": 463,
+          "like_count": 25456,
+          "listed_count": 2,
+          "media_count": 125,
+          "tweet_count": 564
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-20T21:56:11.000Z",
+        "description": "",
+        "id": "1549875407922401281",
+        "is_identity_verified": false,
+        "location": "Happyland",
+        "most_recent_tweet_id": "2128331615768330751",
+        "name": "小青鳉",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120547952523444224/akE8Xijq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2466,
+          "following_count": 585,
+          "like_count": 23337,
+          "listed_count": 6,
+          "media_count": 472,
+          "tweet_count": 3480
+        },
+        "url": "",
+        "username": "Xiao_357",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

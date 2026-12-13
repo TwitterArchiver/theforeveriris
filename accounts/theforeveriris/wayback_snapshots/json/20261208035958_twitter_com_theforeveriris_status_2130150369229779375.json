@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2130147366057423077",
+    "created_at": "2026-12-08T03:59:58.000Z",
+    "display_text_range": [
+      11,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-08T04:59:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130150369229779375"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1962019767755460608",
+          "start": 0,
+          "username": "Sundayai_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130150369229779375",
+    "in_reply_to_user_id": "1962019767755460608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130147366057423077",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sundayai_ 强强....刚因为缺少社区贡献被 HR 打发了（也不知道是真的有这方面需求，还是只是借口）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2130147366057423077",
+        "created_at": "2026-12-08T03:59:58.000Z",
+        "display_text_range": [
+          11,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T04:59:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130150369229779375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1962019767755460608",
+              "start": 0,
+              "username": "Sundayai_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130150369229779375",
+        "in_reply_to_user_id": "1962019767755460608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130147366057423077",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sundayai_ 强强....刚因为缺少社区贡献被 HR 打发了（也不知道是真的有这方面需求，还是只是借口）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1962019767755460608",
+        "conversation_id": "2130147366057423077",
+        "created_at": "2026-12-08T03:48:02.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T04:48:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130147366057423077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "用印 Agent · 规划设计： 梳理飞书人事取数、文档生成、法大大签章与台账流程，划分模型语义判断与代码约束；以主体注册表统一 25 个公司主体校验 与选章规则，落章前展示预览、明确确认，配合 四层防重 控制写操作。 用印 Agent · 开发落地： 串联机器人、审批和签章 API，支持 7 类证明生成、已有文件盖章、审批补盖与证照水印；将落款识别与定位接入工具链，处理 DOCX/PDF 转换和模板差异，保留失败台账及人工复核入口。 用印 Agent · 维护交付： 建设环境自检、分层回归及发布核验，持续排查转换并发、环境差异和重启恢复；新增 持久化补偿队列、退避停放、扫描心跳与告警，按台账幂等重入，部署前备份并保留回退路径。 MaiCare · 需求与架构： 从会议纪要与试点需求拆解入职任务、完成依据、HR 跟进和提醒，逐步扩展为员工关怀门户；设计 三企业身份映射与租户隔离，区分正式员工、实习生及办公地点规则，避免同名身份与跨企业数据混用。 MaiCare · 开发落地： 开发飞书机器人、OAuth 员工门户、任务进度与 HR 跟进能力，接入人事同步、关怀群和卡片提醒；结合 DeepSeek 实现",
+              "display_url": "sunday-resume.pages.dev",
+              "end": 65,
+              "expanded_url": "https://sunday-resume.pages.dev/",
+              "start": 42,
+              "status": 200,
+              "title": "Sunday · 简历参考 · 脱敏连续长图版",
+              "unwound_url": "https://sunday-resume.pages.dev/",
+              "url": "https://t.co/qsjTKaqJX3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130147366057423077",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 141,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "舍友大三，做一堆莫名其妙的项目还想着在秋招疯狂收割offer？放出来给大伙看看⬇️\nhttps://t.co/qsjTKaqJX3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2130150369229779375",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1150,
+          "following_count": 462,
+          "like_count": 25548,
+          "listed_count": 2,
+          "media_count": 126,
+          "tweet_count": 584
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-31T05:09:10.000Z",
+        "description": "技术乐观主义者，工程实用主义者\n工程技术与前沿研究都是我的兴趣\n在 casia 与 ttc 实习\n努力成为有强内驱力的工程师！",
+        "id": "1962019767755460608",
+        "is_identity_verified": false,
+        "location": "Tsinghua University",
+        "most_recent_tweet_id": "2130147431602135322",
+        "name": "Sunday",
+        "pinned_tweet_id": "2121810305449648603",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1962019767755460608/1794154129",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126707083030511616/FQGwye2U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1261,
+          "following_count": 152,
+          "like_count": 978,
+          "listed_count": 2,
+          "media_count": 57,
+          "tweet_count": 401
+        },
+        "url": "",
+        "username": "Sundayai_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112830401073049600"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2112524577020751973",
+    "created_at": "2026-10-21T08:56:47.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T09:56:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112830446472208582"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1647958531461480448",
+          "start": 0,
+          "username": "leo114119"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ErHdb3EJGn",
+          "end": 39,
+          "expanded_url": "https://x.com/theforeveriris/status/2112830446472208582/photo/1",
+          "media_key": "3_2112830401073049600",
+          "start": 16,
+          "url": "https://t.co/ErHdb3EJGn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112830446472208582",
+    "in_reply_to_user_id": "1647958531461480448",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112830401073049600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112524577020751973",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leo114119 还可以用 https://t.co/ErHdb3EJGn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 786,
+        "media_key": "3_2112830401073049600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJIDjaa8AAEEj0.jpg",
+        "width": 1495
+      },
+      {
+        "height": 719,
+        "media_key": "3_2112524358375841792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVExthhaIAA5xcB.png",
+        "width": 858
+      },
+      {
+        "height": 855,
+        "media_key": "3_2112524561677955073",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEx5W4aMAEoBm3.png",
+        "width": 1012
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112830401073049600"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2112524577020751973",
+        "created_at": "2026-10-21T08:56:47.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T09:56:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112830446472208582"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1647958531461480448",
+              "start": 0,
+              "username": "leo114119"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ErHdb3EJGn",
+              "end": 39,
+              "expanded_url": "https://x.com/theforeveriris/status/2112830446472208582/photo/1",
+              "media_key": "3_2112830401073049600",
+              "start": 16,
+              "url": "https://t.co/ErHdb3EJGn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112830446472208582",
+        "in_reply_to_user_id": "1647958531461480448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112830401073049600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112524577020751973",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leo114119 还可以用 https://t.co/ErHdb3EJGn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112524358375841792",
+            "3_2112524561677955073"
+          ]
+        },
+        "author_id": "1647958531461480448",
+        "conversation_id": "2112524577020751973",
+        "created_at": "2026-10-20T12:41:22.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:41:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112524577020751973"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ck89UDZSdd",
+              "end": 94,
+              "expanded_url": "https://x.com/leo114119/status/2112524577020751973/photo/1",
+              "media_key": "3_2112524358375841792",
+              "start": 71,
+              "url": "https://t.co/ck89UDZSdd"
+            },
+            {
+              "display_url": "pic.x.com/ck89UDZSdd",
+              "end": 94,
+              "expanded_url": "https://x.com/leo114119/status/2112524577020751973/photo/1",
+              "media_key": "3_2112524561677955073",
+              "start": 71,
+              "url": "https://t.co/ck89UDZSdd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112524577020751973",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112524358375841792"
+          },
+          {
+            "media_key": "3_2112524561677955073"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 7595,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "workbuddy 国内和国际版都有出现反代被封号的情况\n\n各位不要太夸张喔，最好不要多个帐号反代出来\n\n一个帐号正常代理使用应该还是正常的 https://t.co/ck89UDZSdd"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2112830446472208582",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1088,
+          "following_count": 475,
+          "like_count": 23201,
+          "listed_count": 4,
+          "media_count": 74,
+          "tweet_count": 371
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-17T13:42:04.000Z",
+        "description": "Building with AI everyday.\nSharing verified AI news daily.\n#AI #VibeCoding #BuildInPublic #Follow",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 62,
+                "start": 59,
+                "tag": "AI"
+              },
+              {
+                "end": 74,
+                "start": 63,
+                "tag": "VibeCoding"
+              },
+              {
+                "end": 89,
+                "start": 75,
+                "tag": "BuildInPublic"
+              },
+              {
+                "end": 97,
+                "start": 90,
+                "tag": "Follow"
+              }
+            ]
+          }
+        },
+        "id": "1647958531461480448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112830332487745672",
+        "name": "Leo · Building w/ AI",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1647958531461480448/1790408643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097524411033100288/TICgviAl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6495,
+          "following_count": 4664,
+          "like_count": 3796,
+          "listed_count": 17,
+          "media_count": 1062,
+          "tweet_count": 15241
+        },
+        "url": "",
+        "username": "leo114119",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2112507972777849147",
+    "created_at": "2026-10-20T11:40:43.000Z",
+    "display_text_range": [
+      19,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T12:40:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112509312455352615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1503710587901014016",
+          "start": 0,
+          "username": "chy224025"
+        },
+        {
+          "end": 18,
+          "id": "1690570637499154432",
+          "start": 11,
+          "username": "zhweaa"
+        }
+      ],
+      "urls": [
+        {
+          "description": "A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once (Fork of MultiMC) - PrismLauncher/PrismLauncher",
+          "display_url": "github.com/PrismLauncher/…",
+          "end": 42,
+          "expanded_url": "https://github.com/PrismLauncher/PrismLauncher",
+          "images": [
+            {
+              "height": 600,
+              "url": "https://pbs.twimg.com/news_img/2112509321246650369/cwiDwTtu?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2112509321246650369/cwiDwTtu?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 19,
+          "status": 200,
+          "title": "GitHub - PrismLauncher/PrismLauncher: A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once (Fork of MultiMC)",
+          "unwound_url": "https://github.com/PrismLauncher/PrismLauncher",
+          "url": "https://t.co/djAgefWWim"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112509312455352615",
+    "in_reply_to_user_id": "1721714145480114176",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112507972777849147",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chy224025 @zhweaa https://t.co/djAgefWWim"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1773,
+        "media_key": "3_2112507942352351233",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEix_EacAEJn3s.jpg",
+        "width": 1259
+      },
+      {
+        "height": 772,
+        "media_key": "3_2112507953496641536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEiyola0AAQ5cg.jpg",
+        "width": 1258
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2112507962388553728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEizJtaoAAANNd.jpg",
+        "width": 886
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2112507972777849147",
+        "created_at": "2026-10-20T11:40:43.000Z",
+        "display_text_range": [
+          19,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:40:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112509312455352615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1503710587901014016",
+              "start": 0,
+              "username": "chy224025"
+            },
+            {
+              "end": 18,
+              "id": "1690570637499154432",
+              "start": 11,
+              "username": "zhweaa"
+            }
+          ],
+          "urls": [
+            {
+              "description": "A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once (Fork of MultiMC) - PrismLauncher/PrismLauncher",
+              "display_url": "github.com/PrismLauncher/…",
+              "end": 42,
+              "expanded_url": "https://github.com/PrismLauncher/PrismLauncher",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2112509321246650369/cwiDwTtu?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112509321246650369/cwiDwTtu?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 19,
+              "status": 200,
+              "title": "GitHub - PrismLauncher/PrismLauncher: A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once (Fork of MultiMC)",
+              "unwound_url": "https://github.com/PrismLauncher/PrismLauncher",
+              "url": "https://t.co/djAgefWWim"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112509312455352615",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112507972777849147",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chy224025 @zhweaa https://t.co/djAgefWWim"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112507942352351233",
+            "3_2112507953496641536",
+            "3_2112507962388553728"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2112507972777849147",
+        "created_at": "2026-10-20T11:35:23.000Z",
+        "display_text_range": [
+          0,
+          193
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:35:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112507972777849147"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 45,
+              "id": "1503710587901014016",
+              "start": 35,
+              "username": "chy224025"
+            },
+            {
+              "end": 179,
+              "id": "1690570637499154432",
+              "start": 172,
+              "username": "zhweaa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fJ8qQK2HvY",
+              "end": 217,
+              "expanded_url": "https://x.com/theforeveriris/status/2112507972777849147/photo/1",
+              "media_key": "3_2112507942352351233",
+              "start": 194,
+              "url": "https://t.co/fJ8qQK2HvY"
+            },
+            {
+              "display_url": "pic.x.com/fJ8qQK2HvY",
+              "end": 217,
+              "expanded_url": "https://x.com/theforeveriris/status/2112507972777849147/photo/1",
+              "media_key": "3_2112507953496641536",
+              "start": 194,
+              "url": "https://t.co/fJ8qQK2HvY"
+            },
+            {
+              "display_url": "pic.x.com/fJ8qQK2HvY",
+              "end": 217,
+              "expanded_url": "https://x.com/theforeveriris/status/2112507972777849147/photo/1",
+              "media_key": "3_2112507962388553728",
+              "start": 194,
+              "url": "https://t.co/fJ8qQK2HvY"
+            },
+            {
+              "display_url": "x.com/0xSorrowRain/s…",
+              "end": 241,
+              "expanded_url": "https://twitter.com/0xSorrowRain/status/2112446235743502692",
+              "start": 218,
+              "url": "https://t.co/DoTphCxyzj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112507972777849147",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112507942352351233"
+          },
+          {
+            "media_key": "3_2112507953496641536"
+          },
+          {
+            "media_key": "3_2112507962388553728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 11,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112446235743502692",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "目前看只有 PCL 和其  CE 取消了游戏本体的下载功能\n\n*如图三@chy224025 提供的信息\n\n由于事件起因离奇，目前 HMCL 没有跟进这个限制\n\n大家可以使用 prism 及其分支 fjord，大名鼎鼎的 axolotl，以及 xlauncher 和 launcherx\n\n或者选择不更新 PCL 用于规避问题\n\n另外推荐推 u @zhweaa 的 OneLauncher https://t.co/fJ8qQK2HvY https://t.co/DoTphCxyzj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2112509312455352615",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1083,
+          "following_count": 474,
+          "like_count": 23127,
+          "listed_count": 4,
+          "media_count": 69,
+          "tweet_count": 355
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-15T12:32:11.000Z",
+        "description": "06，喜欢打音游的无聊大学生，平常也喜欢数码，刷机一类，喜欢玩Minecraft，使用Linux (Debian GNU/Linux 13)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/chy2240",
+                "end": 23,
+                "expanded_url": "http://github.com/chy2240",
+                "start": 0,
+                "url": "https://t.co/KAZ7mSqjae"
+              }
+            ]
+          }
+        },
+        "id": "1503710587901014016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112501608487813423",
+        "name": "chy224",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1503710587901014016/1769017823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004261535129260032/NpeqKixU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 1641,
+          "like_count": 2261,
+          "listed_count": 0,
+          "media_count": 525,
+          "tweet_count": 2451
+        },
+        "url": "https://t.co/KAZ7mSqjae",
+        "username": "chy224025",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-13T03:47:17.000Z",
+        "description": "Zhi Wei 🤗｜精益求精 不虚此行｜🗺️ 力成大旅行家 ✈️\n☝️🤓｜Builder of OneLauncher\n😭🙏｜Student of Senior High School \n生活日记本在下面 🔜⤵️ ；我的项目在这里👇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/zhweaa",
+                "end": 23,
+                "expanded_url": "http://github.com/zhweaa",
+                "start": 0,
+                "url": "https://t.co/MtaZw36pCH"
+              }
+            ]
+          }
+        },
+        "id": "1690570637499154432",
+        "is_identity_verified": false,
+        "location": "🌐 → Yangtze Delta Region 🌏",
+        "most_recent_tweet_id": "2112502053390176648",
+        "name": "Zhi Wei 🥥🧊",
+        "pinned_tweet_id": "2045171291104403596",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1690570637499154432/1790169870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102751600225968128/Je3rVd9S_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8538,
+          "following_count": 446,
+          "like_count": 33782,
+          "listed_count": 23,
+          "media_count": 3016,
+          "tweet_count": 22708
+        },
+        "url": "https://t.co/MtaZw36pCH",
+        "username": "zhweaa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

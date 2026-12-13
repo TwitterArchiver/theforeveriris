@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2118715558426448272",
+    "created_at": "2026-11-06T17:01:46.000Z",
+    "display_text_range": [
+      12,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:01:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118750702470369786"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1827985418438279168",
+          "start": 0,
+          "username": "kawa_chise"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118750702470369786",
+    "in_reply_to_user_id": "1827985418438279168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118715558426448272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kawa_chise first star！很干净的风格"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2118715558426448272",
+        "created_at": "2026-11-06T17:01:46.000Z",
+        "display_text_range": [
+          12,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:01:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118750702470369786"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1827985418438279168",
+              "start": 0,
+              "username": "kawa_chise"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118750702470369786",
+        "in_reply_to_user_id": "1827985418438279168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118715558426448272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kawa_chise first star！很干净的风格"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1827985418438279168",
+        "conversation_id": "2118715558426448272",
+        "created_at": "2026-11-06T14:42:07.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118715558426448272"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NiriCapture 是一款使用 Niri 合成器的多功能截图工具。. Contribute to waraku-chise/niricapture development by creating an account on GitHub.",
+              "display_url": "github.com/waraku-chise/n…",
+              "end": 80,
+              "expanded_url": "https://github.com/waraku-chise/niricapture",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2118715565976244224/qIbg_047?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2118715565976244224/qIbg_047?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 57,
+              "status": 200,
+              "title": "GitHub - waraku-chise/niricapture: NiriCapture 是一款使用 Niri 合成器的多功能截图工具。",
+              "unwound_url": "https://github.com/waraku-chise/niricapture",
+              "url": "https://t.co/OOtsTnjGSc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118715558426448272",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 201,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "NiriCapture 是一款使用 Niri 合成器的多功能截图工具。\n（所有代码均由 DeepSeek 生成）\nhttps://t.co/OOtsTnjGSc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2118750702470369786",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 476,
+          "like_count": 24308,
+          "listed_count": 2,
+          "media_count": 90,
+          "tweet_count": 445
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-26T08:24:30.000Z",
+        "description": "@Chise_awa 转生（）\n成分很复杂的一只可爱小千 | 总之就是音游吃 | Kobaryo真的很好听不是吗 | 想要变可爱 | 欢迎来和我聊天 | 想要QQ可以私信喵 | ♥️@SIRliquid_",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 10,
+                "start": 0,
+                "username": "Chise_awa"
+              },
+              {
+                "end": 102,
+                "start": 91,
+                "username": "SIRliquid_"
+              }
+            ]
+          }
+        },
+        "id": "1827985418438279168",
+        "is_identity_verified": false,
+        "location": " Address",
+        "most_recent_tweet_id": "2118717035031220699",
+        "name": "千千千世",
+        "pinned_tweet_id": "2108376198359425289",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1827985418438279168/1785661864",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105498229131608064/yCpGZyDv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 551,
+          "like_count": 12039,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 2425
+        },
+        "url": "",
+        "username": "kawa_chise",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

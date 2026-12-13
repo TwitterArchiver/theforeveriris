@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2118707516939087975",
+    "created_at": "2026-11-06T16:35:15.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T17:35:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118744027331981808"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "974517717200875529",
+          "start": 0,
+          "username": "localhost_4173"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118744027331981808",
+    "in_reply_to_user_id": "974517717200875529",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118707516939087975",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@localhost_4173 太伟大了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 45000,
+        "height": 1350,
+        "media_key": "13_2118707393232265216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118707393232265216/img/FlmzhhndEHpCiRal.jpg",
+        "public_metrics": {
+          "view_count": 10466
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118707393232265216/vid/avc1/320x400/fG-T1BEBwuN4U-bB.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118707393232265216/vid/avc1/480x600/w21Xu8PUN4gjMyHh.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118707393232265216/vid/avc1/1080x1350/go0yCFqjnvtWqAIL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118707393232265216/pl/vSozxiqOqXWlRMkW.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118707393232265216/vid/avc1/720x900/B_uykRvlOBFqCjMl.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2118707516939087975",
+        "created_at": "2026-11-06T16:35:15.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T17:35:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118744027331981808"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "974517717200875529",
+              "start": 0,
+              "username": "localhost_4173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118744027331981808",
+        "in_reply_to_user_id": "974517717200875529",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118707516939087975",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@localhost_4173 太伟大了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118707393232265216"
+          ]
+        },
+        "author_id": "974517717200875529",
+        "conversation_id": "2118707516939087975",
+        "created_at": "2026-11-06T14:10:10.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:10:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118707516939087975"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "网易云音乐来函，请本站立即下线。启动快，下线更快。",
+              "display_url": "music.egoist.dev",
+              "end": 38,
+              "expanded_url": "https://music.egoist.dev",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2117941116419153920/QGGiHUSj?format=jpg&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117941116419153920/QGGiHUSj?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 15,
+              "status": 200,
+              "title": "MyGo 云音乐 — 原生地，安静地下线。",
+              "unwound_url": "https://music.egoist.dev",
+              "url": "https://t.co/pRycckDFIw"
+            },
+            {
+              "display_url": "pic.x.com/DpUcaMXuRv",
+              "end": 62,
+              "expanded_url": "https://x.com/localhost_4173/status/2118707516939087975/video/1",
+              "media_key": "13_2118707393232265216",
+              "start": 39,
+              "url": "https://t.co/DpUcaMXuRv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118707516939087975",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118707393232265216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 242,
+          "impression_count": 23237,
+          "like_count": 417,
+          "quote_count": 10,
+          "reply_count": 67,
+          "retweet_count": 28
+        },
+        "reply_settings": "everyone",
+        "text": "新版 MyGo 音乐已上线\n\nhttps://t.co/pRycckDFIw https://t.co/DpUcaMXuRv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2118744027331981808",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 476,
+          "like_count": 24305,
+          "listed_count": 2,
+          "media_count": 89,
+          "tweet_count": 443
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-16T05:28:24.000Z",
+        "description": "https://t.co/z8hIRnXPAv / https://t.co/fDelIKTtMz / https://t.co/YFXvi1Kq6H / https://t.co/zjnnGOreFQ / https://t.co/wcSktiy0U3\n\nalt: @localhost_5173",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 134,
+                "username": "localhost_5173"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "screenflare.app",
+                "end": 23,
+                "expanded_url": "http://screenflare.app",
+                "start": 0,
+                "url": "https://t.co/z8hIRnXPAv"
+              },
+              {
+                "display_url": "downbit.app",
+                "end": 49,
+                "expanded_url": "https://downbit.app",
+                "start": 26,
+                "url": "https://t.co/fDelIKTtMz"
+              },
+              {
+                "display_url": "kero.sh",
+                "end": 75,
+                "expanded_url": "http://kero.sh",
+                "start": 52,
+                "url": "https://t.co/YFXvi1Kq6H"
+              },
+              {
+                "display_url": "mygo.egoist.dev",
+                "end": 101,
+                "expanded_url": "http://mygo.egoist.dev",
+                "start": 78,
+                "url": "https://t.co/zjnnGOreFQ"
+              },
+              {
+                "display_url": "pulse.egoist.dev",
+                "end": 127,
+                "expanded_url": "http://pulse.egoist.dev",
+                "start": 104,
+                "url": "https://t.co/wcSktiy0U3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "egoist.dev",
+                "end": 23,
+                "expanded_url": "http://egoist.dev",
+                "start": 0,
+                "url": "https://t.co/X9ykX2SWWm"
+              }
+            ]
+          }
+        },
+        "id": "974517717200875529",
+        "is_identity_verified": false,
+        "location": "套壳之父",
+        "most_recent_tweet_id": "2118729555209031912",
+        "name": "低空飞行",
+        "pinned_tweet_id": "2092952299589292213",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/974517717200875529/1765366266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046898583031664640/tyEq8TiB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16863,
+          "following_count": 543,
+          "like_count": 27611,
+          "listed_count": 178,
+          "media_count": 3033,
+          "tweet_count": 9250
+        },
+        "url": "https://t.co/X9ykX2SWWm",
+        "username": "localhost_4173",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

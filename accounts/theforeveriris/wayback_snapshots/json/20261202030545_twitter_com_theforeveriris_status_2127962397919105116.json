@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2127780677697552780",
+    "created_at": "2026-12-02T03:05:45.000Z",
+    "display_text_range": [
+      11,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T04:05:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127962397919105116"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1758296755614187520",
+          "start": 0,
+          "username": "CXiaoYiYi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127962397919105116",
+    "in_reply_to_user_id": "1758296755614187520",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127780677697552780",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CXiaoYiYi 很有创意"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 36000,
+        "height": 1080,
+        "media_key": "13_2127779933225459712",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127779933225459712/img/cx6AWfIS9OFHSeCP.jpg",
+        "public_metrics": {
+          "view_count": 1586
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127779933225459712/vid/avc1/640x360/cQIa0tNV3syXsdJl.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2127779933225459712/pl/-mttDJ9O4wtiTVuA.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127779933225459712/vid/avc1/480x270/vjkdG_jc95mxa_MM.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127779933225459712/vid/avc1/1280x720/SCAY__puWbg_mOJ4.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2127779933225459712/vid/avc1/1920x1080/WH8pCcZh1z_0jbPd.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2127780677697552780",
+        "created_at": "2026-12-02T03:05:45.000Z",
+        "display_text_range": [
+          11,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T04:05:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127962397919105116"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1758296755614187520",
+              "start": 0,
+              "username": "CXiaoYiYi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127962397919105116",
+        "in_reply_to_user_id": "1758296755614187520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127780677697552780",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CXiaoYiYi 很有创意"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2127779933225459712"
+          ]
+        },
+        "author_id": "1758296755614187520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2127780677697552780",
+        "created_at": "2026-12-01T15:03:40.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127780677697552780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zIObmjZA39",
+              "end": 177,
+              "expanded_url": "https://x.com/CXiaoYiYi/status/2127780677697552780/video/1",
+              "media_key": "13_2127779933225459712",
+              "start": 154,
+              "url": "https://t.co/zIObmjZA39"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127780677697552780",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2127779933225459712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 2599,
+          "like_count": 32,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "用百度的 Unlimited SVG 做了条 36 秒的《孙悟空大战二郎神》中国皮影戏短片。悟空、二郎神、饿鹰、土地小庙 4 个主角全部转成真实语义分层 SVG（合计 59,269 tokens），直接把逐笔生成过程、WebGL2 油灯棉布透光渲染和七十二变剪影打斗剪进同一条片子里，结尾切到幕后三栏拆解。 https://t.co/zIObmjZA39"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2127962397919105116",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1151,
+          "following_count": 464,
+          "like_count": 25446,
+          "listed_count": 2,
+          "media_count": 124,
+          "tweet_count": 561
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-16T01:06:42.000Z",
+        "description": "业余时间参加2个月黑客松，拿了5个大奖\n喜欢发明创造的热血中年\n大厂基座模型算法工程师\n🤝🏻loonges\n📮247133278@qq.com",
+        "id": "1758296755614187520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127955471495835868",
+        "name": "好奇的小逸",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1758700037411078144/c35ZE1XP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 122,
+          "following_count": 102,
+          "like_count": 173,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 660
+        },
+        "url": "",
+        "username": "CXiaoYiYi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

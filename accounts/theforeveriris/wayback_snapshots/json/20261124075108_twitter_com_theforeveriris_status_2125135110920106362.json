@@ -1,0 +1,447 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125134928279171072"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2125135110920106362",
+    "created_at": "2026-11-24T07:51:08.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:51:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125135110920106362"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/AeMNGm5rpn",
+          "end": 39,
+          "expanded_url": "https://x.com/theforeveriris/status/2125135110920106362/photo/1",
+          "media_key": "3_2125134928279171072",
+          "start": 16,
+          "url": "https://t.co/AeMNGm5rpn"
+        },
+        {
+          "display_url": "x.com/AlchainHust/st…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/AlchainHust/status/2124733025800044605",
+          "start": 40,
+          "url": "https://t.co/qD7B47aQRl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125135110920106362",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125134928279171072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124733025800044605",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谁教你把这些鸟图塞用户本地的？ https://t.co/AeMNGm5rpn https://t.co/qD7B47aQRl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 607,
+        "media_key": "3_2125134928279171072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX3-9TPa8AAX-CY.jpg",
+        "width": 1395
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124732253498695680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyQuiya4AAFm28.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124732253473587201",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyQuisbwAEM3on.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124732253486112768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyQuiva4AA0VGR.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124732253498720256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyQuiybQAAYIG6.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124732253477761024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyQuitbcAAwABe.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124732253536448512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyQui7a8AAzGoj.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124733010801197056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyRan9aAAA4gLv.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125134928279171072"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2125135110920106362",
+        "created_at": "2026-11-24T07:51:08.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:51:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125135110920106362"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AeMNGm5rpn",
+              "end": 39,
+              "expanded_url": "https://x.com/theforeveriris/status/2125135110920106362/photo/1",
+              "media_key": "3_2125134928279171072",
+              "start": 16,
+              "url": "https://t.co/AeMNGm5rpn"
+            },
+            {
+              "display_url": "x.com/AlchainHust/st…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/AlchainHust/status/2124733025800044605",
+              "start": 40,
+              "url": "https://t.co/qD7B47aQRl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125135110920106362",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125134928279171072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124733025800044605",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谁教你把这些鸟图塞用户本地的？ https://t.co/AeMNGm5rpn https://t.co/qD7B47aQRl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124732253498695680",
+            "3_2124732253473587201",
+            "3_2124732253486112768",
+            "3_2124732253498720256",
+            "3_2124732253477761024",
+            "3_2124732253536448512",
+            "3_2124733010801197056"
+          ]
+        },
+        "author_id": "232519529",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124733025800044605",
+        "created_at": "2026-11-23T05:13:23.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T06:13:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124733025800044605"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "在 App Store 下载“云飞 陈”的“鸣迹：观鸟手账”。查看截屏、评分及评论、用户提示以及更多类似“鸣迹：观鸟手账”的 App。",
+              "display_url": "apps.apple.com/cn/app/%E9%B8%…",
+              "end": 137,
+              "expanded_url": "https://apps.apple.com/cn/app/%E9%B8%A3%E8%BF%B9-%E8%A7%82%E9%B8%9F%E6%89%8B%E8%B4%A6/id6827050723",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2124733043067981824/3wMcZ6-X?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124733043067981824/3wMcZ6-X?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 114,
+              "status": 200,
+              "title": "鸣迹：观鸟手账 App - App Store",
+              "unwound_url": "https://apps.apple.com/cn/app/%E9%B8%A3%E8%BF%B9-%E8%A7%82%E9%B8%9F%E6%89%8B%E8%B4%A6/id6827050723",
+              "url": "https://t.co/YtaXsMwmIA"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/1",
+              "media_key": "3_2124732253498695680",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/2",
+              "media_key": "3_2124732253473587201",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/3",
+              "media_key": "3_2124732253486112768",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/4",
+              "media_key": "3_2124732253498720256",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/5",
+              "media_key": "3_2124732253477761024",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/6",
+              "media_key": "3_2124732253536448512",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            },
+            {
+              "display_url": "pic.x.com/GLV8umdsHr",
+              "end": 161,
+              "expanded_url": "https://x.com/AlchainHust/status/2124733025800044605/photo/7",
+              "media_key": "3_2124733010801197056",
+              "start": 138,
+              "url": "https://t.co/GLV8umdsHr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124733025800044605",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124732253498695680"
+          },
+          {
+            "media_key": "3_2124732253473587201"
+          },
+          {
+            "media_key": "3_2124732253486112768"
+          },
+          {
+            "media_key": "3_2124732253498720256"
+          },
+          {
+            "media_key": "3_2124732253477761024"
+          },
+          {
+            "media_key": "3_2124732253536448512"
+          },
+          {
+            "media_key": "3_2124733010801197056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 35718,
+          "like_count": 51,
+          "quote_count": 4,
+          "reply_count": 15,
+          "retweet_count": 1
+        },
+        "reply_settings": "verified",
+        "text": "在经历诸多波折后，我的「鸣迹」app终于在全球市场上架了。这是个帮你记录你的观鸟数据，以及查看身边有哪些观鸟点，在这个季节可以看到哪些鸟种的app。\n\n是我投入时间精力最多，也是我觉得自己做过的审美最出色的一款app\n欢迎体验：https://t.co/YtaXsMwmIA https://t.co/GLV8umdsHr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2125135110920106362",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1123,
+          "following_count": 464,
+          "like_count": 25142,
+          "listed_count": 2,
+          "media_count": 116,
+          "tweet_count": 525
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-12-31T11:18:07.000Z",
+        "description": "不会写代码的AI Native Coder，所有产品都是AI写的。\n持有GitHub 12万+ 🌟\n\n做过的事👇\n→ 女娲.skill — GitHub 30000+ stars\n→ 小猫补光灯 — App Store 付费榜 Top 1\n→ Claude Code橙皮书 — 微信读书热搜第一",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "huasheng.ai",
+                "end": 23,
+                "expanded_url": "https://huasheng.ai/",
+                "start": 0,
+                "url": "https://t.co/NIIcBAncvh"
+              }
+            ]
+          }
+        },
+        "id": "232519529",
+        "is_identity_verified": false,
+        "location": "china",
+        "most_recent_tweet_id": "2125002480035721537",
+        "name": "花叔",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/232519529/1777218769",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041105413505220608/Xgv1FKSS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74385,
+          "following_count": 560,
+          "like_count": 2035,
+          "listed_count": 814,
+          "media_count": 748,
+          "tweet_count": 2703
+        },
+        "url": "https://t.co/NIIcBAncvh",
+        "username": "AlchainHust",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

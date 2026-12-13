@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2117952283900096630",
+    "created_at": "2026-11-04T15:21:09.000Z",
+    "display_text_range": [
+      17,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T16:21:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118000605524570503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1779691567546269696",
+          "start": 0,
+          "username": "realchendahuang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118000605524570503",
+    "in_reply_to_user_id": "1779691567546269696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117952283900096630",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@realchendahuang 他但凡雇佣一些动物学或者分类学的学生来审阅这个项目的绘画细节呢...."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 932,
+        "media_key": "3_2117952268788260866",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR6XfhbYAIy6fL.jpg",
+        "width": 977
+      },
+      {
+        "height": 696,
+        "media_key": "3_2117952276635766785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR6X8wa0AEX9xs.jpg",
+        "width": 973
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2117952283900096630",
+        "created_at": "2026-11-04T15:21:09.000Z",
+        "display_text_range": [
+          17,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T16:21:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118000605524570503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1779691567546269696",
+              "start": 0,
+              "username": "realchendahuang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118000605524570503",
+        "in_reply_to_user_id": "1779691567546269696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117952283900096630",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@realchendahuang 他但凡雇佣一些动物学或者分类学的学生来审阅这个项目的绘画细节呢...."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117952268788260866",
+            "3_2117952276635766785"
+          ]
+        },
+        "author_id": "1779691567546269696",
+        "conversation_id": "2117952283900096630",
+        "created_at": "2026-11-04T12:09:08.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:09:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117952283900096630"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nrFhEAAjkG",
+              "end": 110,
+              "expanded_url": "https://x.com/realchendahuang/status/2117952283900096630/photo/1",
+              "media_key": "3_2117952268788260866",
+              "start": 87,
+              "url": "https://t.co/nrFhEAAjkG"
+            },
+            {
+              "display_url": "pic.x.com/nrFhEAAjkG",
+              "end": 110,
+              "expanded_url": "https://x.com/realchendahuang/status/2117952283900096630/photo/1",
+              "media_key": "3_2117952276635766785",
+              "start": 87,
+              "url": "https://t.co/nrFhEAAjkG"
+            },
+            {
+              "display_url": "x.com/realchendahuan…",
+              "end": 134,
+              "expanded_url": "https://twitter.com/realchendahuang/status/2117158735688954364",
+              "start": 111,
+              "url": "https://t.co/yfiYen738U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117952283900096630",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117952268788260866"
+          },
+          {
+            "media_key": "3_2117952276635766785"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "有朋友跟我说，花叔这回得罪观鸟爱好者，算是踢到铁板了。\n\n他这件事错就错在，不知道观鸟爱好者看起来是很小众的群体，但在中国也很多。犯错了还死活不道歉，最好不要惹观鸟圈的人。\n\n有些看起来很小众的爱好，组成的圈子里其实也有很专业、很科学的东西。比如观鸟，听起来好像很无聊，但其实很有价值，维基百科都有详细介绍，不是开玩笑的。\n\n他还像过去那样，说那些人是跟不上时代的程序员、设计师。程序员、设计师骂骂也就罢了，反正也没啥脾气。\n\n花叔到底有多得罪观鸟爱好者这个群体？\n\n差不多是在兰州拉面吃王中王猪肉火腿肠，加猪脚饭、猪大肠、喝啤酒的冒犯程度。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5587,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117158735688954364",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有朋友跟我说，花叔这回得罪观鸟爱好者，算是踢到铁板了。\n\n他这件事错就错在，不知道观鸟爱好者看起来是很小众的群体，但在中国也很多。犯错了还死活不道歉，最好不要惹观鸟圈的人。 https://t.co/nrFhEAAjkG https://t.co/yfiYen738U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2118000605524570503",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 476,
+          "like_count": 24097,
+          "listed_count": 2,
+          "media_count": 87,
+          "tweet_count": 427
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-15T02:01:58.000Z",
+        "description": "宁波 AI 科技公司合伙人、KOSX华东主理、FDE、独立开发者、产品洞察、段子手\n💬微信：realchendahuang6\n📮邮箱：realchendahuang@gmail.com\n✈️飞机 : @chendahuang",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 100,
+                "username": "chendahuang"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "chendahuang.com",
+                "end": 23,
+                "expanded_url": "https://chendahuang.com",
+                "start": 0,
+                "url": "https://t.co/orkMrZBPBT"
+              }
+            ]
+          }
+        },
+        "id": "1779691567546269696",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117995020171309066",
+        "name": "陈大黄",
+        "pinned_tweet_id": "2116835630525341817",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066350826617282560/9WSzwx4A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13335,
+          "following_count": 3101,
+          "like_count": 18048,
+          "listed_count": 70,
+          "media_count": 763,
+          "tweet_count": 11351
+        },
+        "url": "https://t.co/orkMrZBPBT",
+        "username": "realchendahuang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2125226470385807482",
+    "created_at": "2026-11-24T15:40:04.000Z",
+    "display_text_range": [
+      40,
+      128
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T16:40:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125253121979105383"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1824081931459592192",
+          "start": 0,
+          "username": "Ningmengmo_"
+        },
+        {
+          "end": 15,
+          "id": "783214",
+          "start": 13,
+          "username": "X"
+        },
+        {
+          "end": 30,
+          "id": "1399766153053061121",
+          "start": 16,
+          "username": "Subscriptions"
+        },
+        {
+          "end": 39,
+          "id": "17874544",
+          "start": 31,
+          "username": "Support"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125253121979105383",
+    "in_reply_to_user_id": "1824081931459592192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125226470385807482",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ningmengmo_ @X @Subscriptions @Support 我很厌烦Twitter的这种行径......总是需要我猜测是因为什么原因“触犯天条”了（现在似乎还需和AI客服斗智斗勇如何转人工），还有因多人举报封号几乎不予申诉处理也太霸道了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2205,
+        "media_key": "3_2125226462194376704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5SNRpbIAA3qKM.jpg",
+        "width": 1840
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2125226470385807482",
+        "created_at": "2026-11-24T15:40:04.000Z",
+        "display_text_range": [
+          40,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:40:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125253121979105383"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1824081931459592192",
+              "start": 0,
+              "username": "Ningmengmo_"
+            },
+            {
+              "end": 15,
+              "id": "783214",
+              "start": 13,
+              "username": "X"
+            },
+            {
+              "end": 30,
+              "id": "1399766153053061121",
+              "start": 16,
+              "username": "Subscriptions"
+            },
+            {
+              "end": 39,
+              "id": "17874544",
+              "start": 31,
+              "username": "Support"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125253121979105383",
+        "in_reply_to_user_id": "1824081931459592192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125226470385807482",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ningmengmo_ @X @Subscriptions @Support 我很厌烦Twitter的这种行径......总是需要我猜测是因为什么原因“触犯天条”了（现在似乎还需和AI客服斗智斗勇如何转人工），还有因多人举报封号几乎不予申诉处理也太霸道了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125226462194376704"
+          ]
+        },
+        "author_id": "1824081931459592192",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2125226470385807482",
+        "created_at": "2026-11-24T13:54:09.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:54:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125226470385807482"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 37,
+              "id": "783214",
+              "start": 35,
+              "username": "X"
+            },
+            {
+              "end": 52,
+              "id": "1399766153053061121",
+              "start": 38,
+              "username": "Subscriptions"
+            },
+            {
+              "end": 61,
+              "id": "17874544",
+              "start": 53,
+              "username": "Support"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qdaMG9yWax",
+              "end": 85,
+              "expanded_url": "https://x.com/Ningmengmo_/status/2125226470385807482/photo/1",
+              "media_key": "3_2125226462194376704",
+              "start": 62,
+              "url": "https://t.co/qdaMG9yWax"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125226470385807482",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125226462194376704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 908,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我还年轻，你要我申诉多久我就申诉多久，你无故封禁我账号，我绝不放弃\n\n@X @Subscriptions @Support https://t.co/qdaMG9yWax"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2125253121979105383",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1124,
+          "following_count": 465,
+          "like_count": 25157,
+          "listed_count": 2,
+          "media_count": 118,
+          "tweet_count": 530
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-15T13:53:37.000Z",
+        "description": "🏳️‍⚧️ 小证含糖 | 谷歌粉丝",
+        "id": "1824081931459592192",
+        "is_identity_verified": false,
+        "location": "Taiwan",
+        "most_recent_tweet_id": "2125249580178796923",
+        "name": "沫柠🍥",
+        "pinned_tweet_id": "2125221608822575504",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824081931459592192/1795059173",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123258178276380672/HxYg9VL9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1027,
+          "following_count": 567,
+          "like_count": 397,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 77
+        },
+        "url": "",
+        "username": "Ningmengmo_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-02-20T14:35:54.000Z",
+        "description": "what's happening?!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com",
+                "end": 23,
+                "expanded_url": "https://x.com",
+                "start": 0,
+                "url": "https://t.co/Xp0xJlcROt"
+              }
+            ]
+          }
+        },
+        "id": "783214",
+        "is_identity_verified": false,
+        "location": "everywhere",
+        "most_recent_tweet_id": "2123280290281910544",
+        "name": "X",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/783214/1690175171",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60581058,
+          "following_count": 1,
+          "like_count": 5967,
+          "listed_count": 85049,
+          "media_count": 2493,
+          "tweet_count": 15744
+        },
+        "url": "https://t.co/Xp0xJlcROt",
+        "username": "X",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_bigger.jpg",
+          "description": "X",
+          "url": "https://twitter.com/X",
+          "user_id": [
+            "783214"
+          ]
+        },
+        "created_at": "2021-06-01T16:34:27.000Z",
+        "description": "Get all the benefits of X Premium, Grok and Cursor in one plan.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/subscription",
+                "end": 23,
+                "expanded_url": "https://x.com/subscription",
+                "start": 0,
+                "url": "https://t.co/IiVN0z23AV"
+              }
+            ]
+          }
+        },
+        "id": "1399766153053061121",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123925608199795135",
+        "name": "The X Subscription",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1399766153053061121/1690180776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1683366300054069248/67v23AEj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1297354,
+          "following_count": 3,
+          "like_count": 662,
+          "listed_count": 1876,
+          "media_count": 66,
+          "tweet_count": 1311
+        },
+        "url": "https://t.co/IiVN0z23AV",
+        "username": "Subscriptions",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1955359038532653056/OSHY3ewP_bigger.jpg",
+          "description": "X",
+          "url": "https://twitter.com/X",
+          "user_id": [
+            "783214"
+          ]
+        },
+        "created_at": "2008-12-04T18:51:57.000Z",
+        "description": "Official @X support account. Find answers to common questions and get help on our Help Center: https://t.co/EO1OOUj5T5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 9,
+                "username": "X"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "help.x.com",
+                "end": 118,
+                "expanded_url": "http://help.x.com",
+                "start": 95,
+                "url": "https://t.co/EO1OOUj5T5"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "help.x.com",
+                "end": 23,
+                "expanded_url": "https://help.x.com",
+                "start": 0,
+                "url": "https://t.co/wzqJpIOEcM"
+              }
+            ]
+          }
+        },
+        "id": "17874544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "1912572496655892718",
+        "name": "Support",
+        "pinned_tweet_id": "1912572496655892718",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/17874544/1690214608",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1683508200069296129/KM80Wkfx_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 6314558,
+          "following_count": 3,
+          "like_count": 479,
+          "listed_count": 14434,
+          "media_count": 273,
+          "tweet_count": 84605
+        },
+        "url": "https://t.co/wzqJpIOEcM",
+        "username": "Support",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

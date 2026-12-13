@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2127379063153279116",
+    "created_at": "2026-11-30T13:05:59.000Z",
+    "display_text_range": [
+      10,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:05:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127388674082189441"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1663066129923981312",
+          "start": 0,
+          "username": "k1uchanQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127388674082189441",
+    "in_reply_to_user_id": "1663066129923981312",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127379063153279116",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@k1uchanQ 理论上是不是说只要抡起胳膊快速做圆周运动除了 touch 音符和星星之外一个都不会漏啊（舞萌新人，因为我发现中途误触的话不会掉连击数//）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2127379063153279116",
+        "created_at": "2026-11-30T13:05:59.000Z",
+        "display_text_range": [
+          10,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:05:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127388674082189441"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1663066129923981312",
+              "start": 0,
+              "username": "k1uchanQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127388674082189441",
+        "in_reply_to_user_id": "1663066129923981312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127379063153279116",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@k1uchanQ 理论上是不是说只要抡起胳膊快速做圆周运动除了 touch 音符和星星之外一个都不会漏啊（舞萌新人，因为我发现中途误触的话不会掉连击数//）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663066129923981312",
+        "conversation_id": "2127379063153279116",
+        "created_at": "2026-11-30T12:27:48.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:27:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127379063153279116"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/k1uchanQ/statu…",
+              "end": 84,
+              "expanded_url": "https://twitter.com/k1uchanQ/status/2127374348407480782",
+              "start": 61,
+              "url": "https://t.co/d8d7Aa1jgq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127379063153279116",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 124,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127374348407480782",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "话说这个程序完全给我越级用了，毕竟在机厅可不敢越。。。\n机厅打舞萌旁边是很多人看着的，我可不敢一顿乱按最后出来七十几（（ https://t.co/d8d7Aa1jgq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2127388674082189441",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1145,
+          "following_count": 463,
+          "like_count": 25406,
+          "listed_count": 2,
+          "media_count": 120,
+          "tweet_count": 550
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-29T06:14:23.000Z",
+        "description": "Twitter as Moments/aka 阿弃？/欸萌郎/🩵🩷🤍🩷🩵/hrt 26.10.17/生活日常/废话内容/技术分享/可能有负面情绪对不起/杂鱼 @qiuylove/大好き🥰 @zhweaa/请与我互动！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 89,
+                "start": 80,
+                "username": "qiuylove"
+              },
+              {
+                "end": 102,
+                "start": 95,
+                "username": "zhweaa"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/hwfqaa",
+                "end": 23,
+                "expanded_url": "https://t.me/hwfqaa",
+                "start": 0,
+                "url": "https://t.co/1KFAclDeoG"
+              }
+            ]
+          }
+        },
+        "id": "1663066129923981312",
+        "is_identity_verified": true,
+        "location": "天津（现） / 厦门 / 苏州",
+        "most_recent_tweet_id": "2127387190779159013",
+        "name": "🍥きうちゃん🍰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663066129923981312/1791855100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125563073473978368/MV3IxcIZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9276,
+          "following_count": 1360,
+          "like_count": 241028,
+          "listed_count": 8,
+          "media_count": 1657,
+          "tweet_count": 11557
+        },
+        "url": "https://t.co/1KFAclDeoG",
+        "username": "k1uchanQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2113141043030118527",
+    "created_at": "2026-10-22T08:43:16.000Z",
+    "display_text_range": [
+      12,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T09:43:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113189434145526162"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1893125193461309440",
+          "start": 0,
+          "username": "Ning777OvO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113189434145526162",
+    "in_reply_to_user_id": "1893125193461309440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113188886625300733",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ning777OvO 可以私信我看看吗（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2113141043030118527",
+        "created_at": "2026-10-22T08:43:16.000Z",
+        "display_text_range": [
+          12,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:43:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113189434145526162"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1893125193461309440",
+              "start": 0,
+              "username": "Ning777OvO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113189434145526162",
+        "in_reply_to_user_id": "1893125193461309440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113188886625300733",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ning777OvO 可以私信我看看吗（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1893125193461309440",
+        "conversation_id": "2113141043030118527",
+        "created_at": "2026-10-22T08:41:06.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T09:41:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113188886625300733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721714145480114176",
+              "start": 0,
+              "username": "theforeveriris"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113188886625300733",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 52,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113188228622909835",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theforeveriris 已看到…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2113189434145526162",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 475,
+          "like_count": 23508,
+          "listed_count": 4,
+          "media_count": 76,
+          "tweet_count": 382
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T02:26:44.000Z",
+        "description": "分享日常呀|欢迎私信₌᳐･֊･₌᳐੭\n ᘏ▸◂ᘏ\n碎碎念老大们和窝互吧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%9F%A0%E6%9…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E6%9F%A0%E6%9F%A0",
+                "start": 0,
+                "url": "https://t.co/E8XdVFNDA3"
+              }
+            ]
+          }
+        },
+        "id": "1893125193461309440",
+        "is_identity_verified": false,
+        "location": "老大窝喜欢你们",
+        "most_recent_tweet_id": "2113188886625300733",
+        "name": "柠柠",
+        "pinned_tweet_id": "2112391680670494865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893125193461309440/1782799851",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112122081722912768/O84I_RVm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 119,
+          "following_count": 40,
+          "like_count": 2413,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 423
+        },
+        "url": "https://t.co/E8XdVFNDA3",
+        "username": "Ning777OvO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

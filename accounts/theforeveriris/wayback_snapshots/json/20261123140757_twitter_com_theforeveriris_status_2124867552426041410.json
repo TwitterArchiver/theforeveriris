@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2124841964541526518",
+    "created_at": "2026-11-23T14:07:57.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T15:07:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124867552426041410"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2107806916454109184",
+          "start": 0,
+          "username": "Suercha007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124867552426041410",
+    "in_reply_to_user_id": "2107806916454109184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124841964541526518",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Suercha007 很早之前不就有了...."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 677,
+        "media_key": "3_2124841956543242240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz0gGebIAAGi5W.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2124841964541526518",
+        "created_at": "2026-11-23T14:07:57.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T15:07:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124867552426041410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2107806916454109184",
+              "start": 0,
+              "username": "Suercha007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124867552426041410",
+        "in_reply_to_user_id": "2107806916454109184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124841964541526518",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suercha007 很早之前不就有了...."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124841956543242240"
+          ]
+        },
+        "author_id": "2107806916454109184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124841964541526518",
+        "created_at": "2026-11-23T12:26:16.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:26:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124841964541526518"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qjmcqErlHt",
+              "end": 63,
+              "expanded_url": "https://x.com/Suercha007/status/2124841964541526518/photo/1",
+              "media_key": "3_2124841956543242240",
+              "start": 40,
+              "url": "https://t.co/qjmcqErlHt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124841964541526518",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124841956543242240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1860,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有点懵，你告诉我这是 VS Code ？\n\n最终还是成了 codex 的模样！ https://t.co/qjmcqErlHt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2124867552426041410",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1123,
+          "following_count": 464,
+          "like_count": 25116,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 521
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T12:20:00.000Z",
+        "description": "👩🏻‍💻 7 年AI程序员，FDE 进行中\n💻 关注AI动态，干货分享，知识图谱、Agent、AI落地\n📝 日常吐槽",
+        "id": "2107806916454109184",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2124864934622453769",
+        "name": "苏茶",
+        "pinned_tweet_id": "2123309563642630474",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107814644832505857/rAZ-3lH6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4849,
+          "following_count": 3333,
+          "like_count": 5278,
+          "listed_count": 12,
+          "media_count": 125,
+          "tweet_count": 6360
+        },
+        "url": "",
+        "username": "Suercha007",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

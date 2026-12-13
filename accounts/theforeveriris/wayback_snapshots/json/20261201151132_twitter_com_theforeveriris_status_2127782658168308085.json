@@ -1,0 +1,543 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1169275072206389248",
+          "name": "Baidu"
+        }
+      }
+    ],
+    "conversation_id": "2127642642498666781",
+    "created_at": "2026-12-01T15:11:32.000Z",
+    "display_text_range": [
+      28,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:11:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127782658168308085"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1828434773020422144",
+          "start": 0,
+          "username": "Will7M90739"
+        },
+        {
+          "end": 27,
+          "id": "2502019975",
+          "start": 13,
+          "username": "BaiduResearch"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/theforeveriris…",
+          "end": 105,
+          "expanded_url": "https://x.com/theforeveriris/status/2127696547857289617?s=20",
+          "start": 82,
+          "url": "https://t.co/ST3v9Idytv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127782658168308085",
+    "in_reply_to_user_id": "1828434773020422144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127696547857289617",
+        "type": "quoted"
+      },
+      {
+        "id": "2127781556366516248",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Will7M90739 @BaiduResearch 模型挺不错的，基本覆盖我日常转绘图片的需求。demo页刚开始输出质量比较能打，后面进来的人多了就只能碰运气了https://t.co/ST3v9Idytv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 442,
+        "media_key": "16_2127696520304848896",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYcYtlKa8AA47a6.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYcYtlKa8AA47a6.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2127642642498666781",
+        "created_at": "2026-12-01T15:11:32.000Z",
+        "display_text_range": [
+          28,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:11:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127782658168308085"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1828434773020422144",
+              "start": 0,
+              "username": "Will7M90739"
+            },
+            {
+              "end": 27,
+              "id": "2502019975",
+              "start": 13,
+              "username": "BaiduResearch"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/theforeveriris…",
+              "end": 105,
+              "expanded_url": "https://x.com/theforeveriris/status/2127696547857289617?s=20",
+              "start": 82,
+              "url": "https://t.co/ST3v9Idytv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127782658168308085",
+        "in_reply_to_user_id": "1828434773020422144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127696547857289617",
+            "type": "quoted"
+          },
+          {
+            "id": "2127781556366516248",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Will7M90739 @BaiduResearch 模型挺不错的，基本覆盖我日常转绘图片的需求。demo页刚开始输出质量比较能打，后面进来的人多了就只能碰运气了https://t.co/ST3v9Idytv"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1828434773020422144",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2127642642498666781",
+        "created_at": "2026-12-01T15:07:09.000Z",
+        "display_text_range": [
+          31,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:07:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127781556366516248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721714145480114176",
+              "start": 0,
+              "username": "theforeveriris"
+            },
+            {
+              "end": 30,
+              "id": "2502019975",
+              "start": 16,
+              "username": "BaiduResearch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127781556366516248",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127780128143069517",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theforeveriris @BaiduResearch 这个效果好了不少，我试了10来个，效果都一言难尽。我试试看自部署一下。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2127696520304848896"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1169275072206389248",
+              "name": "Baidu"
+            }
+          }
+        ],
+        "conversation_id": "2127696547857289617",
+        "created_at": "2026-12-01T09:29:22.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:29:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127696547857289617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xKIZzzhO1Z",
+              "end": 183,
+              "expanded_url": "https://x.com/theforeveriris/status/2127696547857289617/photo/1",
+              "media_key": "16_2127696520304848896",
+              "start": 160,
+              "url": "https://t.co/xKIZzzhO1Z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127696547857289617",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2127696520304848896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 185,
+          "impression_count": 21180,
+          "like_count": 267,
+          "quote_count": 3,
+          "reply_count": 9,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "百度的 unlimited-svg 真神了（2026 年的第几个震惊瘫坐？）\n\n过去我们使用普通模型要达成同样效果的 image2svg需要消耗大量的 token，这种困境往后不复存在了\n\n* 示例图明显的瑕疵也只有右侧的耳朵颜色错误，由于语义化的图层修改起来也极为容易。愿意微调参数和重复抽卡的或许可以得到更好的效果 https://t.co/xKIZzzhO1Z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2127782658168308085",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1147,
+          "following_count": 464,
+          "like_count": 25441,
+          "listed_count": 2,
+          "media_count": 124,
+          "tweet_count": 560
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-27T14:10:09.000Z",
+        "description": "ai agent engineer",
+        "id": "1828434773020422144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127781556366516248",
+        "name": "willChange",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1828434773020422144/1746119857",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1917987931014549504/eWcciPCB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 129,
+          "like_count": 394,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 211
+        },
+        "url": "",
+        "username": "Will7M90739",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1373867336021598212/vZ2nWy8M_bigger.jpg",
+          "description": "Baidu Inc.",
+          "url": "https://twitter.com/Baidu_Inc",
+          "user_id": [
+            "820440736336228352"
+          ]
+        },
+        "created_at": "2014-05-17T16:49:56.000Z",
+        "description": "Baidu Research brings together top talent from around the world to focus on future-looking fundamental researches in #AI #deeplearning #machinelearning.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 120,
+                "start": 117,
+                "tag": "AI"
+              },
+              {
+                "end": 134,
+                "start": 121,
+                "tag": "deeplearning"
+              },
+              {
+                "end": 151,
+                "start": 135,
+                "tag": "machinelearning"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "research.baidu.com",
+                "end": 23,
+                "expanded_url": "http://research.baidu.com",
+                "start": 0,
+                "url": "https://t.co/sq1i0WP4iy"
+              }
+            ]
+          }
+        },
+        "id": "2502019975",
+        "is_identity_verified": false,
+        "location": "Beijing, China",
+        "most_recent_tweet_id": "2127715765403165126",
+        "name": "Baidu Research",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2502019975/1645650314",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/938436175366209536/BdWf35Wt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 69339,
+          "following_count": 133,
+          "like_count": 3730,
+          "listed_count": 1959,
+          "media_count": 495,
+          "tweet_count": 1853
+        },
+        "url": "https://t.co/sq1i0WP4iy",
+        "username": "BaiduResearch",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

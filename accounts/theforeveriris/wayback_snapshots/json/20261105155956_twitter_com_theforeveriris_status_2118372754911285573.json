@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118372714734137344"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2118285470358811018",
+    "created_at": "2026-11-05T15:59:56.000Z",
+    "display_text_range": [
+      8,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T16:59:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118372754911285573"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "4848269835",
+          "start": 0,
+          "username": "_FORAB"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zEiamGNcyx",
+          "end": 36,
+          "expanded_url": "https://x.com/theforeveriris/status/2118372754911285573/photo/1",
+          "media_key": "3_2118372714734137344",
+          "start": 13,
+          "url": "https://t.co/zEiamGNcyx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118372754911285573",
+    "in_reply_to_user_id": "4848269835",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118372714734137344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118285470358811018",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_FORAB 好舒服啊 https://t.co/zEiamGNcyx"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 622,
+        "media_key": "3_2118372714734137344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWX4wqubsAAFyoM.png",
+        "width": 694
+      },
+      {
+        "height": 1676,
+        "media_key": "3_2118284591475875840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWonOAaYAA2rEO.jpg",
+        "width": 1179
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2118284676125401088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWosJWboAAcmyo.jpg",
+        "width": 2057
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118372714734137344"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2118285470358811018",
+        "created_at": "2026-11-05T15:59:56.000Z",
+        "display_text_range": [
+          8,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T16:59:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118372754911285573"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "4848269835",
+              "start": 0,
+              "username": "_FORAB"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zEiamGNcyx",
+              "end": 36,
+              "expanded_url": "https://x.com/theforeveriris/status/2118372754911285573/photo/1",
+              "media_key": "3_2118372714734137344",
+              "start": 13,
+              "url": "https://t.co/zEiamGNcyx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118372754911285573",
+        "in_reply_to_user_id": "4848269835",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118372714734137344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118285470358811018",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_FORAB 好舒服啊 https://t.co/zEiamGNcyx"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118284591475875840",
+            "3_2118284676125401088"
+          ]
+        },
+        "author_id": "4848269835",
+        "conversation_id": "2118285470358811018",
+        "created_at": "2026-11-05T10:13:06.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T11:13:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118285470358811018"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RkFKR06oHZ",
+              "end": 152,
+              "expanded_url": "https://x.com/_FORAB/status/2118285470358811018/photo/1",
+              "media_key": "3_2118284591475875840",
+              "start": 129,
+              "url": "https://t.co/RkFKR06oHZ"
+            },
+            {
+              "display_url": "pic.x.com/RkFKR06oHZ",
+              "end": 152,
+              "expanded_url": "https://x.com/_FORAB/status/2118285470358811018/photo/1",
+              "media_key": "3_2118284676125401088",
+              "start": 129,
+              "url": "https://t.co/RkFKR06oHZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118285470358811018",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118284591475875840"
+          },
+          {
+            "media_key": "3_2118284676125401088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 59,
+          "impression_count": 147822,
+          "like_count": 340,
+          "quote_count": 12,
+          "reply_count": 243,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "啊这。。有位老哥，说他父亲所在的国企，给员工下达任务，每人每月必须用掉 1.7 亿 AI 额度，用不完就影响 KPI 考核。\n\n可正常人一个月根本用不了这么多，于是他爸干脆用 Windows 自带的命令行工具，让电脑来回跟 AI 空聊，把额度用量刷上去了。 https://t.co/RkFKR06oHZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2118372754911285573",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 477,
+          "like_count": 24191,
+          "listed_count": 2,
+          "media_count": 88,
+          "tweet_count": 434
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-26T05:08:44.000Z",
+        "description": "热爱研究、热爱家庭、热爱分享，2016 年入行从业。",
+        "id": "4848269835",
+        "is_identity_verified": true,
+        "location": "🇯🇵 Tokyo , Japan",
+        "most_recent_tweet_id": "2118368548372557859",
+        "name": "AB Kuai.Dong",
+        "pinned_tweet_id": "1910255140734644382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4848269835/1778770582",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1747252669897691136/wS_-7gEt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 154199,
+          "following_count": 679,
+          "like_count": 10801,
+          "listed_count": 2184,
+          "media_count": 5266,
+          "tweet_count": 17174
+        },
+        "url": "",
+        "username": "_FORAB",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

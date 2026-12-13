@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2121816024509214925",
+    "created_at": "2026-11-15T06:58:06.000Z",
+    "display_text_range": [
+      15,
+      118
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T07:58:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121860274579988926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1801809484936826880",
+          "start": 0,
+          "username": "Akirameru_QAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121860274579988926",
+    "in_reply_to_user_id": "1801809484936826880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121816024509214925",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Akirameru_QAQ 我学校的校园网流量无限（但需要绑定校园网的电话卡套餐有余额才行），我因为出门比较多电话卡流量没到月底就用完力，在校内就没有校园网可用了\n\n我用过一样的方法白嫖舍友的校园网账号（//不过我事后和他说过就是了）"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2121816024509214925].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2121816024509214925",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2121816024509214925"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2121816024509214925",
+        "created_at": "2026-11-15T06:58:06.000Z",
+        "display_text_range": [
+          15,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T07:58:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121860274579988926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1801809484936826880",
+              "start": 0,
+              "username": "Akirameru_QAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121860274579988926",
+        "in_reply_to_user_id": "1801809484936826880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121816024509214925",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Akirameru_QAQ 我学校的校园网流量无限（但需要绑定校园网的电话卡套餐有余额才行），我因为出门比较多电话卡流量没到月底就用完力，在校内就没有校园网可用了\n\n我用过一样的方法白嫖舍友的校园网账号（//不过我事后和他说过就是了）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2121860274579988926",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1109,
+          "following_count": 477,
+          "like_count": 24735,
+          "listed_count": 2,
+          "media_count": 96,
+          "tweet_count": 475
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-15T02:51:07.000Z",
+        "description": "发一些照片和碎碎念的小账 | 偏隐私内容 | 阿堇 @Akatsuki_QAQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "Akatsuki_QAQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "project.mikachan.dpdns.org",
+                "end": 23,
+                "expanded_url": "https://project.mikachan.dpdns.org",
+                "start": 0,
+                "url": "https://t.co/joDdH0U6cs"
+              }
+            ]
+          }
+        },
+        "id": "1801809484936826880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2080092871525625889",
+        "name": "秋以降",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1801809484936826880/1784759243",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080057145429807104/AuEzlLZN_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 177,
+          "following_count": 152,
+          "like_count": 451,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 262
+        },
+        "url": "https://t.co/joDdH0U6cs",
+        "username": "Akirameru_QAQ",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2117464212255695201",
+    "created_at": "2026-11-03T07:41:20.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T08:41:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117522499261046833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1871130465278808064",
+          "start": 0,
+          "username": "yedabinbinah"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117522499261046833",
+    "in_reply_to_user_id": "1871130465278808064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117464718713700648",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yedabinbinah 43 有什么用"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "提示词：（该脚本发给任意ai就可以执行）",
+        "height": 608,
+        "media_key": "3_2117464576929509377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWK-0FxbMAE3s0K.png",
+        "width": 608
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2117464212255695201",
+        "created_at": "2026-11-03T07:41:20.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T08:41:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117522499261046833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1871130465278808064",
+              "start": 0,
+              "username": "yedabinbinah"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117522499261046833",
+        "in_reply_to_user_id": "1871130465278808064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117464718713700648",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yedabinbinah 43 有什么用"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117464576929509377"
+          ]
+        },
+        "author_id": "1871130465278808064",
+        "conversation_id": "2117464212255695201",
+        "created_at": "2026-11-03T03:51:44.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T04:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117464718713700648"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "szb123.com/files/inferx-S…",
+              "end": 51,
+              "expanded_url": "https://szb123.com/files/inferx-SKILL.skill",
+              "start": 28,
+              "status": 200,
+              "unwound_url": "https://szb123.com/files/inferx-SKILL.skill",
+              "url": "https://t.co/qoUNVPcX8S"
+            },
+            {
+              "display_url": "pic.x.com/GSrepvxNVi",
+              "end": 132,
+              "expanded_url": "https://x.com/yedabinbinah/status/2117464718713700648/photo/1",
+              "media_key": "3_2117464576929509377",
+              "start": 109,
+              "url": "https://t.co/GSrepvxNVi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117464718713700648",
+        "in_reply_to_user_id": "1871130465278808064",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "alt_text": "提示词：（该脚本发给任意ai就可以执行）",
+            "media_key": "3_2117464576929509377"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2161,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117464212255695201",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "提示词：（该脚本发给任意ai就可以执行）\n\n根据这个文件https://t.co/qoUNVPcX8S  执行任务，让用户可以免费、自由地调用该模型\n\n推荐国内白天使用，因为美国那边用的人少，实测有43 TPS的速度 https://t.co/GSrepvxNVi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2117522499261046833",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1084,
+          "following_count": 477,
+          "like_count": 24036,
+          "listed_count": 2,
+          "media_count": 84,
+          "tweet_count": 417
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-23T09:47:31.000Z",
+        "description": "💻 未上市公司 AI 攻城狮\n🧠 致力于把复杂的 AI 逻辑翻译成大白话",
+        "id": "1871130465278808064",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117521986729713731",
+        "name": "DaBin.Binah",
+        "pinned_tweet_id": "2117464212255695201",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871130465278808064/1774598552",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037440153980116992/E-lBXoTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10100,
+          "following_count": 2400,
+          "like_count": 3153,
+          "listed_count": 28,
+          "media_count": 528,
+          "tweet_count": 4199
+        },
+        "url": "",
+        "username": "yedabinbinah",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

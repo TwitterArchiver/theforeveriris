@@ -1,0 +1,732 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2123985415883685975",
+    "created_at": "2026-11-21T05:00:50.000Z",
+    "display_text_range": [
+      26,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T06:00:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124005092374561074"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1388744179157590020",
+          "start": 0,
+          "username": "FlyanLu"
+        },
+        {
+          "end": 25,
+          "id": "1865981642378186752",
+          "start": 9,
+          "username": "suzukaze_haduki"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124005092374561074",
+    "in_reply_to_user_id": "1388744179157590020",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123985415883685975",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@FlyanLu @suzukaze_haduki 这个青简是哪来的区"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 251,
+        "media_key": "3_2123984630458228736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoxJ7aIAAcxQj.png",
+        "width": 428
+      },
+      {
+        "height": 323,
+        "media_key": "3_2123984632840585216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoxSzaAAAEB8J.png",
+        "width": 402
+      },
+      {
+        "height": 313,
+        "media_key": "3_2123984640751153152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoxwRbsAA0ZKN.png",
+        "width": 415
+      },
+      {
+        "height": 282,
+        "media_key": "3_2123984648883798016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoyOkaAAAhGTJ.png",
+        "width": 414
+      },
+      {
+        "height": 253,
+        "media_key": "3_2123984653661163521",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoygXa0AEqE_U.png",
+        "width": 403
+      },
+      {
+        "height": 298,
+        "media_key": "3_2123984659856101376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoy3caEAAGLY0.png",
+        "width": 408
+      },
+      {
+        "height": 294,
+        "media_key": "3_2123984666432811008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnozP8asAA30Ce.png",
+        "width": 397
+      },
+      {
+        "height": 288,
+        "media_key": "3_2123984677132537856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXnoz3zbkAARIow.png",
+        "width": 419
+      },
+      {
+        "height": 241,
+        "media_key": "3_2123984683457449984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno0PXaEAAdXsb.png",
+        "width": 402
+      },
+      {
+        "height": 242,
+        "media_key": "3_2123984689757351936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno0m1a8AANHlI.png",
+        "width": 404
+      },
+      {
+        "height": 325,
+        "media_key": "3_2123984696350814208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno0_ZbMAAgYdK.png",
+        "width": 418
+      },
+      {
+        "height": 318,
+        "media_key": "3_2123984702424100864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno1WBaMAA5mIq.png",
+        "width": 406
+      },
+      {
+        "height": 315,
+        "media_key": "3_2123984715745247232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno2HpawAAXrAA.png",
+        "width": 405
+      },
+      {
+        "height": 316,
+        "media_key": "3_2123984725866151936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno2tWbgAAg2WQ.png",
+        "width": 398
+      },
+      {
+        "height": 320,
+        "media_key": "3_2123984734623850496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno3N-bYAA8u5d.png",
+        "width": 400
+      },
+      {
+        "height": 317,
+        "media_key": "3_2123984742030995456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno3pkbcAAUva1.png",
+        "width": 399
+      },
+      {
+        "height": 314,
+        "media_key": "3_2123984750214103040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno4IDbwAAYNs3.png",
+        "width": 407
+      },
+      {
+        "height": 319,
+        "media_key": "3_2123984758963408896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno4opbkAAJV6j.png",
+        "width": 403
+      },
+      {
+        "height": 320,
+        "media_key": "3_2123984766743814144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno5FobIAAaxaY.png",
+        "width": 407
+      },
+      {
+        "height": 321,
+        "media_key": "3_2123984775279198208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXno5lbawAAT9cv.png",
+        "width": 418
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2123985415883685975",
+        "created_at": "2026-11-21T05:00:50.000Z",
+        "display_text_range": [
+          26,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:00:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124005092374561074"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1388744179157590020",
+              "start": 0,
+              "username": "FlyanLu"
+            },
+            {
+              "end": 25,
+              "id": "1865981642378186752",
+              "start": 9,
+              "username": "suzukaze_haduki"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124005092374561074",
+        "in_reply_to_user_id": "1388744179157590020",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123985415883685975",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FlyanLu @suzukaze_haduki 这个青简是哪来的区"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123984630458228736",
+            "3_2123984632840585216",
+            "3_2123984640751153152",
+            "3_2123984648883798016",
+            "3_2123984653661163521",
+            "3_2123984659856101376",
+            "3_2123984666432811008",
+            "3_2123984677132537856",
+            "3_2123984683457449984",
+            "3_2123984689757351936",
+            "3_2123984696350814208",
+            "3_2123984702424100864",
+            "3_2123984715745247232",
+            "3_2123984725866151936",
+            "3_2123984734623850496",
+            "3_2123984742030995456",
+            "3_2123984750214103040",
+            "3_2123984758963408896",
+            "3_2123984766743814144",
+            "3_2123984775279198208"
+          ]
+        },
+        "author_id": "1388744179157590020",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123985415883685975",
+        "created_at": "2026-11-21T03:42:39.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T04:42:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123985415883685975"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 65,
+              "id": "1865981642378186752",
+              "start": 49,
+              "username": "suzukaze_haduki"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/1",
+              "media_key": "3_2123984630458228736",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/2",
+              "media_key": "3_2123984632840585216",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/3",
+              "media_key": "3_2123984640751153152",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/4",
+              "media_key": "3_2123984648883798016",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/5",
+              "media_key": "3_2123984653661163521",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/6",
+              "media_key": "3_2123984659856101376",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/7",
+              "media_key": "3_2123984666432811008",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/8",
+              "media_key": "3_2123984677132537856",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/9",
+              "media_key": "3_2123984683457449984",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/10",
+              "media_key": "3_2123984689757351936",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/11",
+              "media_key": "3_2123984696350814208",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/12",
+              "media_key": "3_2123984702424100864",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/13",
+              "media_key": "3_2123984715745247232",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/14",
+              "media_key": "3_2123984725866151936",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/15",
+              "media_key": "3_2123984734623850496",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/16",
+              "media_key": "3_2123984742030995456",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/17",
+              "media_key": "3_2123984750214103040",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/18",
+              "media_key": "3_2123984758963408896",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/19",
+              "media_key": "3_2123984766743814144",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "pic.x.com/BBmNNxJz6M",
+              "end": 130,
+              "expanded_url": "https://x.com/FlyanLu/status/2123985415883685975/photo/20",
+              "media_key": "3_2123984775279198208",
+              "start": 107,
+              "url": "https://t.co/BBmNNxJz6M"
+            },
+            {
+              "display_url": "x.com/FlyanLu/status…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/FlyanLu/status/2123983728921989223",
+              "start": 131,
+              "url": "https://t.co/d3Xl7mgpP0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123985415883685975",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123984630458228736"
+          },
+          {
+            "media_key": "3_2123984632840585216"
+          },
+          {
+            "media_key": "3_2123984640751153152"
+          },
+          {
+            "media_key": "3_2123984648883798016"
+          },
+          {
+            "media_key": "3_2123984653661163521"
+          },
+          {
+            "media_key": "3_2123984659856101376"
+          },
+          {
+            "media_key": "3_2123984666432811008"
+          },
+          {
+            "media_key": "3_2123984677132537856"
+          },
+          {
+            "media_key": "3_2123984683457449984"
+          },
+          {
+            "media_key": "3_2123984689757351936"
+          },
+          {
+            "media_key": "3_2123984696350814208"
+          },
+          {
+            "media_key": "3_2123984702424100864"
+          },
+          {
+            "media_key": "3_2123984715745247232"
+          },
+          {
+            "media_key": "3_2123984725866151936"
+          },
+          {
+            "media_key": "3_2123984734623850496"
+          },
+          {
+            "media_key": "3_2123984742030995456"
+          },
+          {
+            "media_key": "3_2123984750214103040"
+          },
+          {
+            "media_key": "3_2123984758963408896"
+          },
+          {
+            "media_key": "3_2123984766743814144"
+          },
+          {
+            "media_key": "3_2123984775279198208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 974,
+          "like_count": 15,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123983728921989223",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "单单抄也就算了，抄谁的是一点不提。还找营销号来病毒式营销是吧。说的就是你：青简输入法。如果不是小莫@suzukaze_haduki 来帮忙，提供token和开发的帮助，那我水杉直接被青简干死了。那我还要脸干什么？ https://t.co/BBmNNxJz6M https://t.co/d3Xl7mgpP0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2124005092374561074",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1115,
+          "following_count": 473,
+          "like_count": 24929,
+          "listed_count": 2,
+          "media_count": 109,
+          "tweet_count": 509
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-02T06:37:48.000Z",
+        "description": "水杉输入法。INTJ-A.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/fanlusky",
+                "end": 23,
+                "expanded_url": "https://github.com/fanlusky",
+                "start": 0,
+                "url": "https://t.co/MEsIPSYuO7"
+              }
+            ]
+          }
+        },
+        "id": "1388744179157590020",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123993180173725925",
+        "name": "Lu Flyan(苏小凡Channel)",
+        "pinned_tweet_id": "2107772107996471787",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1388744179157590020/1686294380",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1417394910982852609/nvspwzx6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1189,
+          "following_count": 104,
+          "like_count": 35574,
+          "listed_count": 4,
+          "media_count": 334,
+          "tweet_count": 1809
+        },
+        "url": "https://t.co/MEsIPSYuO7",
+        "username": "FlyanLu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-09T04:48:07.000Z",
+        "description": "现住横滨，原\"是兄弟就来砍我\"游戏主程\nCo Founder Of YlDM Co,.ltd.\n正在构建 taptapgo（一个画风可爱的练习打字软件  https://t.co/WJRwdMkQq8）和水杉输入法（开源多语言翻译原创 https://t.co/YZe9vNpUe0)",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "taptapgo.yldm.ai",
+                "end": 100,
+                "expanded_url": "https://taptapgo.yldm.ai",
+                "start": 77,
+                "url": "https://t.co/WJRwdMkQq8"
+              },
+              {
+                "display_url": "msime.app",
+                "end": 141,
+                "expanded_url": "https://msime.app",
+                "start": 118,
+                "url": "https://t.co/YZe9vNpUe0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/houko",
+                "end": 23,
+                "expanded_url": "https://github.com/houko",
+                "start": 0,
+                "url": "https://t.co/J2H8m6oadv"
+              }
+            ]
+          }
+        },
+        "id": "1865981642378186752",
+        "is_identity_verified": true,
+        "location": "Yokosuka-shi, Kanagawa",
+        "most_recent_tweet_id": "2123998723684594014",
+        "name": "小莫",
+        "pinned_tweet_id": "2123755517256614009",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104892309578125312/eeHZ_H7b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3473,
+          "following_count": 5612,
+          "like_count": 331,
+          "listed_count": 5,
+          "media_count": 61,
+          "tweet_count": 1133
+        },
+        "url": "https://t.co/J2H8m6oadv",
+        "username": "suzukaze_haduki",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

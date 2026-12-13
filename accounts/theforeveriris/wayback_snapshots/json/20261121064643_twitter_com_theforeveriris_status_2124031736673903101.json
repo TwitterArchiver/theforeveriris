@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2124031736673903101",
+    "created_at": "2026-11-21T06:46:43.000Z",
+    "display_text_range": [
+      0,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T07:46:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124031736673903101"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HongMeilin6800…",
+          "end": 37,
+          "expanded_url": "https://twitter.com/HongMeilin68001/status/2123992709631529452",
+          "start": 14,
+          "url": "https://t.co/7qfsBZucvT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124031736673903101",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123992709631529452",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我每次看到这种言论都很无力 https://t.co/7qfsBZucvT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2124031736673903101",
+        "created_at": "2026-11-21T06:46:43.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T07:46:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124031736673903101"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HongMeilin6800…",
+              "end": 37,
+              "expanded_url": "https://twitter.com/HongMeilin68001/status/2123992709631529452",
+              "start": 14,
+              "url": "https://t.co/7qfsBZucvT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124031736673903101",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123992709631529452",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我每次看到这种言论都很无力 https://t.co/7qfsBZucvT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2041148943002734592",
+        "conversation_id": "2123923469369065952",
+        "created_at": "2026-11-21T04:11:38.000Z",
+        "display_text_range": [
+          9,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T05:11:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123992709631529452"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "146648601",
+              "start": 0,
+              "username": "mako_63"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123992709631529452",
+        "in_reply_to_user_id": "146648601",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4469,
+          "like_count": 90,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123923469369065952",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mako_63 众所周知，计算机专业分为两个学派:图灵学派和冯诺依曼学派。\n冯诺依曼学派的特征是秃顶。\n图灵学派的特征是女装。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2124031736673903101",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1117,
+          "following_count": 473,
+          "like_count": 24932,
+          "listed_count": 2,
+          "media_count": 109,
+          "tweet_count": 510
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T13:40:43.000Z",
+        "description": "",
+        "id": "2041148943002734592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124027405690163275",
+        "name": "Hong Meiling",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2041148943002734592/1794238154",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041149104944721920/h3JClO92_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 51,
+          "like_count": 2332,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 621
+        },
+        "url": "",
+        "username": "HongMeilin68001",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-05-22T00:34:08.000Z",
+        "description": "ロボットワークス https://t.co/H9Hgc4Dcwf | 北京留学 | 同志社卒 | 深センハードウェア商品開発 | noteやメルマガで中国フィジカルAI情報配信 | お問い合わせ・取材・視察等のDMはお気軽に✉️",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "robot-works.jp",
+                "end": 32,
+                "expanded_url": "http://robot-works.jp",
+                "start": 9,
+                "url": "https://t.co/H9Hgc4Dcwf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/zhenren63",
+                "end": 23,
+                "expanded_url": "https://note.com/zhenren63",
+                "start": 0,
+                "url": "https://t.co/dNGtTZRJr5"
+              }
+            ]
+          }
+        },
+        "id": "146648601",
+        "is_identity_verified": false,
+        "location": "中国深セン&京都",
+        "most_recent_tweet_id": "2123995999962382681",
+        "name": "吉川真人🇯🇵深セン",
+        "pinned_tweet_id": "2092210709757333960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/146648601/1773076284",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1875740772571688960/cNV89xie_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43761,
+          "following_count": 969,
+          "like_count": 62227,
+          "listed_count": 1088,
+          "media_count": 18917,
+          "tweet_count": 55556
+        },
+        "url": "https://t.co/dNGtTZRJr5",
+        "username": "mako_63",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

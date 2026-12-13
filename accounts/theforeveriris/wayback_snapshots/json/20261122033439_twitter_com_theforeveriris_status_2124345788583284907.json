@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2124307870569132346",
+    "created_at": "2026-11-22T03:34:39.000Z",
+    "display_text_range": [
+      32,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T04:34:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124345788583284907"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2100739669021675520",
+          "start": 0,
+          "username": "HachimiNameroto"
+        },
+        {
+          "end": 31,
+          "id": "248893278",
+          "start": 17,
+          "username": "frankzeng2020"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124345788583284907",
+    "in_reply_to_user_id": "2100739669021675520",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124342272590496251",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HachimiNameroto @frankzeng2020 我觉得体验感非常差..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2124307870569132346",
+        "created_at": "2026-11-22T03:34:39.000Z",
+        "display_text_range": [
+          32,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:34:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124345788583284907"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2100739669021675520",
+              "start": 0,
+              "username": "HachimiNameroto"
+            },
+            {
+              "end": 31,
+              "id": "248893278",
+              "start": 17,
+              "username": "frankzeng2020"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124345788583284907",
+        "in_reply_to_user_id": "2100739669021675520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124342272590496251",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HachimiNameroto @frankzeng2020 我觉得体验感非常差..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100739669021675520",
+        "conversation_id": "2124307870569132346",
+        "created_at": "2026-11-22T03:20:40.000Z",
+        "display_text_range": [
+          31,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T04:20:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124342272590496251"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1721714145480114176",
+              "start": 0,
+              "username": "theforeveriris"
+            },
+            {
+              "end": 30,
+              "id": "248893278",
+              "start": 16,
+              "username": "frankzeng2020"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124342272590496251",
+        "in_reply_to_user_id": "1721714145480114176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124337922497507722",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@theforeveriris @frankzeng2020 可以让他调用 claude code 或者 codex 执行代码。底层模型应该就是 opus，用起来体验非常像。干一半就开始说英语的体验都一样。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2124345788583284907",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1124,
+          "following_count": 464,
+          "like_count": 25006,
+          "listed_count": 2,
+          "media_count": 113,
+          "tweet_count": 517
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-18T00:20:55.000Z",
+        "description": "",
+        "id": "2100739669021675520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124345699336954110",
+        "name": "哈基米哦南北路多",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110495836568510464/VhLbZxE1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 58,
+          "like_count": 143,
+          "listed_count": 1,
+          "media_count": 11,
+          "tweet_count": 330
+        },
+        "url": "",
+        "username": "HachimiNameroto",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-02-07T23:10:54.000Z",
+        "description": "独立开发者，靠 AI 搞产品\n日常分享：编程实测 / 成本对比 / 踩坑复盘",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "topy.tv",
+                "end": 23,
+                "expanded_url": "https://topy.tv/",
+                "start": 0,
+                "url": "https://t.co/fJqjGHlyK9"
+              }
+            ]
+          }
+        },
+        "id": "248893278",
+        "is_identity_verified": false,
+        "location": "Québec, Canada",
+        "most_recent_tweet_id": "2124344027789008993",
+        "name": "Frank Zeng🇨🇳🇨🇦",
+        "pinned_tweet_id": "2123983828758745280",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/248893278/1793760239",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081036342037782528/MJYoJWGp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4203,
+          "following_count": 2777,
+          "like_count": 116275,
+          "listed_count": 5,
+          "media_count": 61,
+          "tweet_count": 3003
+        },
+        "url": "https://t.co/fJqjGHlyK9",
+        "username": "frankzeng2020",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

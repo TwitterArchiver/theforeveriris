@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2123658366912463029",
+    "created_at": "2026-11-20T10:12:04.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T11:12:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123721028866285929"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1781922512735244288",
+          "start": 0,
+          "username": "laopai1990"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123721028866285929",
+    "in_reply_to_user_id": "1781922512735244288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123658366912463029",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@laopai1990 我赌哈基米赢"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 530,
+        "media_key": "3_2123658356447727616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXjABghbUAAWMRn.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2123658366912463029",
+        "created_at": "2026-11-20T10:12:04.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T11:12:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123721028866285929"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1781922512735244288",
+              "start": 0,
+              "username": "laopai1990"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123721028866285929",
+        "in_reply_to_user_id": "1781922512735244288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123658366912463029",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@laopai1990 我赌哈基米赢"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123658356447727616"
+          ]
+        },
+        "author_id": "1781922512735244288",
+        "conversation_id": "2123658366912463029",
+        "created_at": "2026-11-20T06:03:04.000Z",
+        "display_text_range": [
+          0,
+          189
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T07:03:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123658366912463029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pC3oDDQUlQ",
+              "end": 213,
+              "expanded_url": "https://x.com/laopai1990/status/2123658366912463029/photo/1",
+              "media_key": "3_2123658356447727616",
+              "start": 190,
+              "url": "https://t.co/pC3oDDQUlQ"
+            },
+            {
+              "display_url": "x.com/contraben/stat…",
+              "end": 237,
+              "expanded_url": "https://twitter.com/contraben/status/2123150473465401719",
+              "start": 214,
+              "url": "https://t.co/vOp7kOlE5c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123658366912463029",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123658356447727616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "继续跟进下“神秘模型跑分断层第一”事件！！\n\n虽然我无比希望这个是 DeepSeek V4.1 Pro，GLM 5.5 ，甚至是 DeepSeek V5 这种大货，\n\n但是 Cotra Labs 的人已经否认了是中国的模型了⬇️\n\n所以现在范围其实就缩小到北美御三家了：\n\nGPT-6.2 BEL\nGemini Krypton\nFable 5.5\n\n你最期待，是哪款先跑出来？？\n\n说实话能打败 Fable 的也只有 Fable 了，\n\n哪怕我不愿意承认。。。🤔"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 20126,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 30,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123150473465401719",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "继续跟进下“神秘模型跑分断层第一”事件！！\n\n虽然我无比希望这个是 DeepSeek V4.1 Pro，GLM 5.5 ，甚至是 DeepSeek V5 这种大货，\n\n但是 Cotra Labs 的人已经否认了是中国的模型了⬇️\n\n所以现在范围其实就缩小到北美御三家了：\n\nGPT-6.2 BEL\nGemini Krypton\nFable 5.5\n\n你最期待，是哪款先跑出来？？ https://t.co/pC3oDDQUlQ https://t.co/vOp7kOlE5c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2123721028866285929",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1115,
+          "following_count": 473,
+          "like_count": 24880,
+          "listed_count": 2,
+          "media_count": 105,
+          "tweet_count": 496
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-21T05:47:06.000Z",
+        "description": "地球 online 资深职场牛马玩家\n阅读，思考，输出，也用 AI 研究自己\nAI 丨自媒体丨搞钱丨认知成长丨跑步丨 INFJ",
+        "id": "1781922512735244288",
+        "is_identity_verified": true,
+        "location": "Macau",
+        "most_recent_tweet_id": "2123703977988837886",
+        "name": "Patrick 老派",
+        "pinned_tweet_id": "2118863730469704166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781922512735244288/1740708720",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095124535431573504/BB6w8pY1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4593,
+          "following_count": 3386,
+          "like_count": 16437,
+          "listed_count": 9,
+          "media_count": 830,
+          "tweet_count": 16211
+        },
+        "url": "",
+        "username": "laopai1990",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

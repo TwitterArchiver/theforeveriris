@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2109675403170459825",
+    "created_at": "2026-10-12T19:53:56.000Z",
+    "display_text_range": [
+      13,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T20:53:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109734330973188171"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1672078534469369856",
+          "start": 0,
+          "username": "qingmao_ovo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109734330973188171",
+    "in_reply_to_user_id": "1672078534469369856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109675403170459825",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qingmao_ovo 可以使用您的理论笔记作为我的项目的 agent 参考标准吗（/这份笔记的原作者和视频作者关于转载和引用的态度和要求是🤔）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2109675403170459825",
+        "created_at": "2026-10-12T19:53:56.000Z",
+        "display_text_range": [
+          13,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T20:53:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109734330973188171"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1672078534469369856",
+              "start": 0,
+              "username": "qingmao_ovo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109734330973188171",
+        "in_reply_to_user_id": "1672078534469369856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109675403170459825",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qingmao_ovo 可以使用您的理论笔记作为我的项目的 agent 参考标准吗（/这份笔记的原作者和视频作者关于转载和引用的态度和要求是🤔）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1672078534469369856",
+        "conversation_id": "2109675403170459825",
+        "created_at": "2026-10-12T15:59:46.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:59:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109675403170459825"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/qingmao_ovo/st…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/qingmao_ovo/status/2109292222722269231",
+              "start": 47,
+              "url": "https://t.co/56BdPNjbSv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109675403170459825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1304,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109292222722269231",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "顺带一提，我已经把整合资源的这个网站也做了多语言优化😋，希望全国的 MTF 们都有完美的声音 https://t.co/56BdPNjbSv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2109734330973188171",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1088,
+          "following_count": 477,
+          "like_count": 22694,
+          "listed_count": 5,
+          "media_count": 67,
+          "tweet_count": 343
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-23T03:06:25.000Z",
+        "description": "mtf🏳️‍⚧️🍥 | 📮:clipsule@outlook.com | 无证HRT:2026.3.15 | 出厂2008.10.27 | 艰难存活ing | 家暴党 | 163cm/51kg | 妈妈@yefengSylvia|计算机技术宅|小号@csl081027|爱人@yibei9023330156",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 114,
+                "start": 101,
+                "username": "yefengSylvia"
+              },
+              {
+                "end": 134,
+                "start": 124,
+                "username": "csl081027"
+              },
+              {
+                "end": 153,
+                "start": 137,
+                "username": "yibei9023330156"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "clipsule.github.io/Introduction/",
+                "end": 23,
+                "expanded_url": "https://clipsule.github.io/Introduction/",
+                "start": 0,
+                "url": "https://t.co/xsTRrQPz1p"
+              }
+            ]
+          }
+        },
+        "id": "1672078534469369856",
+        "is_identity_verified": false,
+        "location": "江苏 徐州",
+        "most_recent_tweet_id": "2109681995941134720",
+        "name": "晴れ猫🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2108208928224055419",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1672078534469369856/1781672466",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092804412507131905/61orbHa-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1336,
+          "following_count": 48,
+          "like_count": 584,
+          "listed_count": 2,
+          "media_count": 189,
+          "tweet_count": 622
+        },
+        "url": "https://t.co/xsTRrQPz1p",
+        "username": "qingmao_ovo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

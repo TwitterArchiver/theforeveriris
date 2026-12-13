@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2129551305597391337",
+    "created_at": "2026-12-07T16:32:44.000Z",
+    "display_text_range": [
+      11,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T17:32:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129977421403468065"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1987885638038036480",
+          "start": 0,
+          "username": "mizorewww"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129977421403468065",
+    "in_reply_to_user_id": "1987885638038036480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129551305597391337",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mizorewww 伪装成 vim 确实挺稳，直到上课中途群友冷不丁发了张二次元涩图直接给你终端内联渲染出来，后排一眼看穿😂"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2324,
+        "media_key": "3_2129551158330982401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2vfuNXAAEqraS.jpg",
+        "width": 4064
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2129551305597391337",
+        "created_at": "2026-12-07T16:32:44.000Z",
+        "display_text_range": [
+          11,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T17:32:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129977421403468065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1987885638038036480",
+              "start": 0,
+              "username": "mizorewww"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129977421403468065",
+        "in_reply_to_user_id": "1987885638038036480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129551305597391337",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mizorewww 伪装成 vim 确实挺稳，直到上课中途群友冷不丁发了张二次元涩图直接给你终端内联渲染出来，后排一眼看穿😂"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129551158330982401"
+          ]
+        },
+        "author_id": "1987885638038036480",
+        "conversation_id": "2129551305597391337",
+        "created_at": "2026-12-06T12:19:31.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T13:19:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129551305597391337"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "A lightweight, keyboard-first Telegram client for the terminal - iebb/termgram",
+              "display_url": "github.com/iebb/termgram",
+              "end": 50,
+              "expanded_url": "https://github.com/iebb/termgram",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2129551356893749248/KTQrrcZ1?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129551356893749248/KTQrrcZ1?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 27,
+              "status": 200,
+              "title": "GitHub - iebb/termgram: A lightweight, keyboard-first Telegram client for the terminal",
+              "unwound_url": "https://github.com/iebb/termgram",
+              "url": "https://t.co/FKaHHYjqty"
+            },
+            {
+              "display_url": "pic.x.com/LgBMlYEwbq",
+              "end": 120,
+              "expanded_url": "https://x.com/mizorewww/status/2129551305597391337/photo/1",
+              "media_key": "3_2129551158330982401",
+              "start": 97,
+              "url": "https://t.co/LgBMlYEwbq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129551305597391337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129551158330982401"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 217,
+          "impression_count": 34644,
+          "like_count": 415,
+          "quote_count": 7,
+          "reply_count": 32,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "一个只有4MB的telegram在终端里的客户端：\n\nhttps://t.co/FKaHHYjqty\n\n为什么要做这个呢？因为，我想要在上课的时候玩tg，这个时候别人只觉得你在摆弄一个vim（ https://t.co/LgBMlYEwbq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2129977421403468065",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1149,
+          "following_count": 462,
+          "like_count": 25525,
+          "listed_count": 2,
+          "media_count": 126,
+          "tweet_count": 582
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-10T14:12:38.000Z",
+        "description": "大一\n开发者 交易员 欢迎私聊 兴趣使然 关注你说明我喜欢你 推文以玩抽象为主\ntelegram: https://t.co/yRGqdtA0JC",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/aac6fef",
+                "end": 73,
+                "expanded_url": "http://t.me/aac6fef",
+                "start": 50,
+                "url": "https://t.co/yRGqdtA0JC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "about.mizore.blog",
+                "end": 23,
+                "expanded_url": "http://about.mizore.blog",
+                "start": 0,
+                "url": "https://t.co/f529fs4YuE"
+              }
+            ]
+          }
+        },
+        "id": "1987885638038036480",
+        "is_identity_verified": false,
+        "location": "Crazy Universe ",
+        "most_recent_tweet_id": "2129950389302956507",
+        "name": "雨夹雪❄️",
+        "pinned_tweet_id": "2107847858364023251",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987885638038036480/1791510452",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987888073292881921/_qmTL0fK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13779,
+          "following_count": 1568,
+          "like_count": 52665,
+          "listed_count": 57,
+          "media_count": 1697,
+          "tweet_count": 8298
+        },
+        "url": "https://t.co/f529fs4YuE",
+        "username": "mizorewww",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

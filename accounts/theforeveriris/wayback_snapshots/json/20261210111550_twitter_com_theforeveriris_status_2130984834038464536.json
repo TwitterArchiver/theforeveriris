@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2130984834038464536",
+    "created_at": "2026-12-10T11:15:50.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T12:15:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130984834038464536"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/JangXiin/statu…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/JangXiin/status/2130826889162109101",
+          "start": 27,
+          "url": "https://t.co/YzAP8DnsC6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130984834038464536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130826889162109101",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "所以....Gemini 是飞天猫（？）\n\n*无恶意 https://t.co/YzAP8DnsC6"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130984834038464536",
+        "created_at": "2026-12-10T11:15:50.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130984834038464536"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JangXiin/statu…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/JangXiin/status/2130826889162109101",
+              "start": 27,
+              "url": "https://t.co/YzAP8DnsC6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130984834038464536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130826889162109101",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所以....Gemini 是飞天猫（？）\n\n*无恶意 https://t.co/YzAP8DnsC6"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972522209425195008",
+        "conversation_id": "2130816226444423624",
+        "created_at": "2026-12-10T00:48:13.000Z",
+        "display_text_range": [
+          8,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T01:48:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130826889162109101"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1781254140116774912",
+              "start": 0,
+              "username": "BKSLXM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130826889162109101",
+        "in_reply_to_user_id": "1781254140116774912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3597,
+          "like_count": 48,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130816226444423624",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BKSLXM 卖的是会飞的哈基米"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2130984834038464536",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1173,
+          "following_count": 465,
+          "like_count": 25819,
+          "listed_count": 2,
+          "media_count": 126,
+          "tweet_count": 602
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T04:42:07.000Z",
+        "description": "06年零基础 vibe coding 中\n专注于前沿模型和开发工具，同时learn in public",
+        "id": "1972522209425195008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130982557047275958",
+        "name": "Xiin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972522209425195008/1791279525",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098606627201159168/ouLepOux_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3591,
+          "following_count": 2922,
+          "like_count": 25474,
+          "listed_count": 8,
+          "media_count": 230,
+          "tweet_count": 22705
+        },
+        "url": "",
+        "username": "JangXiin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-19T09:31:06.000Z",
+        "description": "AI不是终点，而是起点",
+        "id": "1781254140116774912",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2130981196683477495",
+        "name": "不愧是刘秀敏",
+        "pinned_tweet_id": "2119758957833244796",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781254140116774912/1790640001",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111322571803447296/SNyBSK3B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9638,
+          "following_count": 6929,
+          "like_count": 19425,
+          "listed_count": 12,
+          "media_count": 1176,
+          "tweet_count": 31036
+        },
+        "url": "",
+        "username": "BKSLXM",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

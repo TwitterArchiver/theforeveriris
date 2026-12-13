@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2118206448438227050",
+    "created_at": "2026-11-05T17:14:28.000Z",
+    "display_text_range": [
+      12,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:14:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118391510643491057"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2107806916454109184",
+          "start": 0,
+          "username": "Suercha007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118391510643491057",
+    "in_reply_to_user_id": "2107806916454109184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118206448438227050",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Suercha007 就是低，我几个月之前干过一个全栈的小程序开发，同团队还有不会装 jdk 的，许愿式编程耍起嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2118206448438227050",
+        "created_at": "2026-11-05T17:14:28.000Z",
+        "display_text_range": [
+          12,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:14:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118391510643491057"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2107806916454109184",
+              "start": 0,
+              "username": "Suercha007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118391510643491057",
+        "in_reply_to_user_id": "2107806916454109184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118206448438227050",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Suercha007 就是低，我几个月之前干过一个全栈的小程序开发，同团队还有不会装 jdk 的，许愿式编程耍起嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107806916454109184",
+        "conversation_id": "2118206448438227050",
+        "created_at": "2026-11-05T04:59:06.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:59:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118206448438227050"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118206448438227050",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 6076,
+          "like_count": 35,
+          "quote_count": 2,
+          "reply_count": 23,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "国内的 agent 开发门槛这么低？\n\n我一直以为会NLP、模型包括小模型的部署与微调、知识图谱、大模型相关中间间、后端服务开发、Agent 的相关组件和原理等等。\n\n才配称为 agent 开发，不会这些干不了落地啊，没想到是想多了，这岗位比普通后端的门槛低多了。\n\n培训班几个月出来的能干啥啊！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2118391510643491057",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1095,
+          "following_count": 477,
+          "like_count": 24219,
+          "listed_count": 2,
+          "media_count": 88,
+          "tweet_count": 435
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-07T12:20:00.000Z",
+        "description": "👩🏻‍💻 7 年AI程序员，FDE 进行中\n💻 关注AI动态，干货分享，知识图谱、Agent、AI落地\n📝 日常吐槽",
+        "id": "2107806916454109184",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2118356259200229703",
+        "name": "苏茶",
+        "pinned_tweet_id": "2117165185009856756",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107814644832505857/rAZ-3lH6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3826,
+          "following_count": 3083,
+          "like_count": 3660,
+          "listed_count": 2,
+          "media_count": 66,
+          "tweet_count": 4204
+        },
+        "url": "",
+        "username": "Suercha007",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

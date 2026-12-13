@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124129704601063426"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2124101186983010717",
+    "created_at": "2026-11-21T13:16:02.000Z",
+    "display_text_range": [
+      12,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:16:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124129712545120505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1645665649396416512",
+          "start": 0,
+          "username": "owmio39659"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SActNXUlOB",
+          "end": 95,
+          "expanded_url": "https://x.com/theforeveriris/status/2124129712545120505/photo/1",
+          "media_key": "3_2124129704601063426",
+          "start": 72,
+          "url": "https://t.co/SActNXUlOB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124129712545120505",
+    "in_reply_to_user_id": "1645665649396416512",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124129704601063426"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124101186983010717",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@owmio39659 cozi 这东西还需要买实体书去学（？无恶意单纯很震惊啊）这个不是直接零基础上手就能用吗（///图为外包项目给大学生） https://t.co/SActNXUlOB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1382,
+        "media_key": "3_2124129704601063426",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpstlOaEAIp3AF.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2124101166137233408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpSwbKaUAAKRS9.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124129704601063426"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2124101186983010717",
+        "created_at": "2026-11-21T13:16:02.000Z",
+        "display_text_range": [
+          12,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:16:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124129712545120505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1645665649396416512",
+              "start": 0,
+              "username": "owmio39659"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SActNXUlOB",
+              "end": 95,
+              "expanded_url": "https://x.com/theforeveriris/status/2124129712545120505/photo/1",
+              "media_key": "3_2124129704601063426",
+              "start": 72,
+              "url": "https://t.co/SActNXUlOB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124129712545120505",
+        "in_reply_to_user_id": "1645665649396416512",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124129704601063426"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124101186983010717",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@owmio39659 cozi 这东西还需要买实体书去学（？无恶意单纯很震惊啊）这个不是直接零基础上手就能用吗（///图为外包项目给大学生） https://t.co/SActNXUlOB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124101166137233408"
+          ]
+        },
+        "author_id": "1645665649396416512",
+        "conversation_id": "2124101186983010717",
+        "created_at": "2026-11-21T11:22:41.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:22:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124101186983010717"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/30IF2udYl8",
+              "end": 115,
+              "expanded_url": "https://x.com/owmio39659/status/2124101186983010717/photo/1",
+              "media_key": "3_2124101166137233408",
+              "start": 92,
+              "url": "https://t.co/30IF2udYl8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124101186983010717",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124101166137233408"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 679,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于 AI 一旦你学的足够慢。\n\n那么你就可以什么都不用学，直接用最新的模型，对着它许愿就完事了。\n\n说起来，我家里还有dify 的书呢，当初为了研究怎么上站，还专门从日本买回来的。 https://t.co/30IF2udYl8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2124129712545120505",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1121,
+          "following_count": 465,
+          "like_count": 24973,
+          "listed_count": 2,
+          "media_count": 112,
+          "tweet_count": 513
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-11T05:51:00.000Z",
+        "description": "builder,systems engineer，thu \nbuilding https://t.co/b0ArNlomAI https://t.co/pMfQJzAM9k \nFans of ずっと真夜中でいいのに 、alexandros、sekai no owari",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ghfind.com",
+                "end": 62,
+                "expanded_url": "http://ghfind.com",
+                "start": 39,
+                "url": "https://t.co/b0ArNlomAI"
+              },
+              {
+                "display_url": "dshfind.com",
+                "end": 86,
+                "expanded_url": "http://dshfind.com",
+                "start": 63,
+                "url": "https://t.co/pMfQJzAM9k"
+              }
+            ]
+          }
+        },
+        "id": "1645665649396416512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124124009587700029",
+        "name": "扣子是谁呀",
+        "pinned_tweet_id": "2121571205958500454",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108362715232382976/5c844zaH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2624,
+          "following_count": 1322,
+          "like_count": 4490,
+          "listed_count": 6,
+          "media_count": 303,
+          "tweet_count": 1415
+        },
+        "url": "",
+        "username": "owmio39659",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2114603557886603384",
+    "created_at": "2026-10-26T07:31:27.000Z",
+    "display_text_range": [
+      26,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T08:31:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114620908862419246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1329449687062032385",
+          "start": 0,
+          "username": "Stv_Lynn"
+        },
+        {
+          "end": 25,
+          "id": "974517717200875529",
+          "start": 10,
+          "username": "localhost_4173"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114620908862419246",
+    "in_reply_to_user_id": "1329449687062032385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114603557886603384",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stv_Lynn @localhost_4173 什么爱音输入法"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1400,
+        "media_key": "3_2114603096752201728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViUUBbbIAAnA6d.jpg",
+        "width": 1868
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2114603557886603384",
+        "created_at": "2026-10-26T07:31:27.000Z",
+        "display_text_range": [
+          26,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T08:31:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114620908862419246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1329449687062032385",
+              "start": 0,
+              "username": "Stv_Lynn"
+            },
+            {
+              "end": 25,
+              "id": "974517717200875529",
+              "start": 10,
+              "username": "localhost_4173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114620908862419246",
+        "in_reply_to_user_id": "1329449687062032385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114603557886603384",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stv_Lynn @localhost_4173 什么爱音输入法"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114603096752201728"
+          ]
+        },
+        "author_id": "1329449687062032385",
+        "conversation_id": "2114603557886603384",
+        "created_at": "2026-10-26T06:22:30.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T07:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114603557886603384"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 74,
+              "id": "974517717200875529",
+              "start": 59,
+              "username": "localhost_4173"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m16WxsXYN6",
+              "end": 98,
+              "expanded_url": "https://x.com/Stv_Lynn/status/2114603557886603384/photo/1",
+              "media_key": "3_2114603096752201728",
+              "start": 75,
+              "url": "https://t.co/m16WxsXYN6"
+            },
+            {
+              "display_url": "x.com/Stv_Lynn/statu…",
+              "end": 122,
+              "expanded_url": "https://twitter.com/Stv_Lynn/status/2114270956218892747",
+              "start": 99,
+              "url": "https://t.co/4NgZHQaBQZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114603557886603384",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114603096752201728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 501,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114270956218892747",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我就知道有人给 Arion 点完 star⭐️ 没看 README\n\n要不然就会有人发现：\n是用 MyGO 写的！\n\n@localhost_4173 https://t.co/m16WxsXYN6 https://t.co/4NgZHQaBQZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2114620908862419246",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1086,
+          "following_count": 476,
+          "like_count": 23695,
+          "listed_count": 4,
+          "media_count": 80,
+          "tweet_count": 399
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-19T15:41:29.000Z",
+        "description": "大地收藏家 | 🐧 | DM welcome | EN/CH/JP\nBuilding @AstraFoundry https://t.co/wsF66zQHzZ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 43,
+                "username": "AstraFoundry"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "astrafoundry.si",
+                "end": 80,
+                "expanded_url": "http://astrafoundry.si",
+                "start": 57,
+                "url": "https://t.co/wsF66zQHzZ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "stv.pm",
+                "end": 23,
+                "expanded_url": "https://stv.pm",
+                "start": 0,
+                "url": "https://t.co/KLEMmPFvOf"
+              }
+            ]
+          }
+        },
+        "id": "1329449687062032385",
+        "is_identity_verified": false,
+        "location": "Pale Blue Dot",
+        "most_recent_tweet_id": "2114604009013350765",
+        "name": "Steven Lynn",
+        "pinned_tweet_id": "2114270956218892747",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1329449687062032385/1791558006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113342849056198656/nrpeQ0U9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10492,
+          "following_count": 1713,
+          "like_count": 49042,
+          "listed_count": 74,
+          "media_count": 1275,
+          "tweet_count": 9117
+        },
+        "url": "https://t.co/KLEMmPFvOf",
+        "username": "Stv_Lynn",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-16T05:28:24.000Z",
+        "description": "https://t.co/z8hIRnXPAv / https://t.co/7OnVdvPi96 / https://t.co/YFXvi1Kq6H / https://t.co/zjnnGOreFQ / https://t.co/wcSktiy0U3\n\nalt: @localhost_5173",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 134,
+                "username": "localhost_5173"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "screenflare.app",
+                "end": 23,
+                "expanded_url": "http://screenflare.app",
+                "start": 0,
+                "url": "https://t.co/z8hIRnXPAv"
+              },
+              {
+                "display_url": "lorca.app",
+                "end": 49,
+                "expanded_url": "http://lorca.app",
+                "start": 26,
+                "url": "https://t.co/7OnVdvPi96"
+              },
+              {
+                "display_url": "kero.sh",
+                "end": 75,
+                "expanded_url": "http://kero.sh",
+                "start": 52,
+                "url": "https://t.co/YFXvi1Kq6H"
+              },
+              {
+                "display_url": "mygo.egoist.dev",
+                "end": 101,
+                "expanded_url": "http://mygo.egoist.dev",
+                "start": 78,
+                "url": "https://t.co/zjnnGOreFQ"
+              },
+              {
+                "display_url": "pulse.egoist.dev",
+                "end": 127,
+                "expanded_url": "http://pulse.egoist.dev",
+                "start": 104,
+                "url": "https://t.co/wcSktiy0U3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "egoist.dev",
+                "end": 23,
+                "expanded_url": "http://egoist.dev",
+                "start": 0,
+                "url": "https://t.co/X9ykX2SWWm"
+              }
+            ]
+          }
+        },
+        "id": "974517717200875529",
+        "is_identity_verified": false,
+        "location": "套壳之父",
+        "most_recent_tweet_id": "2114531936584786423",
+        "name": "低空飞行",
+        "pinned_tweet_id": "2092952299589292213",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/974517717200875529/1765366266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046898583031664640/tyEq8TiB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15129,
+          "following_count": 543,
+          "like_count": 27453,
+          "listed_count": 175,
+          "media_count": 2985,
+          "tweet_count": 9132
+        },
+        "url": "https://t.co/X9ykX2SWWm",
+        "username": "localhost_4173",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

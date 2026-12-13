@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117551634771496960"
+      ]
+    },
+    "author_id": "1721714145480114176",
+    "conversation_id": "2117551642719715681",
+    "created_at": "2026-11-03T09:37:08.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T10:37:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117551642719715681"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/fMOuBaHsQ3",
+          "end": 39,
+          "expanded_url": "https://x.com/theforeveriris/status/2117551642719715681/photo/1",
+          "media_key": "3_2117551634771496960",
+          "start": 16,
+          "url": "https://t.co/fMOuBaHsQ3"
+        },
+        {
+          "display_url": "x.com/keking99/statu…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/keking99/status/2114694617375580313",
+          "start": 40,
+          "url": "https://t.co/ZdvfueMlSo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117551642719715681",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117551634771496960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114694617375580313",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "体验一下全世界前三的盘古大模型 https://t.co/fMOuBaHsQ3 https://t.co/ZdvfueMlSo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3190,
+        "media_key": "3_2117551634771496960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWMN_hgaUAAU_48.jpg",
+        "width": 1843
+      },
+      {
+        "height": 1050,
+        "media_key": "3_2114694515743502336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjndTtbsAA6W71.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117551634771496960"
+          ]
+        },
+        "author_id": "1721714145480114176",
+        "conversation_id": "2117551642719715681",
+        "created_at": "2026-11-03T09:37:08.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:37:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117551642719715681"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fMOuBaHsQ3",
+              "end": 39,
+              "expanded_url": "https://x.com/theforeveriris/status/2117551642719715681/photo/1",
+              "media_key": "3_2117551634771496960",
+              "start": 16,
+              "url": "https://t.co/fMOuBaHsQ3"
+            },
+            {
+              "display_url": "x.com/keking99/statu…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/keking99/status/2114694617375580313",
+              "start": 40,
+              "url": "https://t.co/ZdvfueMlSo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117551642719715681",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117551634771496960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114694617375580313",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "体验一下全世界前三的盘古大模型 https://t.co/fMOuBaHsQ3 https://t.co/ZdvfueMlSo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114694515743502336"
+          ]
+        },
+        "author_id": "1822663743895113728",
+        "conversation_id": "2114694617375580313",
+        "created_at": "2026-10-26T12:24:20.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:24:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114694617375580313"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ID48hszqGq",
+              "end": 43,
+              "expanded_url": "https://x.com/keking99/status/2114694617375580313/photo/1",
+              "media_key": "3_2114694515743502336",
+              "start": 20,
+              "url": "https://t.co/ID48hszqGq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114694617375580313",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114694515743502336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 99,
+          "impression_count": 227110,
+          "like_count": 1614,
+          "quote_count": 16,
+          "reply_count": 148,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "三国顶级的武将有：\n吕布，关羽和潘凤。 https://t.co/ID48hszqGq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2117551642719715681",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1084,
+          "following_count": 477,
+          "like_count": 24037,
+          "listed_count": 2,
+          "media_count": 85,
+          "tweet_count": 419
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-11T15:58:18.000Z",
+        "description": "仅代表个人意见; 武汉呼保义; 遇到困难找小克; Modaleap 开放平台主管/开发者生态负责人; dify产品工程师; ghfind commiter; 夜莺开放平台主管(manus 前身)；前虚拟主播月流水60k; 华科本NUDT硕士退学; 坚持手写推; 产品1v1咨询 500r/0.5h",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/KurosawaGeeker",
+                "end": 23,
+                "expanded_url": "https://github.com/KurosawaGeeker",
+                "start": 0,
+                "url": "https://t.co/rEROn3mlZu"
+              }
+            ]
+          }
+        },
+        "id": "1822663743895113728",
+        "is_identity_verified": false,
+        "location": "Wuhan",
+        "most_recent_tweet_id": "2117530280189931553",
+        "name": "武汉AI王小克",
+        "pinned_tweet_id": "2104440346482782245",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1822663743895113728/1790341530",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103472374616313856/2LtAt7QF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2121,
+          "following_count": 274,
+          "like_count": 1021,
+          "listed_count": 8,
+          "media_count": 150,
+          "tweet_count": 1450
+        },
+        "url": "https://t.co/rEROn3mlZu",
+        "username": "keking99",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2126468939022746090",
+    "created_at": "2026-11-28T04:07:20.000Z",
+    "display_text_range": [
+      15,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T05:07:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126528342400889294"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1939212586639335425",
+          "start": 0,
+          "username": "rnlshui110082"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126528342400889294",
+    "in_reply_to_user_id": "1939212586639335425",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126468939022746090",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rnlshui110082 几百万 token 能用几分钟"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2426,
+        "media_key": "3_2126468926720880640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK8OOsasAA-wKO.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2126468939022746090",
+        "created_at": "2026-11-28T04:07:20.000Z",
+        "display_text_range": [
+          15,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T05:07:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126528342400889294"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1939212586639335425",
+              "start": 0,
+              "username": "rnlshui110082"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126528342400889294",
+        "in_reply_to_user_id": "1939212586639335425",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126468939022746090",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rnlshui110082 几百万 token 能用几分钟"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126468926720880640"
+          ]
+        },
+        "author_id": "1939212586639335425",
+        "conversation_id": "2126468939022746090",
+        "created_at": "2026-11-28T00:11:17.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:11:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126468939022746090"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pbdaWRhRKm",
+              "end": 43,
+              "expanded_url": "https://x.com/rnlshui110082/status/2126468939022746090/photo/1",
+              "media_key": "3_2126468926720880640",
+              "start": 20,
+              "url": "https://t.co/pbdaWRhRKm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126468939022746090",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126468926720880640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 7298,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 34,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我丢，我们学校也要有免费token了！ https://t.co/pbdaWRhRKm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2126528342400889294",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1147,
+          "following_count": 464,
+          "like_count": 25373,
+          "listed_count": 2,
+          "media_count": 119,
+          "tweet_count": 546
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-29T06:41:44.000Z",
+        "description": "经济学⎮元认知⎮AI研学者⎮日常思考⎮历史爱好者\n寻找自我ing\n小男娘。努力好好生活。努力抑郁康复。\n分享碎碎念和小感悟\n尝试理解AI大人神谕",
+        "id": "1939212586639335425",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126513506182942794",
+        "name": "大鲤鱼",
+        "pinned_tweet_id": "2109293826602873344",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099108289799995392/f6-kqL2A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2231,
+          "following_count": 2248,
+          "like_count": 7907,
+          "listed_count": 1,
+          "media_count": 264,
+          "tweet_count": 3798
+        },
+        "url": "",
+        "username": "rnlshui110082",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

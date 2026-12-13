@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1721714145480114176",
+    "conversation_id": "2117933906989342780",
+    "created_at": "2026-11-04T14:07:54.000Z",
+    "display_text_range": [
+      16,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T15:07:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117982173223612653"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "974517717200875529",
+          "start": 0,
+          "username": "localhost_4173"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117982173223612653",
+    "in_reply_to_user_id": "974517717200875529",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117933906989342780",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@localhost_4173 空悲切"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1721714145480114176",
+        "conversation_id": "2117933906989342780",
+        "created_at": "2026-11-04T14:07:54.000Z",
+        "display_text_range": [
+          16,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T15:07:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117982173223612653"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "974517717200875529",
+              "start": 0,
+              "username": "localhost_4173"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117982173223612653",
+        "in_reply_to_user_id": "974517717200875529",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117933906989342780",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@localhost_4173 空悲切"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "974517717200875529",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2117933906989342780",
+        "created_at": "2026-11-04T10:56:07.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T11:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117933906989342780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/localhost_4173…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/localhost_4173/status/2117931305254158479",
+              "start": 38,
+              "url": "https://t.co/XIvjANjou1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117933906989342780",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 5851,
+          "like_count": 52,
+          "quote_count": 1,
+          "reply_count": 33,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117931305254158479",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "太气了，github 上好几个几十K星星的网易客户端都在，只有我被举报 🫪 https://t.co/XIvjANjou1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-11-07T02:20:25.000Z",
+        "description": "死亡是涼爽的夜晚，生命是悶熱的白天。天黑了，我昏昏欲睡，白天讓我疲憊不堪。我的床前長出一棵樹，樹上有一隻年輕的夜鶯在歌唱；牠唱著純潔的愛情，即使在夢中我也能聽見。",
+        "id": "1721714145480114176",
+        "is_identity_verified": false,
+        "location": "theforeveriris@proton.me",
+        "most_recent_tweet_id": "2117982173223612653",
+        "name": "👾𝓽𝓱𝓮𝓯𝓸𝓻𝓮𝓿𝓮𝓻𝓲𝓻𝓲𝓼🍥",
+        "pinned_tweet_id": "2086668319885849079",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1721714145480114176/1781957875",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093201487149289472/3SbHw4eB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1082,
+          "following_count": 476,
+          "like_count": 24075,
+          "listed_count": 2,
+          "media_count": 86,
+          "tweet_count": 423
+        },
+        "url": "",
+        "username": "theforeveriris",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-03-16T05:28:24.000Z",
+        "description": "https://t.co/z8hIRnXPAv / https://t.co/fDelIKTtMz / https://t.co/YFXvi1Kq6H / https://t.co/zjnnGOreFQ / https://t.co/wcSktiy0U3\n\nalt: @localhost_5173",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 149,
+                "start": 134,
+                "username": "localhost_5173"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "screenflare.app",
+                "end": 23,
+                "expanded_url": "http://screenflare.app",
+                "start": 0,
+                "url": "https://t.co/z8hIRnXPAv"
+              },
+              {
+                "display_url": "downbit.app",
+                "end": 49,
+                "expanded_url": "https://downbit.app",
+                "start": 26,
+                "url": "https://t.co/fDelIKTtMz"
+              },
+              {
+                "display_url": "kero.sh",
+                "end": 75,
+                "expanded_url": "http://kero.sh",
+                "start": 52,
+                "url": "https://t.co/YFXvi1Kq6H"
+              },
+              {
+                "display_url": "mygo.egoist.dev",
+                "end": 101,
+                "expanded_url": "http://mygo.egoist.dev",
+                "start": 78,
+                "url": "https://t.co/zjnnGOreFQ"
+              },
+              {
+                "display_url": "pulse.egoist.dev",
+                "end": 127,
+                "expanded_url": "http://pulse.egoist.dev",
+                "start": 104,
+                "url": "https://t.co/wcSktiy0U3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "egoist.dev",
+                "end": 23,
+                "expanded_url": "http://egoist.dev",
+                "start": 0,
+                "url": "https://t.co/X9ykX2SWWm"
+              }
+            ]
+          }
+        },
+        "id": "974517717200875529",
+        "is_identity_verified": false,
+        "location": "套壳之父",
+        "most_recent_tweet_id": "2117948565142290896",
+        "name": "低空飞行",
+        "pinned_tweet_id": "2092952299589292213",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/974517717200875529/1765366266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046898583031664640/tyEq8TiB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15679,
+          "following_count": 543,
+          "like_count": 27597,
+          "listed_count": 176,
+          "media_count": 3028,
+          "tweet_count": 9230
+        },
+        "url": "https://t.co/X9ykX2SWWm",
+        "username": "localhost_4173",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
